@@ -51,7 +51,7 @@ def sources() -> tuple[pd.DataFrame, dict, list[dict]]:
             raise ValueError("Reference digest changed")
     refs = ROOT / "reference"
     refs.mkdir(exist_ok=True, parents=True)
-    proof = {
+    proof: dict = {
         "reference_sha256": digest(pinned),
         "catalog_sha256": digest(CATALOG),
         "files": {},

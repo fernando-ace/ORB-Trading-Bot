@@ -40,6 +40,8 @@ The read-only acquisition CLI also accepts `minute`, `daily`, `quotes`, `trades`
 
 To get the same frozen holdout selection with fewer data requests, run `python -m orb.selected_panel`. It acquires five-minute histories for all dated constituents and full minute paths for the selected names. A seven-session study diagnostic reconciled both models to full-panel replay. The two-stage route uses the last observed regular-session price to value any overnight residual. [Parity result](evidence/selected_parity.json)
 
+Run `python -m orb.alias_replay` after the 2016–2017 raw SIP cache is complete to sensitivity-test nine issuer-verified historical tickers. The run stores its derived data in a separate directory and records the source manifests. [Identity sensitivity](docs/DATA_QUALITY.md)
+
 ## Reproduce the independent and broader checks
 
 ```powershell
