@@ -1,0 +1,46 @@
+{
+  "actions": {
+    "file": "data\\actions.parquet",
+    "requests": {
+      "data\\alpaca\\actions\\11101016a62da124399fa401\\manifest.json": "d5ff9ee37161b7ef40cd1cff6b78f0518d508bb457d2ca75202240dbc64d13b5",
+      "data\\alpaca\\actions\\19f9d4105b94b287868d44a7\\manifest.json": "22e37035a8bf77e19c106cde6674a8be8242f20af37183a677b2bda1798220c2",
+      "data\\alpaca\\actions\\26dda37b3081c5c2aecc8f02\\manifest.json": "83a6b4659b9595ba8d29f3fcf1bcc4198f04cd8babcec9ef2c9dc29355e80ec2",
+      "data\\alpaca\\actions\\38bc6e336e84497b5e3714d4\\manifest.json": "c6a00c7a657d8138c94a06a1509e4d72f00a7cb63cdbb2d37305dcfcb06e180c",
+      "data\\alpaca\\actions\\49146d313a87c09c009b2b98\\manifest.json": "e50825d7078b68da2bde53a69f33e0a7ae40440f591c9498d86c4f05c8e7a6a5",
+      "data\\alpaca\\actions\\6211ac1a9cfcf19031746598\\manifest.json": "be3fc9b71e1d53618ef9e6c1441ad71e5776ac3578ea3d0274e3ef3e45c13dbc",
+      "data\\alpaca\\actions\\657fc4a30a2c9b26bae7e5a6\\manifest.json": "5e13e622a105c2b96e22089a2bae6631254d761ad72701c2954a548dc4b955e7",
+      "data\\alpaca\\actions\\81d3be17fdcaa6f1cf4b2ccc\\manifest.json": "32ecca79a98a0fa54800daeaee09d5f472b64aebd7e4d1cbea6a25301d726d78",
+      "data\\alpaca\\actions\\9dc42b6c304c5c326970b32f\\manifest.json": "a009d56256976ed274fbe98578b3c1957b3d4599000ce5402ffe6b3be224c6aa",
+      "data\\alpaca\\actions\\a0978aa44048911f50f8b5a6\\manifest.json": "5787520becdf824b71f29d9d2c374d5ac2daec12e556464b0b404fa78850ce40",
+      "data\\alpaca\\actions\\adab06b79ce03ecdfd25000f\\manifest.json": "7221cfe4931e4ad4a1cf6022f4ca1246999a6cc12d65b0f29cd6db50b8fa59aa",
+      "data\\alpaca\\actions\\b8c0f97a3721ee9af44b984b\\manifest.json": "3b0af2ac0abda34d0bf7986285a407cd3e1be94aadafb29cdd877d1c4c10319a",
+      "data\\alpaca\\actions\\d3774de95e2a918f398b3a79\\manifest.json": "0c80ddefd4a5c71e43695a1f99925a02e1ca8b3a27d219812db4234f05c77344",
+      "data\\alpaca\\actions\\e7492c3a55000e943e1a1cf3\\manifest.json": "e53a744b6910806164047b7e15bd63bcf2eb7a257514971d6c87223272f1e826",
+      "data\\alpaca\\actions\\f9feedf54455c4f0c6ec25d7\\manifest.json": "8823471beac97d59b24e300e87f89542755c040d20ef1b5944c2c55ac1ca620e"
+    },
+    "rows": 20985,
+    "sha256": "86394cd025ffcd0eadfb10858aa2ef26bff57a09f47f816975ee6726ca3641c2"
+  },
+  "daily": {
+    "file": "data\\daily.parquet",
+    "requests": {
+      "data\\alpaca\\daily\\1d3c1edebc08f79c6091cca0\\manifest.json": "cad0898d49b74bdfdd9fab9f6695a00aae14ae5c43000f0294d07619b341a707",
+      "data\\alpaca\\daily\\4a0488786d00f8b6c00d96fd\\manifest.json": "01427c572a8b674804e0bc2707a4c6c09cd7c876055f7f50f0e1364be8fd9603",
+      "data\\alpaca\\daily\\4f17246cb445a320eb131fb1\\manifest.json": "ac60f9ed4ecbb9d2433cc7cab93502d96cd37173ea3995e345eb26e3158ecb2a",
+      "data\\alpaca\\daily\\6cb7b8cedf2360b7ee1f0eb2\\manifest.json": "b479f5c999bf9472206d515774c10368d04c3596d61cce540484c086f9d19813",
+      "data\\alpaca\\daily\\734b7487782c6adff7c62190\\manifest.json": "e476380854ba904714f9073896d7c994c5ad5ad9cad5ccda498ae28f079f67a5",
+      "data\\alpaca\\daily\\85237aaf3ffa3e0b44d9cd92\\manifest.json": "698de69996f7179b9214c7d860c2bee5b0bc387fe1affa90c147e0784f43c01f",
+      "data\\alpaca\\daily\\8f1637620d9d087a3eacb1b8\\manifest.json": "0a36270f2b52d8e5a347252c95b88de09d8e345569d4ebb2b0239a88b7b548fb",
+      "data\\alpaca\\daily\\98a3d962ce6f8f0138f4bc61\\manifest.json": "1d413d0feabacb2ff8564ef320b925fc1be8a1546380635273c70b48cf661128",
+      "data\\alpaca\\daily\\ae8fbf4a249095b1118800de\\manifest.json": "4095ce814207bc9c04d57a4a489bc2d212e955add68faefe57f1ca4ee989e517",
+      "data\\alpaca\\daily\\b2616b35f6fe6ae68c49a6b3\\manifest.json": "b491e499a0c2d6ea8ede4eb24fb934ff7af27ed54e3d0c8d3fa01828ae31d43e",
+      "data\\alpaca\\daily\\c3d3b3e98794fbfa1b8d9017\\manifest.json": "32b169cc953229ed29cefaf12a0a71f5845ce476f1b9cbb9e4c9940ccee8081f",
+      "data\\alpaca\\daily\\c53623d2c40d6dbd87709ffb\\manifest.json": "8fb1e82cd01e5f12e76efb88f0338845b298196011b3b03ecf6eaaf2d3c44500",
+      "data\\alpaca\\daily\\c53a9f1a6bff383a1e13ad4b\\manifest.json": "894fb134724c52332ac3bdae33ec206f47b639480d6e4d8fa14718dbd9c6ea40",
+      "data\\alpaca\\daily\\c9750eeb016ba3487f8f81d4\\manifest.json": "b9e823200630914d0a7c9a6393f1cb78b31fd2d31ef8a600838809a8c3c87645",
+      "data\\alpaca\\daily\\fca517f036b2ede7896bf65e\\manifest.json": "22e4e1a589ea5423874730590bd61b59ca6bab8eb2d8bcbbc5d7cb441d9b89d1"
+    },
+    "rows": 1752529,
+    "sha256": "cf2e266374dcfc98cd9710b61b481d8cc1e732ecae01a935c45faa03c270bfc2"
+  }
+}

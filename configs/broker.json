@@ -1,0 +1,5 @@
+{
+ "leverage": 1, "short": "verified", "participation": 0.01,
+ "half_spread_bp": 2, "slippage_bp": 3, "delay": 1, "liquidation_minutes": 5,
+ "commission": 0.0, "sell_fee_bp": 0.25, "sell_fee_share": 0.0002, "borrow_apr": 0.10
+}

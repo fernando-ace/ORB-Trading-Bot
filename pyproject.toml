@@ -12,6 +12,7 @@ dev = ["pytest","hypothesis","ruff","mypy","types-requests"]
 [tool.setuptools]
 packages = ["orb"]
 [tool.mypy]
+plugins = ["pydantic.mypy"]
 files = ["orb","tests"]
 ignore_missing_imports = true
 check_untyped_defs = true
