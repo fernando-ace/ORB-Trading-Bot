@@ -237,6 +237,7 @@ def plan(
     grid: pd.DataFrame,
     root: Path = ROOT,
     from_date: str = "2016-01-04",
+    opening_root: Path | None = None,
 ) -> pd.DataFrame:
     configs = design(True)
     eligible = eligible.set_index(["date", "symbol"])
@@ -246,7 +247,7 @@ def plan(
     receipts = {}
     for d in grid.index:
         day = str(d.date())
-        path = root / "open" / day / "opening.parquet"
+        path = (opening_root or root) / "open" / day / "opening.parquet"
         rec = path.with_name("receipt.json")
         receipts[day] = digest(rec)
         if digest(path) != json.loads(rec.read_text())["sha256"]:

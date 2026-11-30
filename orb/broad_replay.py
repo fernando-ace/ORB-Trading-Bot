@@ -15,7 +15,9 @@ from .statistics import performance
 from .storage import digest, sessions, write_json
 
 
-def settle(root: Path, start: str, end: str, report: Path) -> None:
+def settle(
+    root: Path, start: str, end: str, report: Path, path_root: Path | None = None
+) -> None:
     path = root / "signals.parquet"
     signal_receipt = root / "signal_manifest.json"
     proof = json.loads(signal_receipt.read_text())
@@ -50,7 +52,7 @@ def settle(root: Path, start: str, end: str, report: Path) -> None:
             final_carry["study"] = carry
             equity = {k: c.cash for k, c in models.items()}
             carry = {k: [] for k in models}
-        folder = root / "paths" / day[:4] / day
+        folder = (path_root or root) / "paths" / day[:4] / day
         names, cube, qc = load_day(folder, bounds.open, bounds.close)
         receipts[day] = {"paths": qc["manifest"]}
         extra = {
