@@ -34,6 +34,12 @@ The amended simulator sizes a submitted stop order from its trigger and applies 
 
 The academic portfolio assumes short availability. The constrained portfolio has no dated positive borrow evidence, so it admits longs. A minute's total traded volume bounds a simulated fill after the fact. Its allocation across the minute and the liquidity available at a particular quote remain unknown. Missing prints cannot distinguish a halt from a quiet interval. Corporate actions, continued borrow and the final economic value of unresolved overnight positions need individual examination wherever the full study records carried positions. The audit establishes arithmetic and source consistency on the stated sample. Deployment readiness and statistical significance require separate evidence.
 
+## Quote comparison across 60 breakouts
+
+A separate check selected 30 long and 30 short academic entries from the 2016–2017 ledger by hashing the date and symbol with the fixed seed. It found a strictly preceding, usable SIP quote for the first qualifying round-lot print beyond the breakout in all 60 cases. Of these, 51 quotes were at most one second old. The median quoted spread was 3.64 bp, and the median signed difference between the execution-side quote and the simulated entry was +2.35 bp. The quote was worse in 44 cases and exceeded the simulated price by more than 5 bp in 9. This measures the prevailing quoted price near the crossing. Queue position, route latency, quote changes and available displayed quantity determine the fill an actual order could obtain. [Sample and source manifests](../evidence/execution_check.json) · [Reproduction](../orb/execution_check.py)
+
+The two-stage constituent acquisition was compared against full intraday acquisition on seven sessions from January 25 to February 2, 2016. It reproduced 197 trades and all 14 shared daily ledger rows, including entry, exit, fees and returns, to the recorded numerical tolerance. Both models remained flat at every close in these sessions. The sample does not test parity of residual valuation across sessions. [Parity receipt](../evidence/selected_parity.json) · [Comparator](../evidence/selected_parity.py)
+
 ## Reproduction
 
 Use the same project environment and native input cache. The original and corrected receipts include dataset, source-page, protocol and trade-ledger hashes. The script fixes the examples and time period before calculating their outputs. The original pilot can be audited in its preserved directory. The following commands regenerate the corrected audit.

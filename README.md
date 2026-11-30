@@ -38,6 +38,8 @@ The existing 2016–2017 report can be rebuilt while the full acquisition is run
 
 The read-only acquisition CLI also accepts `minute`, `daily`, `quotes`, `trades` and `actions`. Supply symbols, inclusive ISO date/time bounds and an explicit feed for stock data. For example, the [audit](docs/AUDIT.md) gives the historical quote and trade commands used to reconcile GS, D and OXY.
 
+To get the same frozen holdout selection with fewer data requests, run `python -m orb.selected_panel`. It acquires five-minute histories for all dated constituents and full minute paths for the selected names. A seven-session study diagnostic reconciled both models to full-panel replay. The two-stage route uses the last observed regular-session price to value any overnight residual. [Parity result](evidence/selected_parity.json)
+
 ## Reproduce the independent and broader checks
 
 ```powershell
