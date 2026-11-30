@@ -351,19 +351,39 @@ def build(
         )
     if selected_holdout:
         receipt = json.loads(selected_holdout.read_text())
+        tables = {}
         for name, sha in receipt["files"].items():
-            if digest(Path(name)) != sha:
+            path = Path(name)
+            if digest(path) != sha:
                 raise ValueError("Selected-path ledger digest mismatch")
-        (daily_path,) = (
-            Path(name)
-            for name in receipt["files"]
-            if Path(name).name == "daily.parquet"
+            tables[path.name] = path
+        frame = pd.read_parquet(tables["daily.parquet"])
+        trades = pd.read_parquet(tables["trades.parquet"])
+        matrix = frame.pivot(
+            index="date", columns="model", values="return"
+        ).sort_index()
+        expected = sessions("2024-01-02", "2026-11-27").index.strftime("%Y-%m-%d")
+        if (
+            list(matrix.index) != list(expected)
+            or set(matrix.columns) != {"academic", "broker"}
+            or matrix.isna().any().any()
+        ):
+            raise ValueError("Selected holdout is missing sessions or frozen models")
+        charts = plots(
+            frame,
+            trades,
+            {
+                "models": {
+                    k.removeprefix("holdout_"): v for k, v in receipt["models"].items()
+                },
+                "monthly_returns": {
+                    month: {k: compounded(v) for k, v in data.items()}
+                    for month, data in matrix.groupby(matrix.index.str[:7])
+                },
+                "annual_returns": {},
+                "regimes": {},
+            },
         )
-        frame = pd.read_parquet(daily_path)
-        if not frame.date.str.startswith(("2024-", "2025-", "2026-")).all():
-            raise ValueError("Selected report contains study observations")
-        curves_frame = frame.pivot(index="date", columns="model", values="return")
-        curves_frame["SPY"] = frame.loc[frame.model == "academic"].set_index("date").spy
         table = pd.DataFrame(receipt["models"]).T[
             [
                 "total_return",
@@ -375,19 +395,23 @@ def build(
         ]
         sections.append(
             f"<h2>Holdout · selected paths from authenticated SIP</h2><p>"
-            f"{curves_frame.index.min()} through {curves_frame.index.max()} · "
-            f"{len(curves_frame):,} sessions. Selection uses the complete dated opening panel.</p>"
+            f"{matrix.index.min()} through {matrix.index.max()} · "
+            f"{len(matrix):,} sessions. Selection uses the complete dated opening panel.</p>"
             + "<div class='charts'>"
-            + curves(curves_frame, "Holdout cumulative net return")
-            + curves(curves_frame, "Holdout drawdown", True)
+            + "".join(charts)
             + "</div>"
             + table.to_html(float_format=lambda v: f"{v:.4f}", border=0)
+            + "<details><summary>Risk, exposure and execution metrics</summary>"
+            + pd.DataFrame(receipt["models"]).to_html(border=0)
+            + "</details>"
         )
         analyses["Selected Holdout"] = {
             "receipt_sha256": digest(selected_holdout),
             "models": receipt["models"],
             "residual_positions": receipt["residuals"],
-            "benchmark_total_return": compounded(curves_frame.SPY),
+            "benchmark_total_return": compounded(
+                frame.loc[frame.model == "academic", "spy"]
+            ),
         }
     independent = json.loads(Path("evidence/independent_summary.json").read_text())
     for name, sha in independent["files"].items():
