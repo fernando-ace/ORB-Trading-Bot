@@ -1,0 +1,93 @@
+{
+  "dataset_url": "https://huggingface.co/datasets/CryptoSpartan/stocks_bars_1m/resolve/0c6f25f287918b1421c2572d2c9e2b75bd8959a9/stocks_bars_1m.parquet",
+  "archive_sha256": "59bc5acc7d278680c9090c53b10de6d6add796ebf19586be3873f19e3e789d7b",
+  "membership_url": "https://raw.githubusercontent.com/fja05680/sp500/a2430f2af0c79ddf0748e91de11bdeb1616ab5a7/S%26P%20500%20Historical%20Components%20%26%20Changes%20%28Updated%29.csv",
+  "membership_sha256": "36326709d46d6cd25834de5df457b16f5f96fad3a06b9beac28f7b88aa0b0d54",
+  "source_rows": 604208214,
+  "archive_bytes": 10927267185,
+  "first_session": "2016-01-04",
+  "last_session": "2026-07-07",
+  "archive_rth_tickers": 642,
+  "target_tickers": 742,
+  "represented_member_tickers": 515,
+  "member_symbol_sessions": 1332134,
+  "member_sessions_with_any_bars": 1115433,
+  "member_usable_preselection_sessions": 114605,
+  "selected_signal_count": 47547,
+  "study": {
+    "academic": {
+      "sessions": 2012,
+      "total_return": -0.37747995184714056,
+      "cagr": -0.05763746220876065,
+      "sharpe": -0.39673922066113243,
+      "max_drawdown": -0.5270031768018526,
+      "trades": 29406,
+      "ambiguous": 7832,
+      "stale_marks": 2,
+      "gapped_paths": 792,
+      "average_pnl_per_trade": -0.3209208595585447,
+      "extra_bps_to_break_even": -0.3264712870380521,
+      "mean_daily_return_95pct_block_ci": [
+        -0.0005730472554040693,
+        0.0002044963773735932
+      ]
+    },
+    "stress": {
+      "sessions": 2012,
+      "total_return": -0.4698780904341975,
+      "cagr": -0.07641159053319257,
+      "sharpe": -2.7495746968858583,
+      "max_drawdown": -0.47125124275603236,
+      "trades": 15056,
+      "ambiguous": 0,
+      "stale_marks": 0,
+      "gapped_paths": 356,
+      "average_pnl_per_trade": -0.7802173393235201,
+      "extra_bps_to_break_even": -3.9556085844363964,
+      "mean_daily_return_95pct_block_ci": [
+        -0.0003891730644680207,
+        -0.0002301869001000704
+      ]
+    }
+  },
+  "holdout": {
+    "academic": {
+      "sessions": 629,
+      "total_return": -0.6044393866134294,
+      "cagr": -0.3103494731178661,
+      "sharpe": -4.125865757745649,
+      "max_drawdown": -0.6044393866134294,
+      "trades": 9914,
+      "ambiguous": 3365,
+      "stale_marks": 0,
+      "gapped_paths": 234,
+      "average_pnl_per_trade": -1.524206643669128,
+      "extra_bps_to_break_even": -2.7291574605956264,
+      "mean_daily_return_95pct_block_ci": [
+        -0.0018842568878944127,
+        -0.0010118141781940886
+      ]
+    },
+    "stress": {
+      "sessions": 629,
+      "total_return": -0.178560086393031,
+      "cagr": -0.07577865003920092,
+      "sharpe": -3.077320289689051,
+      "max_drawdown": -0.18358322533791316,
+      "trades": 5016,
+      "ambiguous": 0,
+      "stale_marks": 0,
+      "gapped_paths": 121,
+      "average_pnl_per_trade": -0.8899525836973202,
+      "extra_bps_to_break_even": -4.137160717962615,
+      "mean_daily_return_95pct_block_ci": [
+        -0.00043553165514048414,
+        -0.00018472875563030873
+      ]
+    }
+  },
+  "files": {
+    "independent_trades.parquet": "f390777701bc7c170fac79e0b4383a7f076a990eae91cec68a3f010cce5cb0e3",
+    "independent_daily.parquet": "d9f3b6e40e65b69616d322cb91b341c4d7152c0110b999f85eda986e0a7e184e"
+  }
+}
