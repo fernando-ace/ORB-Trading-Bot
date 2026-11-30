@@ -1,0 +1,35 @@
+{
+  "benchmark_total_return": 0.5825130912804439,
+  "models": {
+    "academic": {
+      "annual_returns": {
+        "2024": -0.3267061490134274,
+        "2025": -0.3171161795127455,
+        "2026": -0.2967196851182332
+      },
+      "completed_trades_reconciled": 11533,
+      "session_rows": 730,
+      "sessions_with_carry": 0,
+      "terminal_equity": 8083.8815528214345,
+      "unresolved_end_positions": 0
+    },
+    "broker": {
+      "annual_returns": {
+        "2024": -0.17303866498819798,
+        "2025": -0.14833951224305963,
+        "2026": -0.039664745759678155
+      },
+      "completed_trades_reconciled": 10406,
+      "session_rows": 730,
+      "sessions_with_carry": 0,
+      "terminal_equity": 16908.869962061188,
+      "unresolved_end_positions": 0
+    }
+  },
+  "opening_receipts": 744,
+  "path_bars_in_verified_pages": 13611490,
+  "path_pages_sha256_verified": 1695,
+  "receipt_sha256": "c72139d509467c33f44352730dccb73f646eb5b8d06300a3d91792fa4069d4f3",
+  "sessions_with_paths": 730,
+  "signals": 26999
+}

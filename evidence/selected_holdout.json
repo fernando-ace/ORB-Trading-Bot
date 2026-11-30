@@ -1,0 +1,131 @@
+{
+  "benchmark_sha256": "e7cfbb3fd299866feffa8e98f849392d7b95fa603f8f3c920fa8bd6ea9275fde",
+  "files": {
+    "data\\selected_holdout\\results\\daily.parquet": "de9da21f42ac7c5f25f01678404980802bbe8ba079a4370f73f0faf34f7fbc5c",
+    "data\\selected_holdout\\results\\paths.json": "ca2609231d22b96dba4040c60d10a018c9dc94d0d544ad0aef400d6427d29895",
+    "data\\selected_holdout\\results\\trades.parquet": "50ae13025d5370443c45e5ed70d150ca143cda362f5f0fd132f78722ac04b8f3"
+  },
+  "models": {
+    "holdout_academic": {
+      "ambiguous_trades": 4182,
+      "annual_vol": 0.08831709799680618,
+      "beta": -0.007855930676038144,
+      "borrow": 0.0,
+      "break_even_additional_bp_side": -2.925437650436955,
+      "break_even_all_in_bp_side": -2.3798625674305645,
+      "cagr_252": -0.3227658865900215,
+      "calmar": -0.47667477213228043,
+      "carry_session_count": 0,
+      "drawdown_sessions": 730,
+      "expectancy": -1.466757864144505,
+      "fees": 3154.746,
+      "first": "2024-01-02",
+      "gross_exposure_time_mean": 0.39546921572808197,
+      "last": "2026-11-27",
+      "long_pnl": -6237.391737557146,
+      "long_trades": 5860,
+      "max_drawdown": -0.6771197165442853,
+      "mc_drawdown_5_50_95": [
+        -0.7553291576447118,
+        -0.68306851910863,
+        -0.5907160348732711
+      ],
+      "mc_loss_frequency": 1.0,
+      "mc_terminal_return_5_50_95": [
+        -0.751173020002038,
+        -0.6780231815941902,
+        -0.5810551389013074
+      ],
+      "mean_daily_95ci": [
+        -0.0019507353414278206,
+        -0.0011021273615643874
+      ],
+      "mean_loss": -6.8347463740310355,
+      "mean_win": 37.480938296349315,
+      "off_index_slot_share": 0.0,
+      "partially_filled_entries": 0,
+      "peak_gross": 3.9986069805434443,
+      "pnl": -16916.118447178575,
+      "positive_day_profit_top5_share": 0.09076467119253402,
+      "positive_symbol_profit_top5_share": 0.20538871020198446,
+      "profit_factor": 0.7558190875353678,
+      "sessions": 730,
+      "sharpe": -4.365573145682721,
+      "short_pnl": -10678.726709621427,
+      "sortino": -5.713971423402918,
+      "spread_slippage": 0.0,
+      "total_return": -0.6766447378871425,
+      "trades": 11533,
+      "turnover": 57824231.68257207,
+      "win_rate": 0.12113066851643112
+    },
+    "holdout_broker": {
+      "ambiguous_trades": 0,
+      "annual_vol": 0.04260898575797163,
+      "beta": 0.05544784909355807,
+      "borrow": 0.0,
+      "break_even_additional_bp_side": -3.7380288225948597,
+      "break_even_all_in_bp_side": 1.4019732280865698,
+      "cagr_252": -0.12627385222873877,
+      "calmar": -0.38173917547119984,
+      "carry_session_count": 0,
+      "drawdown_sessions": 729,
+      "expectancy": -0.7775446894040752,
+      "fees": 303.0399217115368,
+      "first": "2024-01-02",
+      "gross_exposure_time_mean": 0.12386049428583087,
+      "last": "2026-11-27",
+      "long_pnl": -8091.130037938806,
+      "long_trades": 10406,
+      "max_drawdown": -0.3307856786583997,
+      "mc_drawdown_5_50_95": [
+        -0.4026699590966504,
+        -0.33417319227610187,
+        -0.24953580761957608
+      ],
+      "mc_loss_frequency": 1.0,
+      "mc_terminal_return_5_50_95": [
+        -0.39827981278461455,
+        -0.32714036924301737,
+        -0.23631354811066252
+      ],
+      "mean_daily_95ci": [
+        -0.0007238207556710625,
+        -0.00033009560970905346
+      ],
+      "mean_loss": -3.586052904455228,
+      "mean_win": 18.126678511460295,
+      "off_index_slot_share": 0.0,
+      "partially_filled_entries": 242,
+      "peak_gross": 0.9948477492022135,
+      "pnl": -8091.130037938805,
+      "positive_day_profit_top5_share": 0.14837921117822953,
+      "positive_symbol_profit_top5_share": 0.2878403864345723,
+      "profit_factor": 0.7509627620162115,
+      "sessions": 730,
+      "sharpe": -3.1460495781642406,
+      "short_pnl": 0.0,
+      "sortino": -5.038959193916019,
+      "spread_slippage": 10822.723672177975,
+      "total_return": -0.3236452015175516,
+      "trades": 10406,
+      "turnover": 21645445.82703917,
+      "win_rate": 0.12934845281568325
+    }
+  },
+  "residuals": {
+    "holdout": {
+      "academic": [],
+      "broker": []
+    }
+  },
+  "signal_manifest": "54b8acbbfa357bebaf14ec284827ae2088e1e25d1939588347737dd67c5810fd",
+  "source_code": {
+    "breadth.py": "107ae1204c92f0a97a9ecc5a655e68260b94f5405fa5637c25572117ebbfde99",
+    "broad_replay.py": "c00d7a2f641e4d558616a14279bb2551511ef483aa5aece675dd6ba53ccc13a0",
+    "directories.py": "cc38b737bac0510950a7093c6eeb14ddaa5c340bd16af2a1c1cb01f21a1ef77a",
+    "engine.py": "6af2e3c50c4465358dcbf0e8e0d7c34aa5baef4e947b22ea42c3a49eedc487c1",
+    "replay.py": "5b0fa66f0fa9275bdcb64e25ebecd527aa7b60220c7e8772bb573f1f86293e1d",
+    "strategy.py": "9a00a59b2b8e4b79b1d7e33dc94c0b70112689ed5358d0535cc8c7bc454de602"
+  }
+}

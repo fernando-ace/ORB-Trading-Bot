@@ -18,6 +18,10 @@ In 2016–2017, the native cache contained 92,546,941 of 98,923,650 expected con
 
 The identity sensitivity replay keeps the frozen academic and broker configurations on the same 503 sessions. It replaces only the nine labels confirmed by issuer records and uses the then-traded symbol up to its verified change date. When both labels occur in a snapshot, the roster retains the historical ticker once. It uses matching raw SIP minute bars, lagged daily references and the same entry and exit engine. This data-quality comparison was chosen after the original checkpoint became available. It includes 82 academic and 75 broker selections under the verified historical tickers. Those counts include selections where the old ticker also appeared in the original snapshot. [Replay code](../orb/alias_replay.py) · [Completed result](../evidence/alias_replay.json)
 
+## Authenticated holdout
+
+The authenticated holdout verified 744 opening-history receipts, including 14 warmup sessions, and 730 sets of selected paths. Their 1,695 path pages contain 13,611,490 minute bars. The paths include the frozen selections, previous-session candidates for liquidation, and SPY. These counts describe acquired paths. Full intraday coverage for every unselected constituent would require a separate acquisition. [Holdout verification](../evidence/holdout_verification.json)
+
 ## Independent archive
 
 The pinned 604,208,214-row archive covers 642 regular-session symbols overall. Of 742 dated target members, it represents 515 at least once. Only 1,115,433 of 1,332,134 target member-sessions have any bar. The last complete session is July 7, 2026. Archive author documentation names the Alpaca Historical Bars API, but omits feed, adjustment, and mapping choices. This series cannot establish consolidated-market replication or establish that the omitted names are a random sample. The public implementation reports two stale academic closing marks in the original period. These are valuations with unresolved execution. [Publisher's card](https://huggingface.co/datasets/CryptoSpartan/stocks_bars_1m) · [Coverage receipt](../evidence/independent_summary.json)

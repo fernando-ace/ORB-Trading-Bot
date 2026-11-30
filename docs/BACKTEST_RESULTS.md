@@ -1,6 +1,26 @@
 # Backtest results
 
-**Interim verdict — INCONCLUSIVE for the published full-market strategy.** The independently implemented restricted-panel rule lost money in both periods. The authenticated SIP comparison and the wider-universe ranking experiment are in progress. The evidence assessed so far does not justify paper trading.
+**Verdict for the tested large-cap profiles — NOT VIABLE.** Both profiles lost money on the authenticated 2024–2026 SIP holdout and in every calendar-year slice. The 2016–2023 native study and wider-universe experiment continue. The published full-market claim remains unresolved.
+
+## Authenticated SIP holdout
+
+The two-stage native acquisition applied the frozen five-minute rules to dated S&P 500 opening histories. It then acquired full-session SIP minute bars for the selected symbols and their prior-session carry candidates. The ledger spans every scheduled session from January 2, 2024 through November 27, 2026. Starting capital was $25,000 per profile. All 21,939 completed trades and 1,460 portfolio-day rows reconciled. Both portfolios closed every session flat. [Frozen outcome and metrics](../evidence/selected_holdout.json) · [Data and ledger verification](../evidence/holdout_verification.json)
+
+| Profile | Sessions | Trades | Net return | Annualized return | Sharpe | Max drawdown |
+|---|---:|---:|---:|---:|---:|---:|
+| Academic approximation | 730 | 11,533 | −67.66% | −32.28% | −4.37 | −67.71% |
+| Broker-constrained | 730 | 10,406 | −32.36% | −12.63% | −3.15 | −33.08% |
+| Adjusted SPY buy and hold | 730 | | +58.25% | | | |
+
+| Period | Academic approximation | Broker-constrained |
+|---|---:|---:|
+| 2024 | −32.67% | −17.30% |
+| 2025 | −31.71% | −14.83% |
+| 2026 through Nov. 27 | −29.67% | −3.97% |
+
+The academic ledger lost $6,237 on longs and $10,679 on shorts. The broker ledger lost $8,091 taking longs only, with one-times gross leverage and no trades flagged as ambiguous at entry. The paired profiles differ on multiple controls, so this contrast cannot attribute the outcome to leverage or borrowing alone. [Direction attribution and metrics](../evidence/selected_holdout.json)
+
+## Independent public archive results
 
 | Independent archive scenario | Period | Sessions | Completed trades | Net total return | Annualized return | Sharpe | Max drawdown |
 |---|---|---:|---:|---:|---:|---:|---:|

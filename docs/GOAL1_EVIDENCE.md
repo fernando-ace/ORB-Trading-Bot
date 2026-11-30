@@ -1,6 +1,6 @@
 # Goal 1 evidence
 
-**Status in progress.** The independent holdout and engineering audit are complete. The authenticated large-cap and wider-cohort runs are being collected and evaluated through the research cutoff. Interim evidence supports continued offline investigation.
+**Status in progress.** The authenticated and independent large-cap holdouts, ticker identity diagnostic, and engineering audit are complete. The 2016–2023 native full-panel study and the wider-cohort run continue.
 
 | Requirement | Evidence |
 |---|---|
@@ -8,6 +8,7 @@
 | Published strategy and alternatives | [Research](RESEARCH.md), [strategy decisions](STRATEGY.md), [engine choice](ARCHITECTURE.md) |
 | Historical data and account entitlements | [Authenticated probe](../evidence/alpaca_access.json), [data-quality review](DATA_QUALITY.md), [daily and action receipts](../evidence/reference.json) |
 | Independent estimation | Frozen implementation `a547c72` and [results](../evidence/independent_summary.json), including two period resets and 59,392 trades across both models |
+| Authenticated SIP holdout | [730-session result](../evidence/selected_holdout.json), [reconciliation of 21,939 trades and 1,460 portfolio-day rows](../evidence/holdout_verification.json), [verifier](../evidence/verify_holdout.py) |
 | Independent implementation audit | [Report](AUDIT.md), [reconstruction script](../evidence/audit_reconcile.py), [corrected evidence](../evidence/audit_corrected_pilot.json) |
 | Execution sensitivity | [Sampled entry quotes](../evidence/execution_check.json), [80 ambiguous tick sequences](../evidence/stop_sequence.json), [selected-path parity](../evidence/selected_parity.json) |
 | Wider-universe selection | [Post hoc scope](BREADTH_PROTOCOL.md), [dated roster receipts](../evidence/breadth_directories.json) |
@@ -18,4 +19,4 @@ The native data download and calculation use per-page and per-day checkpoints. R
 
 ## Interim recommendation for Goal 2
 
-Keep the next milestone in offline research. The constrained model lost money in each reported period, and the native academic checkpoint's net edge is smaller than the median adverse entry quote difference measured in the SIP sample. Finish the frozen native comparisons before deciding whether any result merits a quote-and-trade replay. Evidence needed for an autonomy decision includes corrected as-of bars, exchange ticker histories, historical or forward-recorded borrow eligibility, measured latency and positive results after execution costs on dates outside the study. Real-time IEX access supports a different, single-venue research question. A 09:35 consolidated-volume ranking needs consolidated data available at decision time.
+Keep the next milestone in offline research. The native constrained holdout lost 32.36% across 730 sessions. It would take a 3.74 bp one-way reduction in modeled friction to break even at the observed turnover and fills. Complete the wider-universe comparison before committing to further execution research. A candidate for autonomy would need verified historical identities and contemporaneous bars, documented borrow eligibility for any shorts, measured latency and a fresh positive holdout after costs. Real-time IEX access supports a single-venue research design. A 09:35 consolidated-volume ranking needs consolidated data available at decision time.

@@ -40,6 +40,13 @@ The read-only acquisition CLI also accepts `minute`, `daily`, `quotes`, `trades`
 
 To get the same frozen holdout selection with fewer data requests, run `python -m orb.selected_panel`. It acquires five-minute histories for all dated constituents and full minute paths for the selected names. A seven-session study diagnostic reconciled both models to full-panel replay. The two-stage route uses the last observed regular-session price to value any overnight residual. [Parity result](evidence/selected_parity.json)
 
+The existing report includes the completed 730-session native holdout and the 2016–2017 study checkpoint. Rebuild and verify it from the preserved data cache as follows.
+
+```powershell
+.venv/Scripts/python evidence/verify_holdout.py
+.venv/Scripts/python -m orb.report --study-through 2017-12-29 --selected-holdout evidence/selected_holdout.json --html reports/orb.html --metrics data/native_holdout_metrics.json
+```
+
 Run `python -m orb.alias_replay` after the 2016–2017 raw SIP cache is complete to sensitivity-test nine issuer-verified historical tickers. The run stores its derived data in a separate directory and records the source manifests. [Identity sensitivity](docs/DATA_QUALITY.md)
 
 ## Reproduce the independent and broader checks
