@@ -145,9 +145,9 @@ def eligibility() -> pd.DataFrame:
     return pd.concat(pieces, ignore_index=True).sort_values(["date", "symbol"])
 
 
-def open_batch(job: tuple) -> str:
+def open_batch(job: tuple, root: Path = ROOT) -> str:
     day, bounds, names = job
-    folder = ROOT / "open" / day
+    folder = root / "open" / day
     folder.mkdir(parents=True, exist_ok=True)
     path = folder / "opening.parquet"
     receipt = folder / "receipt.json"
@@ -166,7 +166,7 @@ def open_batch(job: tuple) -> str:
             symbols,
             start.isoformat(),
             (start + pd.Timedelta(minutes=5, seconds=-1)).isoformat(),
-            root=ROOT / "api",
+            root=root / "api",
             batch_size=650,
         )
         if symbols
@@ -232,15 +232,21 @@ def prepare_open(workers: int) -> None:
                 print(f"Verified opening windows through {day}", flush=True)
 
 
-def plan() -> pd.DataFrame:
+def plan(
+    eligible: pd.DataFrame,
+    grid: pd.DataFrame,
+    root: Path = ROOT,
+    from_date: str = "2016-01-04",
+) -> pd.DataFrame:
     configs = design(True)
-    eligible = eligibility().set_index(["date", "symbol"])
+    eligible = eligible.set_index(["date", "symbol"])
+    active_dates = set(eligible.index.get_level_values(0))
     history: deque = deque(maxlen=14)
     signals = []
     receipts = {}
-    for d in sessions("2016-01-04", END).index:
+    for d in grid.index:
         day = str(d.date())
-        path = ROOT / "open" / day / "opening.parquet"
+        path = root / "open" / day / "opening.parquet"
         rec = path.with_name("receipt.json")
         receipts[day] = digest(rec)
         if digest(path) != json.loads(rec.read_text())["sha256"]:
@@ -252,7 +258,7 @@ def plan() -> pd.DataFrame:
             else pd.Series(dtype=float)
         )
         history.append(bars.v)
-        if d not in eligible.index.get_level_values(0):
+        if day < from_date or d not in active_dates:
             continue
         f = eligible.loc[d]
         names = f.index.to_numpy()
@@ -292,25 +298,26 @@ def plan() -> pd.DataFrame:
             "adv",
         ],
     )
-    out.to_parquet(ROOT / "signals.parquet", index=False)
+    out.to_parquet(root / "signals.parquet", index=False)
     write_json(
-        ROOT / "signal_manifest.json",
+        root / "signal_manifest.json",
         {
-            "features": digest(ROOT / "features.json"),
+            "features": digest(root / "features.json"),
             "opens": receipts,
-            "signals": digest(ROOT / "signals.parquet"),
+            "signals": digest(root / "signals.parquet"),
             "configs": {k: c.model_dump() for k, c in configs.items()},
         },
     )
     return out
 
 
-def paths(workers: int) -> None:
-    sig = plan()
+def prepare_paths(
+    sig: pd.DataFrame, grid: pd.DataFrame, workers: int, root: Path = ROOT
+) -> None:
     grouped = sig.groupby("date").symbol.agg(set).to_dict()
     jobs = []
     previous: set[str] = set()
-    for d, b in sessions("2016-01-04", END).iterrows():
+    for d, b in grid.iterrows():
         day = str(d.date())
         picks = grouped.get(day, set())
         # One extra day of paths permits realistic next-session exits.
@@ -320,10 +327,15 @@ def paths(workers: int) -> None:
         previous = picks
     with ThreadPoolExecutor(workers) as pool:
         for i, day in enumerate(
-            pool.map(lambda j: fetch_day(j, ROOT / "paths"), jobs), 1
+            pool.map(lambda j: fetch_day(j, root / "paths"), jobs), 1
         ):
             if i % 100 == 0:
                 print(f"Acquired selected paths through {day}", flush=True)
+
+
+def paths(workers: int) -> None:
+    grid = sessions("2016-01-04", END)
+    prepare_paths(plan(eligibility(), grid), grid, workers)
 
 
 def main() -> None:
