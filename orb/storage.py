@@ -2,6 +2,7 @@
 
 import hashlib
 import json
+import time
 from pathlib import Path
 from tempfile import NamedTemporaryFile
 
@@ -19,7 +20,18 @@ def write_json(path: Path, value: object) -> None:
     with NamedTemporaryFile("w", encoding="utf-8", dir=path.parent, delete=False) as f:
         json.dump(value, f, sort_keys=True, indent=2, allow_nan=False)
         f.write("\n")
-    Path(f.name).replace(path)
+    temp = Path(f.name)
+    try:
+        for attempt in range(8):
+            try:
+                temp.replace(path)
+                break
+            except PermissionError:
+                if attempt == 7:
+                    raise
+                time.sleep(0.05 * 2**attempt)
+    finally:
+        temp.unlink(missing_ok=True)
 
 
 def sessions(start: str, end: str) -> pd.DataFrame:
