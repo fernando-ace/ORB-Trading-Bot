@@ -1,0 +1,17 @@
+{
+  "checked_utc": "2026-11-30T03:10:52.957183+00:00",
+  "checks": {
+    "iex_historical": {
+      "returned_SPY": false
+    },
+    "iex_latest_quote": {
+      "returned_SPY": true
+    },
+    "sip_historical": {
+      "returned_SPY": true
+    },
+    "sip_latest_quote": {
+      "error": "Market data HTTP 403"
+    }
+  }
+}

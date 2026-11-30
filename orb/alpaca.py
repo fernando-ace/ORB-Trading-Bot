@@ -1,0 +1,186 @@
+"""Read-only Alpaca stock data. Every checkpoint belongs to one exact query."""
+
+import argparse
+import hashlib
+import json
+import os
+import time
+from datetime import UTC, datetime
+from pathlib import Path
+
+import pandas as pd
+import requests
+from dotenv import load_dotenv
+
+from .storage import digest, write_json
+
+ROOT = "https://data.alpaca.markets"
+KINDS = {
+    "minute": "bars",
+    "daily": "bars",
+    "quotes": "quotes",
+    "trades": "trades",
+    "actions": "corporate_actions",
+}
+
+
+class MarketData:
+    def __init__(self) -> None:
+        load_dotenv(Path(".env"), interpolate=False)
+        key, secret = os.getenv("ALPACA_API_KEY"), os.getenv("ALPACA_SECRET_KEY")
+        if not key or not secret:
+            raise RuntimeError("Alpaca credentials unavailable")
+        self.client = requests.Session()
+        self.client.headers.update(
+            {"APCA-API-KEY-ID": key, "APCA-API-SECRET-KEY": secret}
+        )
+        self.last = 0.0
+
+    def get(self, path: str, params: dict) -> dict:
+        for attempt in range(7):
+            time.sleep(max(0.0, 0.33 - (time.monotonic() - self.last)))
+            self.last = time.monotonic()
+            try:
+                r = self.client.get(
+                    ROOT + path, params=params, timeout=(10, 90), allow_redirects=False
+                )
+            except (requests.Timeout, requests.ConnectionError):
+                if attempt == 6:
+                    raise RuntimeError("Market data transport unavailable") from None
+                time.sleep(2**attempt)
+                continue
+            if r.status_code == 200:
+                return r.json()
+            if r.status_code not in (429, 500, 502, 503, 504):
+                raise RuntimeError(f"Market data HTTP {r.status_code}")
+            time.sleep(max(2**attempt, int(r.headers.get("Retry-After", "0"))))
+        raise RuntimeError("Market data retry limit reached")
+
+
+def collect(
+    api: MarketData,
+    kind: str,
+    feed: str,
+    symbols: list[str],
+    start: str,
+    end: str,
+    root: Path = Path("data/alpaca"),
+) -> list[Path]:
+    if feed not in {"iex", "sip"} or kind not in KINDS or not symbols:
+        raise ValueError("Specify a stock data type, explicit feed and symbols")
+    field = KINDS[kind]
+    names = sorted(set(symbols))
+    outputs = []
+    for i in range(0, len(names), 50):
+        batch = names[i : i + 50]
+        params = {"symbols": ",".join(batch), "start": start, "end": end}
+        if kind == "actions":
+            path = "/v1/corporate-actions"
+            params["limit"] = "1000"
+        else:
+            path = "/v2/stocks/" + field
+            params.update(feed=feed, limit="10000", asof="-")
+            if field == "bars":
+                params.update(
+                    timeframe="1Min" if kind == "minute" else "1Day", adjustment="raw"
+                )
+        request = {"path": path, "params": params.copy()}
+        key = hashlib.sha256(json.dumps(request, sort_keys=True).encode()).hexdigest()[
+            :24
+        ]
+        folder = root / kind / key
+        folder.mkdir(parents=True, exist_ok=True)
+        manifest = folder / "manifest.json"
+        if manifest.exists():
+            state = json.loads(manifest.read_text())
+            if state["request"] != request or any(
+                digest(folder / p["name"]) != p["sha256"] for p in state["pages"]
+            ):
+                raise ValueError("Market data checkpoint failed integrity check")
+        else:
+            state = {"request": request, "pages": [], "complete": False, "next": None}
+        seen = {p.get("cursor") for p in state["pages"]}
+        while not state["complete"]:
+            token = state["next"]
+            if token in seen:
+                raise ValueError("Repeated pagination cursor")
+            seen.add(token)
+            page = api.get(path, params | ({"page_token": token} if token else {}))
+            groups = page[field] or {}
+            index = "action_type" if kind == "actions" else "symbol"
+            rows = [
+                dict(row, **{index: group})
+                for group, items in groups.items()
+                for row in items
+            ]
+            dest = folder / f"{len(state['pages']):05d}.parquet"
+            temp = dest.with_suffix(".partial")
+            pd.DataFrame(rows).to_parquet(temp, index=False)
+            temp.replace(dest)
+            state["pages"].append(
+                {
+                    "name": dest.name,
+                    "sha256": digest(dest),
+                    "rows": len(rows),
+                    "cursor": token,
+                }
+            )
+            state.update(
+                next=page.get("next_page_token"),
+                complete=not page.get("next_page_token"),
+            )
+            write_json(manifest, state)
+        outputs.append(manifest)
+    return outputs
+
+
+def probe(api: MarketData) -> dict:
+    result: dict = {"checked_utc": datetime.now(UTC).isoformat(), "checks": {}}
+    for feed in ("sip", "iex"):
+        for label, path, params in (
+            (
+                "historical",
+                "/v2/stocks/bars",
+                {
+                    "timeframe": "1Min",
+                    "start": "2016-01-04T14:30:00Z",
+                    "end": "2016-01-04T14:31:00Z",
+                },
+            ),
+            ("latest_quote", "/v2/stocks/quotes/latest", {}),
+        ):
+            try:
+                data = api.get(path, {"symbols": "SPY", "feed": feed} | params)
+                observations = data.get("bars", data.get("quotes", {})) or {}
+                result["checks"][f"{feed}_{label}"] = {
+                    "returned_SPY": bool(observations.get("SPY"))
+                }
+            except RuntimeError as e:
+                result["checks"][f"{feed}_{label}"] = {"error": str(e)}
+    return result
+
+
+def main() -> None:
+    p = argparse.ArgumentParser()
+    p.add_argument("kind", choices=["probe", *KINDS])
+    p.add_argument("--feed", choices=["sip", "iex"], default="sip")
+    p.add_argument("--symbols")
+    p.add_argument("--start")
+    p.add_argument("--end")
+    a = p.parse_args()
+    api = MarketData()
+    if a.kind == "probe":
+        result = probe(api)
+        write_json(Path("evidence/alpaca_access.json"), result)
+        print(json.dumps(result))
+    elif a.symbols and a.start and a.end:
+        for manifest in collect(
+            api, a.kind, a.feed, a.symbols.split(","), a.start, a.end
+        ):
+            print(manifest)
+    else:
+        p.error("Downloads require --symbols, --start and --end")
+
+
+if __name__ == "__main__":
+    main()
