@@ -15,7 +15,7 @@ import pyarrow.parquet as pq
 from plotly.offline import get_plotlyjs
 
 from .statistics import drawdown, paired_tests, performance
-from .storage import digest, write_json
+from .storage import digest, sessions, write_json
 
 COLORS = {
     "academic": "#006d77",
@@ -27,18 +27,44 @@ COLORS = {
 }
 
 
-def read_run(path: Path) -> tuple:
-    result = json.loads((path / "result.json").read_text())
+def read_run(path: Path, through: str | None = None) -> tuple:
     protocol = json.loads((path / "protocol.json").read_text())
-    if (
-        digest(path / "protocol.json") != result["protocol_sha256"]
-        or digest(path / "dataset.json") != result["dataset_sha256"]
-    ):
-        raise ValueError("Run provenance mismatch")
-    shards = sorted(path.glob("*/complete.json"))
+    if through is None:
+        result = json.loads((path / "result.json").read_text())
+        if (
+            digest(path / "protocol.json") != result["protocol_sha256"]
+            or digest(path / "dataset.json") != result["dataset_sha256"]
+        ):
+            raise ValueError("Run provenance mismatch")
+        shards = sorted(path.glob("*/complete.json"))
+    else:
+        if not protocol["start"] <= through <= protocol["end"]:
+            raise ValueError("Checkpoint cutoff outside registered interval")
+        dates = sessions(protocol["start"], through).index
+        shards = [path / d.date().isoformat() / "complete.json" for d in dates]
     root = hashlib.sha256(
         json.dumps({p.parent.name: digest(p) for p in shards}, sort_keys=True).encode()
     ).hexdigest()
+    if through is not None:
+        source_hashes = {}
+        from .panel import ROOT
+
+        for shard in shards:
+            day = shard.parent.name
+            sha = digest(ROOT / day[:4] / day / "manifest.json")
+            if sha != json.loads(shard.read_text())["manifest"]:
+                raise ValueError(f"Minute source changed on {day}")
+            source_hashes[day] = sha
+        result = {
+            "protocol_sha256": digest(path / "protocol.json"),
+            "dataset_sha256": hashlib.sha256(
+                json.dumps(source_hashes, sort_keys=True).encode()
+            ).hexdigest(),
+            "ledger_root": root,
+            "sessions": len(shards),
+            "residual": json.loads(shards[-1].read_text())["carry"],
+            "checkpoint_through": through,
+        }
     if root != result["ledger_root"] or len(shards) != result["sessions"]:
         raise ValueError("Incomplete result ledger")
     files: dict[str, list[str]] = {"daily": [], "trades": []}
@@ -87,18 +113,11 @@ def analysis(
             },
         }
     regimes = {}
-    for key, group in data.dropna(subset=["spy_lag_vol", "spy_lag_trend"]).groupby(
+    classified = data.dropna(subset=["spy_lag_vol", "spy_lag_trend"])
+    for key, group in classified.groupby(
         [
-            np.where(
-                data.dropna(subset=["spy_lag_vol", "spy_lag_trend"]).spy_lag_vol > 0.2,
-                "vol>20%",
-                "vol<=20%",
-            ),
-            np.where(
-                data.dropna(subset=["spy_lag_vol", "spy_lag_trend"]).spy_lag_trend > 0,
-                "rising",
-                "falling",
-            ),
+            np.where(classified.spy_lag_vol > 0.2, "vol>20%", "vol<=20%"),
+            np.where(classified.spy_lag_trend > 0, "rising", "falling"),
         ]
     ):
         regimes[" / ".join(key)] = {
@@ -109,6 +128,7 @@ def analysis(
         "protocol_sha256": result["protocol_sha256"],
         "ledger_root": result["ledger_root"],
         "dataset_sha256": result["dataset_sha256"],
+        "checkpoint_through": result.get("checkpoint_through"),
         "residual_positions": result["residual"],
         "models": rows,
         "walk_forward": folds,
@@ -237,17 +257,62 @@ def plots(daily: pd.DataFrame, trades: pd.DataFrame, stats: dict) -> list[str]:
                 "Percent",
             )
         )
+    core = pd.DataFrame({m: stats["models"][m] for m in ("academic", "broker")})
+    fig = go.Figure()
+    for model in core:
+        v = core[model]
+        fig.add_bar(
+            name=model,
+            x=[
+                "Long net P&L",
+                "Short net P&L",
+                "Fees",
+                "Spread and slippage",
+                "Borrow",
+            ],
+            y=[v.long_pnl, v.short_pnl, v.fees, v.spread_slippage, v.borrow],
+        )
+    blocks.append(fig_html(fig, "Trade attribution and modeled costs", "USD"))
+    fig = go.Figure()
+    for model in core:
+        vals = np.asarray(core[model]["mc_drawdown_5_50_95"]) * 100
+        fig.add_scatter(
+            x=["5th percentile", "Median", "95th percentile"], y=vals, name=model
+        )
+    blocks.append(
+        fig_html(fig, "Maximum drawdown in 2,000 block-resampled paths", "Percent")
+    )
+    if stats["regimes"]:
+        regimes = pd.DataFrame(stats["regimes"]).T
+        fig = go.Figure(
+            go.Bar(
+                x=regimes.index,
+                y=regimes.mean_daily * 10000,
+                text=regimes.sessions.astype(int).astype(str) + " days",
+            )
+        )
+        blocks.append(
+            fig_html(fig, "Academic return by prior market regime", "Mean daily bp")
+        )
     return blocks
 
 
-def build(study: Path, holdout: Path | None, output: Path, metrics: Path) -> None:
+def build(
+    study: Path,
+    holdout: Path | None,
+    output: Path,
+    metrics: Path,
+    through: str | None = None,
+) -> None:
     output.parent.mkdir(parents=True, exist_ok=True)
     sections = []
     analyses = {}
     for label, path in [("Study", study), ("Holdout", holdout)]:
         if path is None:
             continue
-        daily, trades, proto, res = read_run(path)
+        daily, trades, proto, res = read_run(
+            path, through if label == "Study" else None
+        )
         stats = analysis(daily, trades, proto, res)
         analyses[label] = stats
         lead = stats["models"]["academic"]
@@ -274,6 +339,13 @@ def build(study: Path, holdout: Path | None, output: Path, metrics: Path) -> Non
             + "</div>"
             + "<details><summary>Scenario statistics · returns in decimal units</summary>"
             + summary.to_html(float_format=lambda v: f"{v:,.4f}", border=0)
+            + "</details><details><summary>Risk, exposure and execution metrics</summary>"
+            + pd.DataFrame(
+                {m: stats["models"][m] for m in ("academic", "broker")}
+            ).to_html(border=0)
+            + "</details><details><summary>Annual forward validation and paired tests</summary>"
+            + pd.DataFrame(stats["walk_forward"]).T.to_html(border=0)
+            + pd.DataFrame(stats["paired_improvements"]).T.to_html(border=0)
             + "</details>"
         )
     independent = json.loads(Path("evidence/independent_summary.json").read_text())
@@ -312,6 +384,28 @@ def build(study: Path, holdout: Path | None, output: Path, metrics: Path) -> Non
         + "".join(charts)
         + "</div>"
     )
+    breadth_receipt = Path("evidence/breadth_results.json")
+    if breadth_receipt.exists():
+        breadth = json.loads(breadth_receipt.read_text())
+        for file, sha in breadth["files"].items():
+            if digest(Path(file)) != sha:
+                raise ValueError("Wider cohort result digest mismatch")
+        frame = pd.read_parquet("data/breadth/results/daily.parquet")
+        charts = []
+        for period, subset in frame.groupby(
+            np.where(frame.date < "2024", "Study", "Subsequent period"), sort=False
+        ):
+            curves_frame = subset.pivot(index="date", columns="model", values="return")
+            charts.append(curves(curves_frame, f"Wider cohort · {period}"))
+        sections.append(
+            "<h2>Exchange-directory cohort</h2><p>Additional universe chosen after the independent "
+            "archive results were available. Early rosters can miss new listings. Capital resets "
+            "in January 2024.</p><div class='charts'>" + "".join(charts) + "</div>"
+        )
+        analyses["Breadth"] = {
+            "receipt_sha256": digest(breadth_receipt),
+            "models": breadth["models"],
+        }
     write_json(metrics, analyses)
     style = "body{font:16px/1.5 Arial,sans-serif;color:#172f39;max-width:1450px;margin:auto;padding:2vw}h1{font:42px Georgia}h2{margin-top:2em}p{max-width:90ch}.charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,530px),1fr));gap:14px}details{overflow:auto;margin:1em 0}td,th{padding:.3em .7em;text-align:right}summary{cursor:pointer}"
     output.write_text(
@@ -331,11 +425,14 @@ def build(study: Path, holdout: Path | None, output: Path, metrics: Path) -> Non
 def main() -> None:
     p = argparse.ArgumentParser()
     p.add_argument("--study", type=Path, default=Path("data/study"))
+    p.add_argument(
+        "--study-through", help="Report verified completed shards through this date"
+    )
     p.add_argument("--holdout", type=Path)
     p.add_argument("--html", type=Path, default=Path("reports/orb.html"))
     p.add_argument("--metrics", type=Path, default=Path("evidence/metrics.json"))
     a = p.parse_args()
-    build(a.study, a.holdout, a.html, a.metrics)
+    build(a.study, a.holdout, a.html, a.metrics, a.study_through)
 
 
 if __name__ == "__main__":
