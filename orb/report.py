@@ -1,0 +1,342 @@
+"""Offline Plotly research report from verified ledgers."""
+
+import argparse
+import hashlib
+import html
+import json
+from pathlib import Path
+
+import duckdb
+import numpy as np
+import pandas as pd
+import plotly.graph_objects as go
+import plotly.io as pio
+import pyarrow.parquet as pq
+from plotly.offline import get_plotlyjs
+
+from .statistics import drawdown, paired_tests, performance
+from .storage import digest, write_json
+
+COLORS = {
+    "academic": "#006d77",
+    "broker": "#c04e22",
+    "SPY": "#364668",
+    "unfiltered": "#78528a",
+    "randomized": "#a07627",
+    "momentum": "#387b49",
+}
+
+
+def read_run(path: Path) -> tuple:
+    result = json.loads((path / "result.json").read_text())
+    protocol = json.loads((path / "protocol.json").read_text())
+    if (
+        digest(path / "protocol.json") != result["protocol_sha256"]
+        or digest(path / "dataset.json") != result["dataset_sha256"]
+    ):
+        raise ValueError("Run provenance mismatch")
+    shards = sorted(path.glob("*/complete.json"))
+    root = hashlib.sha256(
+        json.dumps({p.parent.name: digest(p) for p in shards}, sort_keys=True).encode()
+    ).hexdigest()
+    if root != result["ledger_root"] or len(shards) != result["sessions"]:
+        raise ValueError("Incomplete result ledger")
+    files: dict[str, list[str]] = {"daily": [], "trades": []}
+    for p in shards:
+        state = json.loads(p.read_text())
+        for k, paths in files.items():
+            f = p.parent / (k + ".parquet")
+            if digest(f) != state["outputs"][f.name]:
+                raise ValueError(f"Ledger digest mismatch {f}")
+            if pq.ParquetFile(f).metadata.num_columns:
+                paths.append(str(f))
+    with duckdb.connect() as conn:
+        daily = conn.read_parquet(files["daily"], union_by_name=True).df()
+        trades = conn.read_parquet(files["trades"], union_by_name=True).df()
+    return daily.sort_values(["model", "date"]), trades, protocol, result
+
+
+def compounded(x: pd.Series) -> float:
+    return float(np.prod(1 + x) - 1)
+
+
+def analysis(
+    daily: pd.DataFrame, trades: pd.DataFrame, protocol: dict, result: dict
+) -> dict:
+    rows = {
+        m: performance(g, trades[trades.model == m]) for m, g in daily.groupby("model")
+    }
+    matrix = daily.pivot(index="date", columns="model", values="return").sort_index()
+    data = daily[daily.model == "academic"].copy()
+    data["year"] = data.date.str[:4]
+    folds = {}
+    for year, g in data.groupby("year"):
+        training = data[data.year < year]
+        if len(training) < 500:
+            continue
+        boundary = training.spy_lag_vol.median()
+        folds[str(year)] = {
+            "prior_sessions": len(training),
+            "forward_sessions": len(g),
+            "vol_split": float(boundary),
+            "forward_return": compounded(g["return"]),
+            "forward_spy": compounded(g.spy),
+            "vol_regimes": {
+                str(k): {"sessions": len(v), "mean": float(v["return"].mean())}
+                for k, v in g.groupby(g.spy_lag_vol > boundary)
+            },
+        }
+    regimes = {}
+    for key, group in data.dropna(subset=["spy_lag_vol", "spy_lag_trend"]).groupby(
+        [
+            np.where(
+                data.dropna(subset=["spy_lag_vol", "spy_lag_trend"]).spy_lag_vol > 0.2,
+                "vol>20%",
+                "vol<=20%",
+            ),
+            np.where(
+                data.dropna(subset=["spy_lag_vol", "spy_lag_trend"]).spy_lag_trend > 0,
+                "rising",
+                "falling",
+            ),
+        ]
+    ):
+        regimes[" / ".join(key)] = {
+            "sessions": len(group),
+            "mean_daily": float(group["return"].mean()),
+        }
+    return {
+        "protocol_sha256": result["protocol_sha256"],
+        "ledger_root": result["ledger_root"],
+        "dataset_sha256": result["dataset_sha256"],
+        "residual_positions": result["residual"],
+        "models": rows,
+        "walk_forward": folds,
+        "regimes": regimes,
+        "paired_improvements": paired_tests(matrix) if len(matrix.columns) > 2 else {},
+        "annual_returns": {
+            str(y): {str(k): compounded(v) for k, v in g.items()}
+            for y, g in matrix.groupby(matrix.index.str[:4])
+        },
+        "monthly_returns": {
+            str(y): {str(k): compounded(v) for k, v in g.items()}
+            for y, g in matrix.groupby(matrix.index.str[:7])
+        },
+        "benchmark_total_return": compounded(data.spy),
+        "mean_capital_utilization": {
+            m: (stats["gross_exposure_time_mean"] or 0)
+            / protocol["configs"][m]["leverage"]
+            for m, stats in rows.items()
+        },
+    }
+
+
+def fig_html(fig: go.Figure, title: str, ylabel: str = "") -> str:
+    fig.update_layout(
+        title=title,
+        template="plotly_white",
+        height=360,
+        margin={"l": 54, "r": 22, "t": 58, "b": 45},
+        yaxis_title=ylabel,
+        font={"family": "Arial", "size": 12},
+        legend={"orientation": "h", "y": -0.18},
+    )
+    return pio.to_html(
+        fig,
+        full_html=False,
+        include_plotlyjs=False,
+        config={"responsive": True, "displaylogo": False},
+    )
+
+
+def curves(frame: pd.DataFrame, title: str, underwater: bool = False) -> str:
+    fig = go.Figure()
+    for name, s in frame.items():
+        vals = drawdown(s.to_numpy())[0] if underwater else (1 + s).cumprod() - 1
+        fig.add_scatter(
+            x=frame.index,
+            y=vals * 100,
+            name=name,
+            mode="lines",
+            line={"color": COLORS.get(str(name))},
+        )
+    return fig_html(fig, title, "Percent")
+
+
+def plots(daily: pd.DataFrame, trades: pd.DataFrame, stats: dict) -> list[str]:
+    d = daily.pivot(index="date", columns="model", values="return").sort_index()
+    selected = [m for m in COLORS if m in d]
+    comp = d[selected].copy()
+    comp["SPY"] = daily[daily.model == "academic"].set_index("date").spy
+    blocks = [
+        curves(comp, "Cumulative net return"),
+        curves(comp, "Drawdown from peak", True),
+    ]
+    heat = (
+        pd.Series({k: v["academic"] for k, v in stats["monthly_returns"].items()})
+        .rename("return")
+        .to_frame()
+    )
+    heat["year"], heat["month"] = heat.index.str[:4], heat.index.str[5:]
+    table = heat.pivot(index="year", columns="month", values="return")
+    fig = go.Figure(
+        go.Heatmap(
+            z=table.to_numpy() * 100,
+            x=table.columns,
+            y=table.index,
+            zmid=0,
+            colorscale="RdBu",
+        )
+    )
+    blocks.append(fig_html(fig, "Academic monthly net returns (%)"))
+    t = trades[trades.model == "academic"]
+    hist, edges = np.histogram(t.net, bins=65)
+    blocks.append(
+        fig_html(
+            go.Figure(
+                go.Bar(
+                    x=(edges[:-1] + edges[1:]) / 2,
+                    y=hist,
+                    marker_color=COLORS["academic"],
+                )
+            ),
+            "Net P&L per completed trade (USD)",
+            "Trades",
+        )
+    )
+    annual = pd.DataFrame(stats["annual_returns"]).T
+    if "window_10" in annual:
+        levels = [
+            "academic",
+            "window_10",
+            "window_15",
+            "window_30",
+            "rvol_floor_0",
+            "rvol_floor_1.5",
+            "rvol_floor_2",
+        ]
+        fig = go.Figure(
+            go.Heatmap(
+                z=annual[levels].T.to_numpy() * 100,
+                x=annual.index,
+                y=levels,
+                zmid=0,
+                colorscale="RdBu",
+            )
+        )
+        blocks.append(fig_html(fig, "Parameter sensitivity by year (%)"))
+        costs = [0, 2, 5, 10]
+        ret = [
+            stats["models"][k]["total_return"] * 100
+            for k in ["academic", "slippage_bp_2", "slippage_bp_5", "slippage_bp_10"]
+        ]
+        blocks.append(
+            fig_html(
+                go.Figure(go.Scatter(x=costs, y=ret, mode="lines+markers")),
+                "Net return by added basis points per side",
+                "Percent",
+            )
+        )
+    return blocks
+
+
+def build(study: Path, holdout: Path | None, output: Path, metrics: Path) -> None:
+    output.parent.mkdir(parents=True, exist_ok=True)
+    sections = []
+    analyses = {}
+    for label, path in [("Study", study), ("Holdout", holdout)]:
+        if path is None:
+            continue
+        daily, trades, proto, res = read_run(path)
+        stats = analysis(daily, trades, proto, res)
+        analyses[label] = stats
+        lead = stats["models"]["academic"]
+        is_full = (label == "Study" and lead["sessions"] == 2012) or (
+            label == "Holdout" and lead["last"] == "2026-11-27"
+        )
+        scope = "SIP dated constituent panel" if is_full else "SIP partial window"
+        summary = pd.DataFrame(stats["models"]).T[
+            [
+                "total_return",
+                "cagr_252",
+                "sharpe",
+                "max_drawdown",
+                "trades",
+                "break_even_additional_bp_side",
+            ]
+        ]
+        sections.append(
+            f"<h2>{label} · {scope}</h2><p>{lead['first']} through {lead['last']} · {lead['sessions']:,} sessions. "
+            f"SPY includes distributions. Gross exposure is measured at entry cost. "
+            f"Portfolio ledgers use {html.escape(res['ledger_root'][:16])}.</p>"
+            + "<div class='charts'>"
+            + "".join(plots(daily, trades, stats))
+            + "</div>"
+            + "<details><summary>Scenario statistics · returns in decimal units</summary>"
+            + summary.to_html(float_format=lambda v: f"{v:,.4f}", border=0)
+            + "</details>"
+        )
+    independent = json.loads(Path("evidence/independent_summary.json").read_text())
+    for name, sha in independent["files"].items():
+        if digest(Path("evidence") / name) != sha:
+            raise ValueError("Independent source digest mismatch")
+    archived = pd.read_parquet("evidence/independent_daily.parquet")
+    groups = archived.groupby(
+        np.where(archived.date < pd.Timestamp("2024-01-01"), "Study", "Holdout"),
+        sort=False,
+    )
+    charts = []
+    for label, g in groups:
+        d = g.pivot(index="date", columns="model", values="net_return")
+        charts.append(curves(d, f"Independent {label.lower()} · public archive"))
+    comparison = go.Figure()
+    comparison.add_bar(name="Original study", x=["Academic 2016–2023"], y=[1637])
+    comparison.add_bar(
+        name="Independent restricted panel",
+        x=["Academic 2016–2023"],
+        y=[100 * independent["study"]["academic"]["total_return"]],
+    )
+    if analyses["Study"]["models"]["academic"]["sessions"] == 2012:
+        comparison.add_bar(
+            name="Authenticated restricted SIP panel",
+            x=["Academic 2016–2023"],
+            y=[100 * analyses["Study"]["models"]["academic"]["total_return"]],
+        )
+    charts.append(
+        fig_html(comparison, "Published and restricted-panel study returns", "Percent")
+    )
+    sections.append(
+        "<h2>Independent implementation</h2><p>The public archive credits Alpaca. Feed and adjustment "
+        "are unspecified. Coverage ends July 7, 2026. Each period starts at $25,000. "
+        "Universe and fill assumptions differ from the original paper.</p><div class='charts'>"
+        + "".join(charts)
+        + "</div>"
+    )
+    write_json(metrics, analyses)
+    style = "body{font:16px/1.5 Arial,sans-serif;color:#172f39;max-width:1450px;margin:auto;padding:2vw}h1{font:42px Georgia}h2{margin-top:2em}p{max-width:90ch}.charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,530px),1fr));gap:14px}details{overflow:auto;margin:1em 0}td,th{padding:.3em .7em;text-align:right}summary{cursor:pointer}"
+    output.write_text(
+        "<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width, initial-scale=1'>"
+        "<title>Opening range breakout research</title><style>"
+        + style
+        + "</style><script>"
+        + get_plotlyjs()
+        + "</script></head><body><h1>Opening range breakout research</h1><p>Daily net returns from historical simulations. "
+        "Hover to inspect values. Click a legend entry to toggle a series.</p>"
+        + "".join(sections)
+        + "</body></html>",
+        encoding="utf-8",
+    )
+
+
+def main() -> None:
+    p = argparse.ArgumentParser()
+    p.add_argument("--study", type=Path, default=Path("data/study"))
+    p.add_argument("--holdout", type=Path)
+    p.add_argument("--html", type=Path, default=Path("reports/orb.html"))
+    p.add_argument("--metrics", type=Path, default=Path("evidence/metrics.json"))
+    a = p.parse_args()
+    build(a.study, a.holdout, a.html, a.metrics)
+
+
+if __name__ == "__main__":
+    main()
