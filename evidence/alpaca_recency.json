@@ -1,0 +1,24 @@
+{
+  "checked_utc": "2026-11-30T15:18:48.692391+00:00",
+  "checks": {
+    "iex": {
+      "age_seconds": 0.064855,
+      "observation_timestamp": "2026-11-30T15:18:55.97778127Z",
+      "returned_quote": true
+    },
+    "inside_15_minutes": {
+      "end": "2026-11-30T15:16:00+00:00",
+      "error": "Market data HTTP 403",
+      "start": "2026-11-30T15:15:00+00:00"
+    },
+    "older_than_15_minutes": {
+      "end": "2026-11-30T15:00:00+00:00",
+      "rows": 2,
+      "start": "2026-11-30T14:59:00+00:00"
+    },
+    "sip": {
+      "error": "Market data HTTP 403"
+    }
+  },
+  "market_was_open": true
+}

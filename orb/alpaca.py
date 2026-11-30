@@ -6,14 +6,15 @@ import json
 import os
 import sqlite3
 import time
-from datetime import UTC, datetime
+from datetime import UTC, datetime, timedelta
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 import pandas as pd
 import requests
 from dotenv import load_dotenv
 
-from .storage import digest, write_json
+from .storage import digest, sessions, write_json
 
 ROOT = "https://data.alpaca.markets"
 KINDS = {
@@ -191,9 +192,55 @@ def probe(api: MarketData) -> dict:
     return result
 
 
+def probe_recency(api: MarketData) -> dict:
+    now = datetime.now(UTC)
+    today = now.astimezone(ZoneInfo("America/New_York")).date().isoformat()
+    grid = sessions(today, today)
+    if (
+        grid.empty
+        or not grid.iloc[0].open + timedelta(minutes=20) <= now < grid.iloc[0].close
+    ):
+        raise ValueError(
+            "Run the recency probe at least 20 minutes into a regular session"
+        )
+    observations: dict[str, dict] = {}
+    symbols = {"symbols": "SPY"}
+    for feed in ("iex", "sip"):
+        try:
+            payload = api.get("/v2/stocks/quotes/latest", symbols | {"feed": feed})
+            row = (payload.get("quotes") or {}).get("SPY")
+            ts = datetime.fromisoformat(row["t"]) if row else None
+            observations[feed] = {
+                "returned_quote": bool(row),
+                "observation_timestamp": row["t"] if row else None,
+                "age_seconds": (datetime.now(UTC) - ts).total_seconds() if ts else None,
+            }
+        except RuntimeError as e:
+            observations[feed] = {"error": str(e)}
+    for label, age in (("older_than_15_minutes", 18), ("inside_15_minutes", 2)):
+        end = (now - timedelta(minutes=age)).replace(second=0, microsecond=0)
+        start = end - timedelta(minutes=1)
+        bounds = {"start": start.isoformat(), "end": end.isoformat()}
+        try:
+            data = api.get(
+                "/v2/stocks/bars",
+                symbols | bounds | {"feed": "sip", "timeframe": "1Min"},
+            )
+            observations[label] = bounds | {
+                "rows": len((data.get("bars") or {}).get("SPY", []))
+            }
+        except RuntimeError as e:
+            observations[label] = bounds | {"error": str(e)}
+    return {
+        "checked_utc": now.isoformat(),
+        "market_was_open": True,
+        "checks": observations,
+    }
+
+
 def main() -> None:
     p = argparse.ArgumentParser()
-    p.add_argument("kind", choices=["probe", *KINDS])
+    p.add_argument("kind", choices=["probe", "probe-recency", *KINDS])
     p.add_argument("--feed", choices=["sip", "iex"], default="sip")
     p.add_argument("--symbols")
     p.add_argument("--start")
@@ -203,6 +250,10 @@ def main() -> None:
     if a.kind == "probe":
         result = probe(api)
         write_json(Path("evidence/alpaca_access.json"), result)
+        print(json.dumps(result))
+    elif a.kind == "probe-recency":
+        result = probe_recency(api)
+        write_json(Path("evidence/alpaca_recency.json"), result)
         print(json.dumps(result))
     elif a.symbols and a.start and a.end:
         for manifest in collect(
