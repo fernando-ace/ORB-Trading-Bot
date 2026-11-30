@@ -27,3 +27,5 @@ The 503-session checkpoint covers January 4, 2016 through December 29, 2017. It 
 | Academic profile with 2 bp additional one-way slippage | −50.92% | −3.20 |
 
 The academic 95% interval for daily net return was −5.38 to +10.65 bp. The broker case's interval was −6.67 to −2.23 bp. The favorable ordering scenario changes whether a protective stop can execute in its entry minute. The large difference makes intrabar chronology a material source of uncertainty. Momentum is an in-sample comparator. Its performance does not select a new candidate. Open `reports/orb.html` locally to review sensitivity, drawdown and attribution.
+
+Replaying the same 503 sessions with nine issuer-verified historical ticker corrections moved academic net return from +8.31% to +9.00% and constrained net return from −20.72% to −20.77%. The corrected academic confidence interval still crossed zero. Additional cost headroom was 0.30 bp per side. The ticker correction improved coverage without changing the interpretation of the checkpoint. [Identity replay receipt](../evidence/alias_replay.json)
