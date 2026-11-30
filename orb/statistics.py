@@ -24,8 +24,11 @@ def resamples(
         starts = rng.integers(0, n, size=(n + block - 1) // block)
         sample = r[((starts[:, None] + np.arange(block)) % n).ravel()[:n]]
         means[j] = np.mean(sample)
-        terminal[j] = np.prod(1 + sample) - 1
-        depth[j] = drawdown(sample)[0].min()
+        # Once a sampled path exhausts its capital, later draws cannot restart it.
+        loss = np.flatnonzero(sample <= -1)
+        live = sample[: loss[0] + 1] if len(loss) else sample
+        terminal[j] = np.prod(1 + live) - 1
+        depth[j] = drawdown(live)[0].min()
     return means, terminal, depth
 
 
@@ -38,7 +41,7 @@ def performance(daily: pd.DataFrame, trades: pd.DataFrame) -> dict:
     n = len(r)
     dd, duration = drawdown(r)
     total = np.prod(1 + r) - 1
-    cagr = (1 + total) ** (252 / n) - 1
+    cagr = (1 + total) ** (252 / n) - 1 if total >= -1 else None
     pnl = trades.net
     wins, losses = pnl[pnl > 0], pnl[pnl < 0]
     trn = trades.turnover.sum()
@@ -52,13 +55,13 @@ def performance(daily: pd.DataFrame, trades: pd.DataFrame) -> dict:
         "first": str(daily.date.iloc[0])[:10],
         "last": str(daily.date.iloc[-1])[:10],
         "total_return": float(total),
-        "cagr_252": float(cagr),
+        "cagr_252": float(cagr) if cagr is not None else None,
         "annual_vol": float(r.std(ddof=1) * np.sqrt(252)) if n > 1 else None,
         "sharpe": ratio(np.sqrt(252) * r.mean(), r.std(ddof=1)) if n > 1 else None,
         "sortino": ratio(
             np.sqrt(252) * r.mean(), np.sqrt(np.mean(np.minimum(r, 0) ** 2))
         ),
-        "calmar": ratio(cagr, -dd.min()),
+        "calmar": ratio(cagr, -dd.min()) if cagr is not None else None,
         "max_drawdown": float(dd.min()),
         "drawdown_sessions": duration,
         "trades": len(pnl),

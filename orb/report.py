@@ -303,6 +303,7 @@ def build(
     output: Path,
     metrics: Path,
     through: str | None = None,
+    selected_holdout: Path | None = None,
 ) -> None:
     output.parent.mkdir(parents=True, exist_ok=True)
     sections = []
@@ -348,6 +349,46 @@ def build(
             + pd.DataFrame(stats["paired_improvements"]).T.to_html(border=0)
             + "</details>"
         )
+    if selected_holdout:
+        receipt = json.loads(selected_holdout.read_text())
+        for name, sha in receipt["files"].items():
+            if digest(Path(name)) != sha:
+                raise ValueError("Selected-path ledger digest mismatch")
+        (daily_path,) = (
+            Path(name)
+            for name in receipt["files"]
+            if Path(name).name == "daily.parquet"
+        )
+        frame = pd.read_parquet(daily_path)
+        if not frame.date.str.startswith(("2024-", "2025-", "2026-")).all():
+            raise ValueError("Selected report contains study observations")
+        curves_frame = frame.pivot(index="date", columns="model", values="return")
+        curves_frame["SPY"] = frame.loc[frame.model == "academic"].set_index("date").spy
+        table = pd.DataFrame(receipt["models"]).T[
+            [
+                "total_return",
+                "sharpe",
+                "max_drawdown",
+                "trades",
+                "break_even_additional_bp_side",
+            ]
+        ]
+        sections.append(
+            f"<h2>Holdout · selected paths from authenticated SIP</h2><p>"
+            f"{curves_frame.index.min()} through {curves_frame.index.max()} · "
+            f"{len(curves_frame):,} sessions. Selection uses the complete dated opening panel.</p>"
+            + "<div class='charts'>"
+            + curves(curves_frame, "Holdout cumulative net return")
+            + curves(curves_frame, "Holdout drawdown", True)
+            + "</div>"
+            + table.to_html(float_format=lambda v: f"{v:.4f}", border=0)
+        )
+        analyses["Selected Holdout"] = {
+            "receipt_sha256": digest(selected_holdout),
+            "models": receipt["models"],
+            "residual_positions": receipt["residuals"],
+            "benchmark_total_return": compounded(curves_frame.SPY),
+        }
     independent = json.loads(Path("evidence/independent_summary.json").read_text())
     for name, sha in independent["files"].items():
         if digest(Path("evidence") / name) != sha:
@@ -429,10 +470,17 @@ def main() -> None:
         "--study-through", help="Report verified completed shards through this date"
     )
     p.add_argument("--holdout", type=Path)
+    p.add_argument(
+        "--selected-holdout",
+        type=Path,
+        help="Verified selected-path holdout result receipt",
+    )
     p.add_argument("--html", type=Path, default=Path("reports/orb.html"))
     p.add_argument("--metrics", type=Path, default=Path("evidence/metrics.json"))
     a = p.parse_args()
-    build(a.study, a.holdout, a.html, a.metrics, a.study_through)
+    if a.holdout and a.selected_holdout:
+        p.error("Pick one native holdout ledger")
+    build(a.study, a.holdout, a.html, a.metrics, a.study_through, a.selected_holdout)
 
 
 if __name__ == "__main__":

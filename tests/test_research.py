@@ -123,6 +123,12 @@ def test_bootstrap_includes_initial_drawdown_and_paired_null():
     assert paired_tests(pd.DataFrame({"academic": r, "copy": r}))["copy"]["holm_p"] == 1
 
 
+def test_resampled_insolvency_does_not_restart_capital():
+    _, terminal, depth = resamples(np.array([-1.1, -1.1, 2.0]), simulations=80, block=3)
+    assert np.all(terminal < -1)
+    assert np.all(depth < -1)
+
+
 def test_security_classification():
     assert common("ABC", "Example Common Stock") == "ABC"
     assert common("ABC/W", "Example Warrants for Common Stock") is None
