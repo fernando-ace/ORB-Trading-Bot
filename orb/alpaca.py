@@ -61,20 +61,24 @@ class MarketData:
                 r = self.client.get(
                     ROOT + path, params=params, timeout=(10, 90), allow_redirects=False
                 )
+                if r.status_code == 200:
+                    return r.json()
             except (
                 requests.Timeout,
                 requests.ConnectionError,
                 requests.exceptions.ChunkedEncodingError,
+                requests.exceptions.JSONDecodeError,
             ):
                 if attempt == 6:
                     raise RuntimeError("Market data transport unavailable") from None
                 time.sleep(2**attempt)
                 continue
-            if r.status_code == 200:
-                return r.json()
             if r.status_code not in (429, 500, 502, 503, 504):
                 raise RuntimeError(f"Market data HTTP {r.status_code}")
-            time.sleep(max(2**attempt, int(r.headers.get("Retry-After", "0"))))
+            retry_after = r.headers.get("Retry-After", "")
+            time.sleep(
+                max(2**attempt, int(retry_after) if retry_after.isdecimal() else 0)
+            )
         raise RuntimeError("Market data retry limit reached")
 
 
