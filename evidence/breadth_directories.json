@@ -1,0 +1,1390 @@
+{
+  "history_revision": "6b96d97a0fb7eca50e96c4f58db7746cccdd32fb",
+  "months": {
+    "2016-01": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f533e2ad467c2728978554974c0ff41f86927a4e/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2016-02": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f533e2ad467c2728978554974c0ff41f86927a4e/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2016-03": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f533e2ad467c2728978554974c0ff41f86927a4e/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2016-04": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f533e2ad467c2728978554974c0ff41f86927a4e/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2016-05": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f533e2ad467c2728978554974c0ff41f86927a4e/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2016-06": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f533e2ad467c2728978554974c0ff41f86927a4e/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2016-07": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f533e2ad467c2728978554974c0ff41f86927a4e/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2016-08": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f533e2ad467c2728978554974c0ff41f86927a4e/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2016-09": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f533e2ad467c2728978554974c0ff41f86927a4e/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2016-10": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f533e2ad467c2728978554974c0ff41f86927a4e/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2016-11": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f533e2ad467c2728978554974c0ff41f86927a4e/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2016-12": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f533e2ad467c2728978554974c0ff41f86927a4e/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2017-01": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f533e2ad467c2728978554974c0ff41f86927a4e/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2017-02": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f533e2ad467c2728978554974c0ff41f86927a4e/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2017-03": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f533e2ad467c2728978554974c0ff41f86927a4e/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2017-04": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f533e2ad467c2728978554974c0ff41f86927a4e/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2017-05": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f533e2ad467c2728978554974c0ff41f86927a4e/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2017-06": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f533e2ad467c2728978554974c0ff41f86927a4e/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2017-07": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f533e2ad467c2728978554974c0ff41f86927a4e/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2017-08": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f533e2ad467c2728978554974c0ff41f86927a4e/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2017-09": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f533e2ad467c2728978554974c0ff41f86927a4e/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2017-10": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f533e2ad467c2728978554974c0ff41f86927a4e/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2017-11": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f533e2ad467c2728978554974c0ff41f86927a4e/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2017-12": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f533e2ad467c2728978554974c0ff41f86927a4e/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2018-01": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f533e2ad467c2728978554974c0ff41f86927a4e/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2018-02": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f533e2ad467c2728978554974c0ff41f86927a4e/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2018-03": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f533e2ad467c2728978554974c0ff41f86927a4e/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2018-04": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f533e2ad467c2728978554974c0ff41f86927a4e/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2018-05": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f533e2ad467c2728978554974c0ff41f86927a4e/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2018-06": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f533e2ad467c2728978554974c0ff41f86927a4e/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2018-07": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f533e2ad467c2728978554974c0ff41f86927a4e/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2018-08": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f533e2ad467c2728978554974c0ff41f86927a4e/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2018-09": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f9e4d34/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2018-10": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f9e4d34/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2018-11": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f9e4d34/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2018-12": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f9e4d34/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2019-01": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f9e4d34/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2019-02": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f9e4d34/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2019-03": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f9e4d34/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2019-04": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f9e4d34/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2019-05": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f9e4d34/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2019-06": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f9e4d34/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2019-07": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f9e4d34/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2019-08": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f9e4d34/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2019-09": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f9e4d34/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2019-10": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f9e4d34/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2019-11": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f9e4d34/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2019-12": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f9e4d34/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2020-01": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f9e4d34/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2020-02": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f9e4d34/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2020-03": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f9e4d34/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2020-04": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f9e4d34/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2020-05": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f9e4d34/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2020-06": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f9e4d34/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2020-07": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f9e4d34/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2020-08": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f9e4d34/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2020-09": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f9e4d34/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2020-10": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f9e4d34/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2020-11": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f9e4d34/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2020-12": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f9e4d34/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2021-01": {
+      "nasdaq": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f9e4d34/data/nasdaq-listed.csv",
+      "nyse": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "2021-02": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/d901657d6bb54f7755f88473b2f00ba5748c23e5/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/d901657d6bb54f7755f88473b2f00ba5748c23e5/nyse/nyse_full_tickers.json"
+    },
+    "2021-03": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/a7d9b56b973e6d26e06ad46acb61edb09c2e3a6a/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/a7d9b56b973e6d26e06ad46acb61edb09c2e3a6a/nyse/nyse_full_tickers.json"
+    },
+    "2021-04": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/1aee0aed78fb702ce3dea49fb11d180a129ea990/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/1aee0aed78fb702ce3dea49fb11d180a129ea990/nyse/nyse_full_tickers.json"
+    },
+    "2021-05": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/a473118cb657fbd50b948f7de7a76e5c023051cf/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/a473118cb657fbd50b948f7de7a76e5c023051cf/nyse/nyse_full_tickers.json"
+    },
+    "2021-06": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/a5f4d5a4c3218db94fe847d95bba80c9be666b3c/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/a5f4d5a4c3218db94fe847d95bba80c9be666b3c/nyse/nyse_full_tickers.json"
+    },
+    "2021-07": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/ba962c0f2a33c64ccefcacc21b89826ed4b84f6a/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/ba962c0f2a33c64ccefcacc21b89826ed4b84f6a/nyse/nyse_full_tickers.json"
+    },
+    "2021-08": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/24db97c6f983de19340f9074ae6d3744f3759fab/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/24db97c6f983de19340f9074ae6d3744f3759fab/nyse/nyse_full_tickers.json"
+    },
+    "2021-09": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/4d454c73d89c995b540f5aa0c64ad3dcbfe48107/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/4d454c73d89c995b540f5aa0c64ad3dcbfe48107/nyse/nyse_full_tickers.json"
+    },
+    "2021-10": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/fb2eaa985d895e5779a0a3ff67269d09324936e7/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/fb2eaa985d895e5779a0a3ff67269d09324936e7/nyse/nyse_full_tickers.json"
+    },
+    "2021-11": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/d5574148c1ed2155001a5795512119421ed8da73/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/d5574148c1ed2155001a5795512119421ed8da73/nyse/nyse_full_tickers.json"
+    },
+    "2021-12": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/2ad661831083df53def0faa1a74dead8dd7e5485/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/2ad661831083df53def0faa1a74dead8dd7e5485/nyse/nyse_full_tickers.json"
+    },
+    "2022-01": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/925604156cb30f47a632f127dd908c33e37d77b9/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/925604156cb30f47a632f127dd908c33e37d77b9/nyse/nyse_full_tickers.json"
+    },
+    "2022-02": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/e129ace2c2fe5e08e09a4e32b6371c4917bbaf30/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/e129ace2c2fe5e08e09a4e32b6371c4917bbaf30/nyse/nyse_full_tickers.json"
+    },
+    "2022-03": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/a0383444ccf5599a8fae04de6231f9648f6fd11f/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/a0383444ccf5599a8fae04de6231f9648f6fd11f/nyse/nyse_full_tickers.json"
+    },
+    "2022-04": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/06121088b8a29b20131bd5acabd59dd2dceb4e46/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/06121088b8a29b20131bd5acabd59dd2dceb4e46/nyse/nyse_full_tickers.json"
+    },
+    "2022-05": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/9430471d7ad8c9575335713034f3f92d64f9e468/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/9430471d7ad8c9575335713034f3f92d64f9e468/nyse/nyse_full_tickers.json"
+    },
+    "2022-06": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/57db3be79e536385dc479744061d1f10805aad53/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/57db3be79e536385dc479744061d1f10805aad53/nyse/nyse_full_tickers.json"
+    },
+    "2022-07": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/3e51d2da47d169f4f6c79f99f6b885b560935f2d/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/3e51d2da47d169f4f6c79f99f6b885b560935f2d/nyse/nyse_full_tickers.json"
+    },
+    "2022-08": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/b57310f7bab504eb488f53e86bd677f7e30cf6de/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/b57310f7bab504eb488f53e86bd677f7e30cf6de/nyse/nyse_full_tickers.json"
+    },
+    "2022-09": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/311a7f67214067ee13521b6bf7e39d5ea3e00a28/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/311a7f67214067ee13521b6bf7e39d5ea3e00a28/nyse/nyse_full_tickers.json"
+    },
+    "2022-10": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/c45afb1986df540dd5adeafbddf4ef4d0dfb68b9/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/c45afb1986df540dd5adeafbddf4ef4d0dfb68b9/nyse/nyse_full_tickers.json"
+    },
+    "2022-11": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/92dc3b45aff950f245e9119ff8ab4c4324a3d4e9/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/92dc3b45aff950f245e9119ff8ab4c4324a3d4e9/nyse/nyse_full_tickers.json"
+    },
+    "2022-12": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/f6b7d64dc34709df9919638815f591c7a5fc13ad/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/f6b7d64dc34709df9919638815f591c7a5fc13ad/nyse/nyse_full_tickers.json"
+    },
+    "2023-01": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/dbfcca4f7db754f3584dc2357bd1979a5e37729d/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/dbfcca4f7db754f3584dc2357bd1979a5e37729d/nyse/nyse_full_tickers.json"
+    },
+    "2023-02": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/c94a7f447a07542462c71e773c323b20b9ce31df/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/c94a7f447a07542462c71e773c323b20b9ce31df/nyse/nyse_full_tickers.json"
+    },
+    "2023-03": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/edaf16d521c6a3ed14eccbd9e82f9530d4b6a5f7/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/edaf16d521c6a3ed14eccbd9e82f9530d4b6a5f7/nyse/nyse_full_tickers.json"
+    },
+    "2023-04": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/caef1a8364f81137dfadb2b2a061574fcac09739/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/caef1a8364f81137dfadb2b2a061574fcac09739/nyse/nyse_full_tickers.json"
+    },
+    "2023-05": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/6f78285d20b0a6ed0a618f6869ddece1056a96b2/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/6f78285d20b0a6ed0a618f6869ddece1056a96b2/nyse/nyse_full_tickers.json"
+    },
+    "2023-06": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/a41f9ab50f0e1bd5c31e715d08a9fd655d87aae2/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/a41f9ab50f0e1bd5c31e715d08a9fd655d87aae2/nyse/nyse_full_tickers.json"
+    },
+    "2023-07": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/18b7ffab23e87669b3ac9bb8f687ebdc055581c7/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/18b7ffab23e87669b3ac9bb8f687ebdc055581c7/nyse/nyse_full_tickers.json"
+    },
+    "2023-08": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/bbe9e5c58ea2a5327004428b28fe1e8a07662980/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/bbe9e5c58ea2a5327004428b28fe1e8a07662980/nyse/nyse_full_tickers.json"
+    },
+    "2023-09": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/ddef86262beb86bcdcfbd0845942c8c80d4327b6/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/ddef86262beb86bcdcfbd0845942c8c80d4327b6/nyse/nyse_full_tickers.json"
+    },
+    "2023-10": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/b4497cacc5dd4a84146e551c28442b7b699c592f/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/b4497cacc5dd4a84146e551c28442b7b699c592f/nyse/nyse_full_tickers.json"
+    },
+    "2023-11": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/c892427d28216f06093ff4bb87d8f835bd143761/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/c892427d28216f06093ff4bb87d8f835bd143761/nyse/nyse_full_tickers.json"
+    },
+    "2023-12": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/8cdcfe4c1afa80ec016bbe5906eaab35f171a635/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/8cdcfe4c1afa80ec016bbe5906eaab35f171a635/nyse/nyse_full_tickers.json"
+    },
+    "2024-01": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/8a3e6b744999bc53acaa3564402b11d93d10ed16/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/8a3e6b744999bc53acaa3564402b11d93d10ed16/nyse/nyse_full_tickers.json"
+    },
+    "2024-02": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/326e0346eaa36ce160263ec275b1ac55ab7fe458/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/326e0346eaa36ce160263ec275b1ac55ab7fe458/nyse/nyse_full_tickers.json"
+    },
+    "2024-03": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/5ec81fdbb06689ad4df00f27eefb590cb31d946a/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/5ec81fdbb06689ad4df00f27eefb590cb31d946a/nyse/nyse_full_tickers.json"
+    },
+    "2024-04": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/e9f003ba96cb35705cf0e2cc492ea0851d6405c5/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/e9f003ba96cb35705cf0e2cc492ea0851d6405c5/nyse/nyse_full_tickers.json"
+    },
+    "2024-05": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/dd27413e1de2eba775cd150f74c6f624ac5a5ad2/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/dd27413e1de2eba775cd150f74c6f624ac5a5ad2/nyse/nyse_full_tickers.json"
+    },
+    "2024-06": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/25d8dfa296d78bfe32f4ee2ad68e01fc216e7e70/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/25d8dfa296d78bfe32f4ee2ad68e01fc216e7e70/nyse/nyse_full_tickers.json"
+    },
+    "2024-07": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/64a310aca20f1085620606a96ce3e8a5818da691/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/64a310aca20f1085620606a96ce3e8a5818da691/nyse/nyse_full_tickers.json"
+    },
+    "2024-08": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/8a8dddd948504bbb2d0e0cc43f623b86cd81fdf7/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/8a8dddd948504bbb2d0e0cc43f623b86cd81fdf7/nyse/nyse_full_tickers.json"
+    },
+    "2024-09": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/7a95601e7deda79180c315b90679f60c03bc32f3/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/7a95601e7deda79180c315b90679f60c03bc32f3/nyse/nyse_full_tickers.json"
+    },
+    "2024-10": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/430404d23d0eff93f393c418aadf92102c9bd5c8/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/430404d23d0eff93f393c418aadf92102c9bd5c8/nyse/nyse_full_tickers.json"
+    },
+    "2024-11": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/b55d75fbd2dbe54e45c455a961085ddf2d81f501/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/b55d75fbd2dbe54e45c455a961085ddf2d81f501/nyse/nyse_full_tickers.json"
+    },
+    "2024-12": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/d5cbace011a552a04a2c59c2a81675f4f05f88c8/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/d5cbace011a552a04a2c59c2a81675f4f05f88c8/nyse/nyse_full_tickers.json"
+    },
+    "2025-01": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/a142a12a6406f5031016c7b9d486d6e8401151ef/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/a142a12a6406f5031016c7b9d486d6e8401151ef/nyse/nyse_full_tickers.json"
+    },
+    "2025-02": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/48eff1095c31a8bc600030390c9571b71f108558/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/48eff1095c31a8bc600030390c9571b71f108558/nyse/nyse_full_tickers.json"
+    },
+    "2025-03": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/5e0ac3e9b84ea59b6b09b68df4a07fab39d828cd/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/5e0ac3e9b84ea59b6b09b68df4a07fab39d828cd/nyse/nyse_full_tickers.json"
+    },
+    "2025-04": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/be89dbac9fa7e412b9918ec9e3ce1c2458fcde68/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/be89dbac9fa7e412b9918ec9e3ce1c2458fcde68/nyse/nyse_full_tickers.json"
+    },
+    "2025-05": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/4fd9e710954aff4455a52929b8eb6d882588a0e2/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/4fd9e710954aff4455a52929b8eb6d882588a0e2/nyse/nyse_full_tickers.json"
+    },
+    "2025-06": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/6df3ee408546217cadde3deb429782d51ad70971/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/6df3ee408546217cadde3deb429782d51ad70971/nyse/nyse_full_tickers.json"
+    },
+    "2025-07": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/46a9fd7742a3925c67161445ff36939d30fcaac8/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/46a9fd7742a3925c67161445ff36939d30fcaac8/nyse/nyse_full_tickers.json"
+    },
+    "2025-08": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/f647f56861452441f824ddb8f5318f28e9fa3bbd/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/f647f56861452441f824ddb8f5318f28e9fa3bbd/nyse/nyse_full_tickers.json"
+    },
+    "2025-09": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/8e56e0df98033587bbcdf0934fa2226550e13369/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/8e56e0df98033587bbcdf0934fa2226550e13369/nyse/nyse_full_tickers.json"
+    },
+    "2025-10": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/8d6d2e66cfd701a508486104d992af8c28c5ec2a/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/8d6d2e66cfd701a508486104d992af8c28c5ec2a/nyse/nyse_full_tickers.json"
+    },
+    "2025-11": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/51499c1a6121a2571624ba2c78a9b3f059602f5d/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/51499c1a6121a2571624ba2c78a9b3f059602f5d/nyse/nyse_full_tickers.json"
+    },
+    "2025-12": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/d741e6caffc2615e436ac26a0a069d3e31634504/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/d741e6caffc2615e436ac26a0a069d3e31634504/nyse/nyse_full_tickers.json"
+    },
+    "2026-01": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/81e3e9aab6824cbeb316189de0155b453d3e278d/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/81e3e9aab6824cbeb316189de0155b453d3e278d/nyse/nyse_full_tickers.json"
+    },
+    "2026-02": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/4d6cdf0f3839ea7b8cef11210ebcf25c9e8f60d0/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/4d6cdf0f3839ea7b8cef11210ebcf25c9e8f60d0/nyse/nyse_full_tickers.json"
+    },
+    "2026-03": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/2d9b4bba440c7a9f3558f5e55191b33da80fe788/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/2d9b4bba440c7a9f3558f5e55191b33da80fe788/nyse/nyse_full_tickers.json"
+    },
+    "2026-04": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/48025faed3e7059e5145ac1096214d92b1ac3bb6/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/48025faed3e7059e5145ac1096214d92b1ac3bb6/nyse/nyse_full_tickers.json"
+    },
+    "2026-05": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/11dcff1db530e00a9a5695c3fe73ef85f110b27d/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/11dcff1db530e00a9a5695c3fe73ef85f110b27d/nyse/nyse_full_tickers.json"
+    },
+    "2026-06": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/e5caaa265e785010f1d3bfb5c99890f6f60fe1f8/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/e5caaa265e785010f1d3bfb5c99890f6f60fe1f8/nyse/nyse_full_tickers.json"
+    },
+    "2026-07": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/76810f169e6d89dac37d42ee2c929b5196e3c041/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/76810f169e6d89dac37d42ee2c929b5196e3c041/nyse/nyse_full_tickers.json"
+    },
+    "2026-08": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/c64a8e663db214b83243d073a26345e6797c78fd/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/c64a8e663db214b83243d073a26345e6797c78fd/nyse/nyse_full_tickers.json"
+    },
+    "2026-09": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/d6a8dc19c58613669b2dd271ee5bba0c94500607/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/d6a8dc19c58613669b2dd271ee5bba0c94500607/nyse/nyse_full_tickers.json"
+    },
+    "2026-10": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/d130b285ced83976cff0a46a82218e40d69944b7/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/d130b285ced83976cff0a46a82218e40d69944b7/nyse/nyse_full_tickers.json"
+    },
+    "2026-11": {
+      "nasdaq": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/363b7bb9d566caf22d5e92310e87b254c84674e8/nasdaq/nasdaq_full_tickers.json",
+      "nyse": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/363b7bb9d566caf22d5e92310e87b254c84674e8/nyse/nyse_full_tickers.json"
+    }
+  },
+  "roster_sha256": "faea8aa5ba91943681f394cf90e67504b6969e557169aa3d5179219ba5fa744c",
+  "sources": {
+    "https://raw.githubusercontent.com/datasets/nasdaq-listings/f533e2ad467c2728978554974c0ff41f86927a4e/data/nasdaq-listed.csv": {
+      "count": 2478,
+      "date": "2015-01-10",
+      "sha256": "6751d328961341d5dc1ec2c3630a249e09bbb2f72d429af619f1222e58854d4a",
+      "url": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f533e2ad467c2728978554974c0ff41f86927a4e/data/nasdaq-listed.csv"
+    },
+    "https://raw.githubusercontent.com/datasets/nasdaq-listings/f9e4d34/data/nasdaq-listed.csv": {
+      "count": 2494,
+      "date": "2018-08-22",
+      "sha256": "df64fe2bf5eeb08cc64256aa736bae27e606191fe3071ec666a7b0cafd7091a5",
+      "url": "https://raw.githubusercontent.com/datasets/nasdaq-listings/f9e4d34/data/nasdaq-listed.csv"
+    },
+    "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv": {
+      "count": 1912,
+      "date": "2015-04-27",
+      "sha256": "c83d8a77230fd7c8ae9c28ea245c55be1e54d68155a7c382dc2a2adef080fc2e",
+      "url": "https://raw.githubusercontent.com/datasets/nyse-other-listings/16bde6663e241788780f0de2cd41f70ebe25e545/data/other-listed.csv"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/06121088b8a29b20131bd5acabd59dd2dceb4e46/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3499,
+      "date": "2022-03-31",
+      "sha256": "1bea79647bc8da852286ec4332ebbf11fbc4c8b8177bf56a090889802f703196",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/06121088b8a29b20131bd5acabd59dd2dceb4e46/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/06121088b8a29b20131bd5acabd59dd2dceb4e46/nyse/nyse_full_tickers.json": {
+      "count": 2008,
+      "date": "2022-03-31",
+      "sha256": "8852cc9e6749699bf6ce55b10d4697b8e3aa9c9dbc1976a77e3e5df122937033",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/06121088b8a29b20131bd5acabd59dd2dceb4e46/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/11dcff1db530e00a9a5695c3fe73ef85f110b27d/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3141,
+      "date": "2026-04-30",
+      "sha256": "72f8073b766b1c1ef5ee03e3b8d207754ffceb9f71090e6377f28dd6f203ac6f",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/11dcff1db530e00a9a5695c3fe73ef85f110b27d/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/11dcff1db530e00a9a5695c3fe73ef85f110b27d/nyse/nyse_full_tickers.json": {
+      "count": 1721,
+      "date": "2026-04-30",
+      "sha256": "c39881af346cc631fc992491e824f504d1aa43f853e40133d5057d8789577864",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/11dcff1db530e00a9a5695c3fe73ef85f110b27d/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/18b7ffab23e87669b3ac9bb8f687ebdc055581c7/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3286,
+      "date": "2023-06-30",
+      "sha256": "3f22c1b50df1b62e8486b96f6f92217561df9a44c941c95464043a8097a937cb",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/18b7ffab23e87669b3ac9bb8f687ebdc055581c7/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/18b7ffab23e87669b3ac9bb8f687ebdc055581c7/nyse/nyse_full_tickers.json": {
+      "count": 1844,
+      "date": "2023-06-30",
+      "sha256": "253c00c66dd02a641e39cd66f2ddc7ad8d0c6987bf322d34da27ed27cd1a9976",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/18b7ffab23e87669b3ac9bb8f687ebdc055581c7/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/1aee0aed78fb702ce3dea49fb11d180a129ea990/nasdaq/nasdaq_full_tickers.json": {
+      "count": 2903,
+      "date": "2021-03-31",
+      "sha256": "74d0f80fcbc3aa99981d7dc79940dad9b9cfd81c77bcf45dffc7c8981b61dff8",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/1aee0aed78fb702ce3dea49fb11d180a129ea990/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/1aee0aed78fb702ce3dea49fb11d180a129ea990/nyse/nyse_full_tickers.json": {
+      "count": 1852,
+      "date": "2021-03-31",
+      "sha256": "9d2d9781e27365f0df2bc3709da1025f959446e922db4d1505473968f4507c6c",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/1aee0aed78fb702ce3dea49fb11d180a129ea990/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/24db97c6f983de19340f9074ae6d3744f3759fab/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3181,
+      "date": "2021-07-31",
+      "sha256": "83869c78117d15fefeaa6c22f73d8bdb9b43716c3ddd182358c2773972559ded",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/24db97c6f983de19340f9074ae6d3744f3759fab/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/24db97c6f983de19340f9074ae6d3744f3759fab/nyse/nyse_full_tickers.json": {
+      "count": 1929,
+      "date": "2021-07-31",
+      "sha256": "4c175056ac28918728bac62069784061b12113c7ee824634183eabe2b6c21af8",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/24db97c6f983de19340f9074ae6d3744f3759fab/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/25d8dfa296d78bfe32f4ee2ad68e01fc216e7e70/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3126,
+      "date": "2024-05-31",
+      "sha256": "f297d21fcc8257086f639d77fcd8976ffec02caf8591c799e73dd91e7d2efd6b",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/25d8dfa296d78bfe32f4ee2ad68e01fc216e7e70/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/25d8dfa296d78bfe32f4ee2ad68e01fc216e7e70/nyse/nyse_full_tickers.json": {
+      "count": 1766,
+      "date": "2024-05-31",
+      "sha256": "a06e476b2ef49f708a5ee2de6ac01bf07a9177a713b7fb3e0b65cb44d278c6be",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/25d8dfa296d78bfe32f4ee2ad68e01fc216e7e70/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/2ad661831083df53def0faa1a74dead8dd7e5485/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3354,
+      "date": "2021-11-30",
+      "sha256": "a69f871940d5704056f9e3eb139cd1f6c5601f376b50f3c17c88ce4328e729e5",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/2ad661831083df53def0faa1a74dead8dd7e5485/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/2ad661831083df53def0faa1a74dead8dd7e5485/nyse/nyse_full_tickers.json": {
+      "count": 1979,
+      "date": "2021-11-30",
+      "sha256": "34312ca0d988e2376107dc201f6afc05697e87509fdca77c0e282e07bf839569",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/2ad661831083df53def0faa1a74dead8dd7e5485/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/2d9b4bba440c7a9f3558f5e55191b33da80fe788/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3120,
+      "date": "2026-02-28",
+      "sha256": "d946df5b9888a655829b1298a74037a5e9fcf645e3310612b44deeee5621158c",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/2d9b4bba440c7a9f3558f5e55191b33da80fe788/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/2d9b4bba440c7a9f3558f5e55191b33da80fe788/nyse/nyse_full_tickers.json": {
+      "count": 1718,
+      "date": "2026-02-28",
+      "sha256": "fc0c03261d6cdbbacc7448db39f77e2916827673cdb3f3b785cca42d37dcc47a",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/2d9b4bba440c7a9f3558f5e55191b33da80fe788/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/311a7f67214067ee13521b6bf7e39d5ea3e00a28/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3515,
+      "date": "2022-08-31",
+      "sha256": "11ad95b6afd8b8488fdcaeb2962e7f2c337e847ff56e412229416da12c0559e8",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/311a7f67214067ee13521b6bf7e39d5ea3e00a28/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/311a7f67214067ee13521b6bf7e39d5ea3e00a28/nyse/nyse_full_tickers.json": {
+      "count": 1977,
+      "date": "2022-08-31",
+      "sha256": "69a09872b00a0cc7048382663e3b2078d6b849408b33ac84b3eef870220925e4",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/311a7f67214067ee13521b6bf7e39d5ea3e00a28/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/326e0346eaa36ce160263ec275b1ac55ab7fe458/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3193,
+      "date": "2024-01-31",
+      "sha256": "3660c8fdadb71ff21bcf1cf85b0d201b98692b8d8a4df0e492f3d0aeb8908a00",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/326e0346eaa36ce160263ec275b1ac55ab7fe458/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/326e0346eaa36ce160263ec275b1ac55ab7fe458/nyse/nyse_full_tickers.json": {
+      "count": 1779,
+      "date": "2024-01-31",
+      "sha256": "6df0d9ef243950243e56236c77cfd9f06bb5cd2e6cdcdbfb666e850062c61c0d",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/326e0346eaa36ce160263ec275b1ac55ab7fe458/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/363b7bb9d566caf22d5e92310e87b254c84674e8/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3196,
+      "date": "2026-10-31",
+      "sha256": "118144c015a97990ae9a46559a1b4c1d42234ecb50a3371ae236aebe8d96369d",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/363b7bb9d566caf22d5e92310e87b254c84674e8/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/363b7bb9d566caf22d5e92310e87b254c84674e8/nyse/nyse_full_tickers.json": {
+      "count": 1717,
+      "date": "2026-10-31",
+      "sha256": "91ea5d8477848c434b0fc56f7f15a6085cd7029e4b3743defcf9700aea034c37",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/363b7bb9d566caf22d5e92310e87b254c84674e8/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/3e51d2da47d169f4f6c79f99f6b885b560935f2d/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3516,
+      "date": "2022-06-30",
+      "sha256": "15a56feea8b8c64cb7a27d31bdf05ccc86ead3014e2ba3d71213ab9dd0e350d5",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/3e51d2da47d169f4f6c79f99f6b885b560935f2d/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/3e51d2da47d169f4f6c79f99f6b885b560935f2d/nyse/nyse_full_tickers.json": {
+      "count": 1998,
+      "date": "2022-06-30",
+      "sha256": "8ff95748b3ca463cc09fc31e2886a5e564b33e6d5c9310dcd8de69c70dbe6da8",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/3e51d2da47d169f4f6c79f99f6b885b560935f2d/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/430404d23d0eff93f393c418aadf92102c9bd5c8/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3073,
+      "date": "2024-09-28",
+      "sha256": "6e4360b380c71b76097b5ed84d212ae350940027d316fd969086fed7e1c786d0",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/430404d23d0eff93f393c418aadf92102c9bd5c8/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/430404d23d0eff93f393c418aadf92102c9bd5c8/nyse/nyse_full_tickers.json": {
+      "count": 1746,
+      "date": "2024-09-28",
+      "sha256": "1fbc6ce81a095e365f41ac7de17e7991ebb81af50461ae187961403cc960dd68",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/430404d23d0eff93f393c418aadf92102c9bd5c8/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/46a9fd7742a3925c67161445ff36939d30fcaac8/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3078,
+      "date": "2025-06-28",
+      "sha256": "ba9ebf646e82d47a2ff4ecff8bd207254fe4613b57273ca23e17c5fc3236b369",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/46a9fd7742a3925c67161445ff36939d30fcaac8/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/46a9fd7742a3925c67161445ff36939d30fcaac8/nyse/nyse_full_tickers.json": {
+      "count": 1719,
+      "date": "2025-06-28",
+      "sha256": "551aaa1e20182d88fbe3e7552c7270e69bf39108cae5d7f52584adfdf29e672b",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/46a9fd7742a3925c67161445ff36939d30fcaac8/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/48025faed3e7059e5145ac1096214d92b1ac3bb6/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3131,
+      "date": "2026-03-31",
+      "sha256": "40a12a07f85c7fe9432124862682453d6e28bfbb33b6e6cca8ceab84bac36fdb",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/48025faed3e7059e5145ac1096214d92b1ac3bb6/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/48025faed3e7059e5145ac1096214d92b1ac3bb6/nyse/nyse_full_tickers.json": {
+      "count": 1715,
+      "date": "2026-03-31",
+      "sha256": "83ec97344f55d9370611eaec7809b3d02ea6033f8677ae5b7905e415af884d80",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/48025faed3e7059e5145ac1096214d92b1ac3bb6/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/48eff1095c31a8bc600030390c9571b71f108558/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3058,
+      "date": "2025-01-31",
+      "sha256": "50a010fa96df503d67bb067b0a2f77551b91678a7d5714482fc2e6428d0e073a",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/48eff1095c31a8bc600030390c9571b71f108558/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/48eff1095c31a8bc600030390c9571b71f108558/nyse/nyse_full_tickers.json": {
+      "count": 1719,
+      "date": "2025-01-31",
+      "sha256": "50b8388ed6ccf4b36dbed632b3ffdc213c72c97ed309f2bd10d3771fd2e00997",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/48eff1095c31a8bc600030390c9571b71f108558/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/4d454c73d89c995b540f5aa0c64ad3dcbfe48107/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3216,
+      "date": "2021-08-31",
+      "sha256": "607a123ed657c8b51d92af7228ea2d30b4da991e7fd6e5754e07f87c8d5a2512",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/4d454c73d89c995b540f5aa0c64ad3dcbfe48107/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/4d454c73d89c995b540f5aa0c64ad3dcbfe48107/nyse/nyse_full_tickers.json": {
+      "count": 1938,
+      "date": "2021-08-31",
+      "sha256": "d4cf25731a62ae946dd153690cd3085aa6ce7a9754fdf74d5950b9f3276439a7",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/4d454c73d89c995b540f5aa0c64ad3dcbfe48107/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/4d6cdf0f3839ea7b8cef11210ebcf25c9e8f60d0/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3118,
+      "date": "2026-01-31",
+      "sha256": "5a26b47303aa5e57c958fed6dfd12e808ef12607c40ab618c03368f9a13e9f72",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/4d6cdf0f3839ea7b8cef11210ebcf25c9e8f60d0/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/4d6cdf0f3839ea7b8cef11210ebcf25c9e8f60d0/nyse/nyse_full_tickers.json": {
+      "count": 1719,
+      "date": "2026-01-31",
+      "sha256": "c1564e3749cffed1564c87decb920997c38687e19a244944b3a1e64e88076610",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/4d6cdf0f3839ea7b8cef11210ebcf25c9e8f60d0/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/4fd9e710954aff4455a52929b8eb6d882588a0e2/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3060,
+      "date": "2025-04-30",
+      "sha256": "55f37426f4a6fd20d3e6eed6455b58d6473ef27a8d87a85611e5255f1cea7435",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/4fd9e710954aff4455a52929b8eb6d882588a0e2/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/4fd9e710954aff4455a52929b8eb6d882588a0e2/nyse/nyse_full_tickers.json": {
+      "count": 1713,
+      "date": "2025-04-30",
+      "sha256": "26bebaf4a748b41929a78f541ab26525b1c9b3c117fc7795dc06226bc6eb17bb",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/4fd9e710954aff4455a52929b8eb6d882588a0e2/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/51499c1a6121a2571624ba2c78a9b3f059602f5d/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3113,
+      "date": "2025-10-31",
+      "sha256": "97f6e8b958645148de1aa9cfc2611dc845925e7e918f4efbcf2bda0a86221ca7",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/51499c1a6121a2571624ba2c78a9b3f059602f5d/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/51499c1a6121a2571624ba2c78a9b3f059602f5d/nyse/nyse_full_tickers.json": {
+      "count": 1724,
+      "date": "2025-10-31",
+      "sha256": "8c9a16c6110bad0154da7104c6d02fdb020b60e28e7151ae2bbc1988e025cfa9",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/51499c1a6121a2571624ba2c78a9b3f059602f5d/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/57db3be79e536385dc479744061d1f10805aad53/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3411,
+      "date": "2022-05-31",
+      "sha256": "e15df81507c8f4193611b47f65716f11f2a067e6b56c20dc06f60d14a712c8e7",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/57db3be79e536385dc479744061d1f10805aad53/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/57db3be79e536385dc479744061d1f10805aad53/nyse/nyse_full_tickers.json": {
+      "count": 1973,
+      "date": "2022-05-31",
+      "sha256": "d59ba5890766fe308bc547384e8256838e72ce028044603138eeae96520199c5",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/57db3be79e536385dc479744061d1f10805aad53/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/5e0ac3e9b84ea59b6b09b68df4a07fab39d828cd/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3073,
+      "date": "2025-02-28",
+      "sha256": "503cdbc159e4a0e282a0be16a65ece3a55ec779ca12e0b4fbd2637067cd0d18a",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/5e0ac3e9b84ea59b6b09b68df4a07fab39d828cd/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/5e0ac3e9b84ea59b6b09b68df4a07fab39d828cd/nyse/nyse_full_tickers.json": {
+      "count": 1718,
+      "date": "2025-02-28",
+      "sha256": "f82f05536c5cef48ba667fddd2660bb908fbd674884e3ce2097c9f996b1d09b4",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/5e0ac3e9b84ea59b6b09b68df4a07fab39d828cd/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/5ec81fdbb06689ad4df00f27eefb590cb31d946a/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3167,
+      "date": "2024-02-29",
+      "sha256": "465c3ba9445b5a3603c70c892d54c8ab36226751d15c55644ce4f8f73c93abb0",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/5ec81fdbb06689ad4df00f27eefb590cb31d946a/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/5ec81fdbb06689ad4df00f27eefb590cb31d946a/nyse/nyse_full_tickers.json": {
+      "count": 1780,
+      "date": "2024-02-29",
+      "sha256": "82550915554d14d0d830f68872926349073e069cc69ba064b47cd4331a2ab7b5",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/5ec81fdbb06689ad4df00f27eefb590cb31d946a/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/64a310aca20f1085620606a96ce3e8a5818da691/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3115,
+      "date": "2024-06-29",
+      "sha256": "1484ed58ad405fc607f17b2dc7d78c2599b8ac79bd3e13f77572f1f99f4a0296",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/64a310aca20f1085620606a96ce3e8a5818da691/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/64a310aca20f1085620606a96ce3e8a5818da691/nyse/nyse_full_tickers.json": {
+      "count": 1763,
+      "date": "2024-06-29",
+      "sha256": "8ba65b415b57c186dbdea3d9bac570e4392f7fc6bacf9d1dfb730ce4b945a6a3",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/64a310aca20f1085620606a96ce3e8a5818da691/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/6df3ee408546217cadde3deb429782d51ad70971/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3063,
+      "date": "2025-05-31",
+      "sha256": "28c6c7851d01dbe37bcfcfbd0f11d779978997ba21ca8f46d4c9f7a2b3d0526f",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/6df3ee408546217cadde3deb429782d51ad70971/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/6df3ee408546217cadde3deb429782d51ad70971/nyse/nyse_full_tickers.json": {
+      "count": 1713,
+      "date": "2025-05-31",
+      "sha256": "dd75ebce9a6cbcd21079c2e23c212425eae4d15fd5f954d190bc85b300062260",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/6df3ee408546217cadde3deb429782d51ad70971/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/6f78285d20b0a6ed0a618f6869ddece1056a96b2/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3339,
+      "date": "2023-04-29",
+      "sha256": "ad430f4846cab21c0f6d073fb1bd09cf09fedd86bc0bd2db449a2f7cf9851a05",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/6f78285d20b0a6ed0a618f6869ddece1056a96b2/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/6f78285d20b0a6ed0a618f6869ddece1056a96b2/nyse/nyse_full_tickers.json": {
+      "count": 1860,
+      "date": "2023-04-29",
+      "sha256": "65974c9a1dc1490751fbdbce78c2efae7a45953d0ae931d8f0bb6c8a92ba49b8",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/6f78285d20b0a6ed0a618f6869ddece1056a96b2/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/76810f169e6d89dac37d42ee2c929b5196e3c041/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3160,
+      "date": "2026-06-30",
+      "sha256": "2b79ae48c8fa4579f2793bf3c9e1be5a1ee83b3769ff246c12b32c8fd701831e",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/76810f169e6d89dac37d42ee2c929b5196e3c041/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/76810f169e6d89dac37d42ee2c929b5196e3c041/nyse/nyse_full_tickers.json": {
+      "count": 1730,
+      "date": "2026-06-30",
+      "sha256": "b84e119e90697f26a009e77bb4615223ac31fc44e6d0bbe6cab5b73f3d583170",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/76810f169e6d89dac37d42ee2c929b5196e3c041/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/7a95601e7deda79180c315b90679f60c03bc32f3/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3086,
+      "date": "2024-08-31",
+      "sha256": "247d265dbeff95891eec8253adb6621ff39324fb09822e99d3af4419871e7df7",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/7a95601e7deda79180c315b90679f60c03bc32f3/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/7a95601e7deda79180c315b90679f60c03bc32f3/nyse/nyse_full_tickers.json": {
+      "count": 1752,
+      "date": "2024-08-31",
+      "sha256": "d1b0db2c0873baf2347d0c46875ab6c06394dcea90f4992ff62a5e373b69dca9",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/7a95601e7deda79180c315b90679f60c03bc32f3/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/81e3e9aab6824cbeb316189de0155b453d3e278d/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3112,
+      "date": "2025-12-31",
+      "sha256": "05b5f8efe6958a2e6079cae22422e3548bf85d0df3ad128704c20b53707da481",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/81e3e9aab6824cbeb316189de0155b453d3e278d/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/81e3e9aab6824cbeb316189de0155b453d3e278d/nyse/nyse_full_tickers.json": {
+      "count": 1722,
+      "date": "2025-12-31",
+      "sha256": "92fb3415d20f787d276fe901e09a7b325816d892fd835020f1fcfb75fc3960de",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/81e3e9aab6824cbeb316189de0155b453d3e278d/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/8a3e6b744999bc53acaa3564402b11d93d10ed16/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3193,
+      "date": "2023-12-30",
+      "sha256": "66e8ee898a826819d9150ddc51c39323b2d85d4098917d8fec1d4a94f29a23a8",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/8a3e6b744999bc53acaa3564402b11d93d10ed16/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/8a3e6b744999bc53acaa3564402b11d93d10ed16/nyse/nyse_full_tickers.json": {
+      "count": 1783,
+      "date": "2023-12-30",
+      "sha256": "97545936048075a45d6d64c37bf5d82348ec0052d598bea7a9dcac81288c5843",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/8a3e6b744999bc53acaa3564402b11d93d10ed16/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/8a8dddd948504bbb2d0e0cc43f623b86cd81fdf7/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3105,
+      "date": "2024-07-31",
+      "sha256": "2309633b19bf3b128bc0f966803c537833b3878f8c696bc2488943188ab56eeb",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/8a8dddd948504bbb2d0e0cc43f623b86cd81fdf7/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/8a8dddd948504bbb2d0e0cc43f623b86cd81fdf7/nyse/nyse_full_tickers.json": {
+      "count": 1759,
+      "date": "2024-07-31",
+      "sha256": "7570a85a9c0ffea40b7373c2a013c30b6bba70734e621d5d883a506c864e3b9c",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/8a8dddd948504bbb2d0e0cc43f623b86cd81fdf7/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/8cdcfe4c1afa80ec016bbe5906eaab35f171a635/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3213,
+      "date": "2023-11-30",
+      "sha256": "428c3639088ae75dfbfcffab08977e983226ff9d5c81c23461c3387bf5327bb5",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/8cdcfe4c1afa80ec016bbe5906eaab35f171a635/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/8cdcfe4c1afa80ec016bbe5906eaab35f171a635/nyse/nyse_full_tickers.json": {
+      "count": 1801,
+      "date": "2023-11-30",
+      "sha256": "a45f4602a6992740589e2cdc381c356a6661f7c04f1916f9565bebfdd5c1d38c",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/8cdcfe4c1afa80ec016bbe5906eaab35f171a635/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/8d6d2e66cfd701a508486104d992af8c28c5ec2a/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3109,
+      "date": "2025-09-30",
+      "sha256": "e750e8add26056982749c1730e8aacbf2df864b6d3cec55ce686fb07f9de09e6",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/8d6d2e66cfd701a508486104d992af8c28c5ec2a/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/8d6d2e66cfd701a508486104d992af8c28c5ec2a/nyse/nyse_full_tickers.json": {
+      "count": 1726,
+      "date": "2025-09-30",
+      "sha256": "b03922e23d4bc1e4497c0e6263bf39b1c726758b6a985f73c56b2e321d6c74eb",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/8d6d2e66cfd701a508486104d992af8c28c5ec2a/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/8e56e0df98033587bbcdf0934fa2226550e13369/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3103,
+      "date": "2025-08-30",
+      "sha256": "8c63ad976be1fc72973982b17375a092969836497103fb12caaf172eca8a394a",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/8e56e0df98033587bbcdf0934fa2226550e13369/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/8e56e0df98033587bbcdf0934fa2226550e13369/nyse/nyse_full_tickers.json": {
+      "count": 1723,
+      "date": "2025-08-30",
+      "sha256": "8c723f321e9a959f6d9ed7b9d881f0316c621be4627417dc19ad477a066915b7",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/8e56e0df98033587bbcdf0934fa2226550e13369/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/925604156cb30f47a632f127dd908c33e37d77b9/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3403,
+      "date": "2021-12-31",
+      "sha256": "f2f25c0728f7fd0ea89661e29c1c8f4bc1ce50e4043adcc1ed814b8a49f24c03",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/925604156cb30f47a632f127dd908c33e37d77b9/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/925604156cb30f47a632f127dd908c33e37d77b9/nyse/nyse_full_tickers.json": {
+      "count": 1989,
+      "date": "2021-12-31",
+      "sha256": "e7ed7b4333111d6db62f614c5eede65635c49b42c6bf21b8613804b678446ea0",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/925604156cb30f47a632f127dd908c33e37d77b9/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/92dc3b45aff950f245e9119ff8ab4c4324a3d4e9/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3502,
+      "date": "2022-10-29",
+      "sha256": "ec8a8decc3e947f1baca0a357318fab2e6a1181e8bc43f920eb659a4daff4b96",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/92dc3b45aff950f245e9119ff8ab4c4324a3d4e9/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/92dc3b45aff950f245e9119ff8ab4c4324a3d4e9/nyse/nyse_full_tickers.json": {
+      "count": 1951,
+      "date": "2022-10-29",
+      "sha256": "26129d5850510f1f65843a0dc93882f9dcf9bf2e21e02a5519a3eaa13196b20c",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/92dc3b45aff950f245e9119ff8ab4c4324a3d4e9/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/9430471d7ad8c9575335713034f3f92d64f9e468/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3524,
+      "date": "2022-04-30",
+      "sha256": "67cf65f23327e10e465d50aac4d3962d48c86a423cb0c82b26f9b6ecbd28326e",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/9430471d7ad8c9575335713034f3f92d64f9e468/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/9430471d7ad8c9575335713034f3f92d64f9e468/nyse/nyse_full_tickers.json": {
+      "count": 2006,
+      "date": "2022-04-30",
+      "sha256": "0bccb8909f85380d69bf91897e33558ed0a72c5e851a720140a3536bed733d83",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/9430471d7ad8c9575335713034f3f92d64f9e468/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/a0383444ccf5599a8fae04de6231f9648f6fd11f/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3490,
+      "date": "2022-02-26",
+      "sha256": "70288fa189d9f0fafe8fdcba85db8287265daa02a2114e66bd5bd8baaf1c3a4c",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/a0383444ccf5599a8fae04de6231f9648f6fd11f/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/a0383444ccf5599a8fae04de6231f9648f6fd11f/nyse/nyse_full_tickers.json": {
+      "count": 2001,
+      "date": "2022-02-26",
+      "sha256": "275b82a7ffe2ec77ec0fe11fdf084b95962450e959cde4002f79ac3ba6b64db5",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/a0383444ccf5599a8fae04de6231f9648f6fd11f/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/a142a12a6406f5031016c7b9d486d6e8401151ef/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3059,
+      "date": "2024-12-31",
+      "sha256": "eaac6ed5f3114f79f7c90c3a456642055db8697cea5fae5d4d26c948af0d0b63",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/a142a12a6406f5031016c7b9d486d6e8401151ef/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/a142a12a6406f5031016c7b9d486d6e8401151ef/nyse/nyse_full_tickers.json": {
+      "count": 1726,
+      "date": "2024-12-31",
+      "sha256": "4d3c12c6b8c9e0ee1649c58c3b7959976bbd52fa55ad6238398a1c4bcd889cd8",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/a142a12a6406f5031016c7b9d486d6e8401151ef/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/a41f9ab50f0e1bd5c31e715d08a9fd655d87aae2/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3324,
+      "date": "2023-05-31",
+      "sha256": "23fb1108c8d08a709fcf205714d8f77508c38971c1fcfdc06d52af4dbc76ad6e",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/a41f9ab50f0e1bd5c31e715d08a9fd655d87aae2/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/a41f9ab50f0e1bd5c31e715d08a9fd655d87aae2/nyse/nyse_full_tickers.json": {
+      "count": 1851,
+      "date": "2023-05-31",
+      "sha256": "e94b78dd11f3f6ec88c0ff4b0f70d4dbeeaf9797655fc7618d0339e1411cae4c",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/a41f9ab50f0e1bd5c31e715d08a9fd655d87aae2/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/a473118cb657fbd50b948f7de7a76e5c023051cf/nasdaq/nasdaq_full_tickers.json": {
+      "count": 2987,
+      "date": "2021-04-30",
+      "sha256": "19f83b205edc37e6796d7b48ed9ac253d0c34123ef670f46b9e783de5b47ad24",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/a473118cb657fbd50b948f7de7a76e5c023051cf/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/a473118cb657fbd50b948f7de7a76e5c023051cf/nyse/nyse_full_tickers.json": {
+      "count": 1892,
+      "date": "2021-04-30",
+      "sha256": "cc7c30463dd6606a8cfd717005ee967392784837350215fdfddf382503b61c22",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/a473118cb657fbd50b948f7de7a76e5c023051cf/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/a5f4d5a4c3218db94fe847d95bba80c9be666b3c/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3057,
+      "date": "2021-05-29",
+      "sha256": "92a4abbe63743445d28998b83e7b7b9571edf4b9cd6bef2e76ae1395f49b9a55",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/a5f4d5a4c3218db94fe847d95bba80c9be666b3c/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/a5f4d5a4c3218db94fe847d95bba80c9be666b3c/nyse/nyse_full_tickers.json": {
+      "count": 1913,
+      "date": "2021-05-29",
+      "sha256": "ddbd1b70169c3a4fca580554b74d99afb1860979838ee2949c0ae5f368cc80d4",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/a5f4d5a4c3218db94fe847d95bba80c9be666b3c/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/a7d9b56b973e6d26e06ad46acb61edb09c2e3a6a/nasdaq/nasdaq_full_tickers.json": {
+      "count": 2813,
+      "date": "2021-02-27",
+      "sha256": "89b1368a5cc1353c684e93e8d478d7b4ad066b64480f8595b83ee7a42f4dd9a4",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/a7d9b56b973e6d26e06ad46acb61edb09c2e3a6a/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/a7d9b56b973e6d26e06ad46acb61edb09c2e3a6a/nyse/nyse_full_tickers.json": {
+      "count": 1815,
+      "date": "2021-02-27",
+      "sha256": "79264afccd385bf336193e6a9e22dcac16c1a11dd602bc073262b369b9cc098e",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/a7d9b56b973e6d26e06ad46acb61edb09c2e3a6a/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/b4497cacc5dd4a84146e551c28442b7b699c592f/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3254,
+      "date": "2023-09-30",
+      "sha256": "4a6a349b101b4e11e40a4cf885d729843bcccd594b7801b3fce378da6f9c033f",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/b4497cacc5dd4a84146e551c28442b7b699c592f/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/b4497cacc5dd4a84146e551c28442b7b699c592f/nyse/nyse_full_tickers.json": {
+      "count": 1816,
+      "date": "2023-09-30",
+      "sha256": "29bc88411ef8b2296255ab37aa70e9431b85feda939ceacd4216c7a63d4f2e4a",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/b4497cacc5dd4a84146e551c28442b7b699c592f/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/b55d75fbd2dbe54e45c455a961085ddf2d81f501/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3079,
+      "date": "2024-10-31",
+      "sha256": "fecf86a6d9019f42246e0ddc41464af80684cdc833a4373ebc8badad958b40b9",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/b55d75fbd2dbe54e45c455a961085ddf2d81f501/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/b55d75fbd2dbe54e45c455a961085ddf2d81f501/nyse/nyse_full_tickers.json": {
+      "count": 1747,
+      "date": "2024-10-31",
+      "sha256": "3eca92b00a19546c0f32953ec301be4d3fe4fd4ea7c6d4f80a024d504cdc3659",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/b55d75fbd2dbe54e45c455a961085ddf2d81f501/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/b57310f7bab504eb488f53e86bd677f7e30cf6de/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3513,
+      "date": "2022-07-30",
+      "sha256": "4cdd09d980f13c8364c75082ce9e854ed7883eb3be077408b4576613e1be3ab5",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/b57310f7bab504eb488f53e86bd677f7e30cf6de/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/b57310f7bab504eb488f53e86bd677f7e30cf6de/nyse/nyse_full_tickers.json": {
+      "count": 1995,
+      "date": "2022-07-30",
+      "sha256": "9cced81cd276cf3b521f648b2845564745fae7372fd582d807582c4a3fc02a19",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/b57310f7bab504eb488f53e86bd677f7e30cf6de/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/ba962c0f2a33c64ccefcacc21b89826ed4b84f6a/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3108,
+      "date": "2021-06-30",
+      "sha256": "4d9d528f774c243523cfcc7ac50c698cded2409473ab11dd9b5c488e866f4830",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/ba962c0f2a33c64ccefcacc21b89826ed4b84f6a/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/ba962c0f2a33c64ccefcacc21b89826ed4b84f6a/nyse/nyse_full_tickers.json": {
+      "count": 1914,
+      "date": "2021-06-30",
+      "sha256": "81602eac3d5fba68f1cb16c59089502edfa3f381cf97f227f7686b9fa1c205e9",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/ba962c0f2a33c64ccefcacc21b89826ed4b84f6a/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/bbe9e5c58ea2a5327004428b28fe1e8a07662980/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3269,
+      "date": "2023-07-29",
+      "sha256": "c7bf55341e288606726cd19351d093551b17d07878467bb42dbcac24e0dd04bc",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/bbe9e5c58ea2a5327004428b28fe1e8a07662980/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/bbe9e5c58ea2a5327004428b28fe1e8a07662980/nyse/nyse_full_tickers.json": {
+      "count": 1840,
+      "date": "2023-07-29",
+      "sha256": "7fa73da99268f2686a0f1d9b323a09361b36419cfd453f420cdb3a0441c97981",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/bbe9e5c58ea2a5327004428b28fe1e8a07662980/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/be89dbac9fa7e412b9918ec9e3ce1c2458fcde68/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3059,
+      "date": "2025-03-29",
+      "sha256": "ae4cbb4e823e170b3ac7b7787a88547d774e77b2ca9cd6a1fadec8e2357f554b",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/be89dbac9fa7e412b9918ec9e3ce1c2458fcde68/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/be89dbac9fa7e412b9918ec9e3ce1c2458fcde68/nyse/nyse_full_tickers.json": {
+      "count": 1719,
+      "date": "2025-03-29",
+      "sha256": "bf7d40bb7c297ea8de0c876a98ba4e4b4eaa658d41d22e47b91bc0aed8385123",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/be89dbac9fa7e412b9918ec9e3ce1c2458fcde68/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/c45afb1986df540dd5adeafbddf4ef4d0dfb68b9/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3520,
+      "date": "2022-09-30",
+      "sha256": "8981f7031fa06ff6580c6e62fdadc11c063ac4999ee50936a245cbb8990b6482",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/c45afb1986df540dd5adeafbddf4ef4d0dfb68b9/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/c45afb1986df540dd5adeafbddf4ef4d0dfb68b9/nyse/nyse_full_tickers.json": {
+      "count": 1982,
+      "date": "2022-09-30",
+      "sha256": "455ba673217abec0166e230a6ff6ab2cebdb607c27875a9046ec50fb0ad3f4d3",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/c45afb1986df540dd5adeafbddf4ef4d0dfb68b9/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/c64a8e663db214b83243d073a26345e6797c78fd/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3174,
+      "date": "2026-07-31",
+      "sha256": "18787ea196e4bade055903c6c4bc78f64554bd157f0eee615c4c37f6f0409f82",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/c64a8e663db214b83243d073a26345e6797c78fd/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/c64a8e663db214b83243d073a26345e6797c78fd/nyse/nyse_full_tickers.json": {
+      "count": 1723,
+      "date": "2026-07-31",
+      "sha256": "5a4e84653f52e7407b6e75a4608fa13c7af6fe41d112258b7a7dd82aafe42366",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/c64a8e663db214b83243d073a26345e6797c78fd/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/c892427d28216f06093ff4bb87d8f835bd143761/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3235,
+      "date": "2023-10-31",
+      "sha256": "18d73e6f3f091484b8fbd0a7ecb34d2f092a8275d4e7f98011d06cf1fe6eb773",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/c892427d28216f06093ff4bb87d8f835bd143761/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/c892427d28216f06093ff4bb87d8f835bd143761/nyse/nyse_full_tickers.json": {
+      "count": 1809,
+      "date": "2023-10-31",
+      "sha256": "e601a0009f5f1b6be4ffb42a76e3f582dbacb5978231c349cdf4569d919675f1",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/c892427d28216f06093ff4bb87d8f835bd143761/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/c94a7f447a07542462c71e773c323b20b9ce31df/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3406,
+      "date": "2023-01-31",
+      "sha256": "56f4c8881b83e2db429d80a8e9bdd6380a491874999419ef5c61fd5642fce638",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/c94a7f447a07542462c71e773c323b20b9ce31df/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/c94a7f447a07542462c71e773c323b20b9ce31df/nyse/nyse_full_tickers.json": {
+      "count": 1908,
+      "date": "2023-01-31",
+      "sha256": "102abc8fe8d8d76320bfb05dad36ed097aa51ed31323dc24c6ae6db4481fa7f1",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/c94a7f447a07542462c71e773c323b20b9ce31df/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/caef1a8364f81137dfadb2b2a061574fcac09739/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3351,
+      "date": "2023-03-31",
+      "sha256": "f2735ad94d20211f09a741e4b679afb02eedeb45237d726fec3c4119c73cf7bf",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/caef1a8364f81137dfadb2b2a061574fcac09739/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/caef1a8364f81137dfadb2b2a061574fcac09739/nyse/nyse_full_tickers.json": {
+      "count": 1862,
+      "date": "2023-03-31",
+      "sha256": "8536b7f1fb6e0ece3005f48a2686617527925cd9209233ba555ad3e606ac9047",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/caef1a8364f81137dfadb2b2a061574fcac09739/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/d130b285ced83976cff0a46a82218e40d69944b7/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3196,
+      "date": "2026-09-30",
+      "sha256": "ab5ddb9827399f013666cfefe5d21effa38595b99f16a286ce084b734b1c1998",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/d130b285ced83976cff0a46a82218e40d69944b7/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/d130b285ced83976cff0a46a82218e40d69944b7/nyse/nyse_full_tickers.json": {
+      "count": 1727,
+      "date": "2026-09-30",
+      "sha256": "a291bc342cbc8084cafc494ccec73755cfaec5d881b65098435f0d66ac813413",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/d130b285ced83976cff0a46a82218e40d69944b7/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/d5574148c1ed2155001a5795512119421ed8da73/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3321,
+      "date": "2021-10-31",
+      "sha256": "e59167b26d0f5bb65f5db2643e6c7a57357c937b4fd4c4ed0816566c911cc3c4",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/d5574148c1ed2155001a5795512119421ed8da73/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/d5574148c1ed2155001a5795512119421ed8da73/nyse/nyse_full_tickers.json": {
+      "count": 1959,
+      "date": "2021-10-31",
+      "sha256": "a4c3a7433d8ba5b90f3791e4ce26bfa7d2583143a17af0c4a9f10e6f505c7837",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/d5574148c1ed2155001a5795512119421ed8da73/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/d5cbace011a552a04a2c59c2a81675f4f05f88c8/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3065,
+      "date": "2024-11-30",
+      "sha256": "73a2c790bdb98be86b3a4a58d56a954688ae53acd8750e17f70834cb49bf5579",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/d5cbace011a552a04a2c59c2a81675f4f05f88c8/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/d5cbace011a552a04a2c59c2a81675f4f05f88c8/nyse/nyse_full_tickers.json": {
+      "count": 1738,
+      "date": "2024-11-30",
+      "sha256": "bf08409fed523c543a91332aa119f5e86c8d10c0eb7c034bbf6520de39c20703",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/d5cbace011a552a04a2c59c2a81675f4f05f88c8/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/d6a8dc19c58613669b2dd271ee5bba0c94500607/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3190,
+      "date": "2026-08-29",
+      "sha256": "5a51c831e2716c0fb3d50138254a623ca2c947abea510ca9e99676467540d570",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/d6a8dc19c58613669b2dd271ee5bba0c94500607/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/d6a8dc19c58613669b2dd271ee5bba0c94500607/nyse/nyse_full_tickers.json": {
+      "count": 1723,
+      "date": "2026-08-29",
+      "sha256": "03ca78f145d84967101310d7936c1c277e4850f4b1f9b4f918abb41220126430",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/d6a8dc19c58613669b2dd271ee5bba0c94500607/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/d741e6caffc2615e436ac26a0a069d3e31634504/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3125,
+      "date": "2025-11-29",
+      "sha256": "ead18ed50c15ae568856b3cb08a8b28971f56d1239f6aeaca4270367b60df0fa",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/d741e6caffc2615e436ac26a0a069d3e31634504/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/d741e6caffc2615e436ac26a0a069d3e31634504/nyse/nyse_full_tickers.json": {
+      "count": 1724,
+      "date": "2025-11-29",
+      "sha256": "3b34014ea6a302fc5a02940698e1525b4ef5c20e6c259912b5c7152c4de0a15b",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/d741e6caffc2615e436ac26a0a069d3e31634504/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/d901657d6bb54f7755f88473b2f00ba5748c23e5/nasdaq/nasdaq_full_tickers.json": {
+      "count": 2764,
+      "date": "2021-01-30",
+      "sha256": "b5f68f76a3a0a9dce6fdd28d54dadf9cb5c5200962f8fac226aac874c524a2a1",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/d901657d6bb54f7755f88473b2f00ba5748c23e5/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/d901657d6bb54f7755f88473b2f00ba5748c23e5/nyse/nyse_full_tickers.json": {
+      "count": 1808,
+      "date": "2021-01-30",
+      "sha256": "05e7f2a991872d7a0cc8101671a0289e9cf700afc86ff8b662fa55a729e3635b",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/d901657d6bb54f7755f88473b2f00ba5748c23e5/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/dbfcca4f7db754f3584dc2357bd1979a5e37729d/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3429,
+      "date": "2022-12-31",
+      "sha256": "be5cf23ebe67607a0ebe21ded619b5bcccc806cb77e7f7b5673d5553b0209287",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/dbfcca4f7db754f3584dc2357bd1979a5e37729d/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/dbfcca4f7db754f3584dc2357bd1979a5e37729d/nyse/nyse_full_tickers.json": {
+      "count": 1908,
+      "date": "2022-12-31",
+      "sha256": "fb71c615fab3c436c87a8f150bdcd73db8c5ee956730d30f451595be7596ec03",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/dbfcca4f7db754f3584dc2357bd1979a5e37729d/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/dd27413e1de2eba775cd150f74c6f624ac5a5ad2/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3148,
+      "date": "2024-04-30",
+      "sha256": "eb9b3198f560c858a23b05ccb0eff2b95027fc061a9b22852d3637413150aeb9",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/dd27413e1de2eba775cd150f74c6f624ac5a5ad2/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/dd27413e1de2eba775cd150f74c6f624ac5a5ad2/nyse/nyse_full_tickers.json": {
+      "count": 1770,
+      "date": "2024-04-30",
+      "sha256": "8265518ee4d2c082ad768fe7b4ef11d1dbe1ccdf6a087aa82dbe7da23cc1a14f",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/dd27413e1de2eba775cd150f74c6f624ac5a5ad2/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/ddef86262beb86bcdcfbd0845942c8c80d4327b6/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3249,
+      "date": "2023-08-31",
+      "sha256": "97e31cab29779f70145184a29cd0e9f43a7e5f30b0f9a5bcb631f52e8d5c6633",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/ddef86262beb86bcdcfbd0845942c8c80d4327b6/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/ddef86262beb86bcdcfbd0845942c8c80d4327b6/nyse/nyse_full_tickers.json": {
+      "count": 1829,
+      "date": "2023-08-31",
+      "sha256": "16339efa7095625d22f721dcd77772540a666c80e010ed2df48ae08755add130",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/ddef86262beb86bcdcfbd0845942c8c80d4327b6/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/e129ace2c2fe5e08e09a4e32b6371c4917bbaf30/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3462,
+      "date": "2022-01-29",
+      "sha256": "797ad1141b9b15333fb413a0b1ab72f79e34b9b39f8a378e71e947e700042207",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/e129ace2c2fe5e08e09a4e32b6371c4917bbaf30/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/e129ace2c2fe5e08e09a4e32b6371c4917bbaf30/nyse/nyse_full_tickers.json": {
+      "count": 2003,
+      "date": "2022-01-29",
+      "sha256": "5aa1bf738e195b2cd7463d944a7d72b4eab7ba10090c61bd025506534e611455",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/e129ace2c2fe5e08e09a4e32b6371c4917bbaf30/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/e5caaa265e785010f1d3bfb5c99890f6f60fe1f8/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3147,
+      "date": "2026-05-30",
+      "sha256": "2104235f0815df1b68d2a52fde42643715b65533aa906e72aa5545124134ebd7",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/e5caaa265e785010f1d3bfb5c99890f6f60fe1f8/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/e5caaa265e785010f1d3bfb5c99890f6f60fe1f8/nyse/nyse_full_tickers.json": {
+      "count": 1727,
+      "date": "2026-05-30",
+      "sha256": "39ca991f0fce88326f2b43229f320db3d916ae659a399343726cd515eb78d29e",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/e5caaa265e785010f1d3bfb5c99890f6f60fe1f8/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/e9f003ba96cb35705cf0e2cc492ea0851d6405c5/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3149,
+      "date": "2024-03-29",
+      "sha256": "6f599d23785c7b4690fcee99df0b41536fa923440166678e59fb7b6f59719bbf",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/e9f003ba96cb35705cf0e2cc492ea0851d6405c5/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/e9f003ba96cb35705cf0e2cc492ea0851d6405c5/nyse/nyse_full_tickers.json": {
+      "count": 1772,
+      "date": "2024-03-29",
+      "sha256": "d6087471d8293e03ddf633577eee72732dd9319ab8868d941a78a903dc54df53",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/e9f003ba96cb35705cf0e2cc492ea0851d6405c5/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/edaf16d521c6a3ed14eccbd9e82f9530d4b6a5f7/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3380,
+      "date": "2023-02-28",
+      "sha256": "d1143a519ae108660ae4179c6ea73e2767f7484e741b0b1f9deb7175c6b31072",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/edaf16d521c6a3ed14eccbd9e82f9530d4b6a5f7/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/edaf16d521c6a3ed14eccbd9e82f9530d4b6a5f7/nyse/nyse_full_tickers.json": {
+      "count": 1886,
+      "date": "2023-02-28",
+      "sha256": "a6bb69e9c2c19cd8949ba88aa5f8a304e1f91bef734d96a2f4dc91c3d994d100",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/edaf16d521c6a3ed14eccbd9e82f9530d4b6a5f7/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/f647f56861452441f824ddb8f5318f28e9fa3bbd/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3085,
+      "date": "2025-07-31",
+      "sha256": "dec93b17422b3e495a38135957938661fc1444c128bebbc9586039226c1e36da",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/f647f56861452441f824ddb8f5318f28e9fa3bbd/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/f647f56861452441f824ddb8f5318f28e9fa3bbd/nyse/nyse_full_tickers.json": {
+      "count": 1723,
+      "date": "2025-07-31",
+      "sha256": "4a299aff1e3ab8effdceee3a1421678628b59a2d44fb571f68c4175aa5e9b20c",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/f647f56861452441f824ddb8f5318f28e9fa3bbd/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/f6b7d64dc34709df9919638815f591c7a5fc13ad/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3484,
+      "date": "2022-11-30",
+      "sha256": "4c254791ece06d99cdb313d55524a5030b39f8ca16c7e14029380d7345091a86",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/f6b7d64dc34709df9919638815f591c7a5fc13ad/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/f6b7d64dc34709df9919638815f591c7a5fc13ad/nyse/nyse_full_tickers.json": {
+      "count": 1942,
+      "date": "2022-11-30",
+      "sha256": "5dbf4e19de5b1e555c3aefcdce4ea2183996e3f5d21d09a51dd292363cb3ab75",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/f6b7d64dc34709df9919638815f591c7a5fc13ad/nyse/nyse_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/fb2eaa985d895e5779a0a3ff67269d09324936e7/nasdaq/nasdaq_full_tickers.json": {
+      "count": 3263,
+      "date": "2021-09-30",
+      "sha256": "7781986d0b067e1bad810459e093e1de5e1f31ea35c0bcda1efb4575c600a722",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/fb2eaa985d895e5779a0a3ff67269d09324936e7/nasdaq/nasdaq_full_tickers.json"
+    },
+    "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/fb2eaa985d895e5779a0a3ff67269d09324936e7/nyse/nyse_full_tickers.json": {
+      "count": 1946,
+      "date": "2021-09-30",
+      "sha256": "9176919d71167bcac209c4e9aa3d93aa13a190202ee00cd31766146b6790b27f",
+      "url": "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/fb2eaa985d895e5779a0a3ff67269d09324936e7/nyse/nyse_full_tickers.json"
+    }
+  }
+}

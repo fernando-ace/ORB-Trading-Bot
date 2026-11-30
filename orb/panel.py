@@ -5,7 +5,6 @@ import csv
 import hashlib
 import json
 import threading
-import time
 from bisect import bisect_right
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -20,9 +19,7 @@ from .storage import digest, sessions, write_json
 REV = "a2430f2af0c79ddf0748e91de11bdeb1616ab5a7"
 MEMBERS = f"https://raw.githubusercontent.com/fja05680/sp500/{REV}/S%26P%20500%20Historical%20Components%20%26%20Changes%20%28Updated%29.csv"
 ROOT = Path("data/sip")
-LIMIT_LOCK = threading.Lock()
 LOCAL = threading.local()
-last_request = 0.0
 
 
 class Membership:
@@ -76,10 +73,6 @@ def client() -> MarketData:
 
 
 def get(path: str, params: dict) -> dict:
-    global last_request
-    with LIMIT_LOCK:
-        time.sleep(max(0, 0.34 - (time.monotonic() - last_request)))
-        last_request = time.monotonic()
     return client().get(path, params)
 
 

@@ -4,6 +4,7 @@ import argparse
 import hashlib
 import json
 import os
+import sqlite3
 import time
 from datetime import UTC, datetime
 from pathlib import Path
@@ -34,12 +35,28 @@ class MarketData:
         self.client.headers.update(
             {"APCA-API-KEY-ID": key, "APCA-API-SECRET-KEY": secret}
         )
-        self.last = 0.0
+        Path("data").mkdir(exist_ok=True)
+        self.clock = sqlite3.connect("data/request_clock.sqlite3", timeout=30)
+        with self.clock:
+            self.clock.execute(
+                "CREATE TABLE IF NOT EXISTS pacer(id PRIMARY KEY, next REAL)"
+            )
+
+    def pace(self) -> None:
+        # One budget across independent downloads, their workers and retries.
+        with self.clock:
+            self.clock.execute("BEGIN IMMEDIATE")
+            now = time.time()
+            row = self.clock.execute("SELECT next FROM pacer WHERE id=1").fetchone()
+            scheduled = max(now, row[0]) if row else now
+            self.clock.execute(
+                "INSERT OR REPLACE INTO pacer VALUES(1,?)", (scheduled + 0.32,)
+            )
+        time.sleep(max(0, scheduled - time.time()))
 
     def get(self, path: str, params: dict) -> dict:
         for attempt in range(7):
-            time.sleep(max(0.0, 0.33 - (time.monotonic() - self.last)))
-            self.last = time.monotonic()
+            self.pace()
             try:
                 r = self.client.get(
                     ROOT + path, params=params, timeout=(10, 90), allow_redirects=False
@@ -71,14 +88,17 @@ def collect(
     root: Path = Path("data/alpaca"),
     *,
     adjustment: str = "raw",
+    batch_size: int = 50,
 ) -> list[Path]:
     if feed not in {"iex", "sip"} or kind not in KINDS or not symbols:
         raise ValueError("Specify a stock data type, explicit feed and symbols")
     field = KINDS[kind]
     names = sorted(set(symbols))
     outputs = []
-    for i in range(0, len(names), 50):
-        batch = names[i : i + 50]
+    if not 1 <= batch_size <= 900:
+        raise ValueError("Invalid symbol batch size")
+    for i in range(0, len(names), batch_size):
+        batch = names[i : i + batch_size]
         params = {"symbols": ",".join(batch), "start": start, "end": end}
         if kind == "actions":
             path = "/v1/corporate-actions"
