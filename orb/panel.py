@@ -42,12 +42,30 @@ class Membership:
         self.dates = [x[0] for x in rows]
         self.groups = [x[1] for x in rows]
         self.sha = digest(path)
+        if path == Path("data/membership.csv"):
+            if (
+                self.sha
+                != "36326709d46d6cd25834de5df457b16f5f96fad3a06b9beac28f7b88aa0b0d54"
+            ):
+                raise ValueError("Historical membership archive digest mismatch")
+            for change in json.loads(
+                Path("configs/membership_changes.json").read_text()
+            ):
+                prior = self.groups[-1]
+                added, removed = set(change["add"]), set(change["remove"])
+                if (
+                    added & prior
+                    or not removed <= prior
+                    or change["effective"] <= self.dates[-1]
+                ):
+                    raise ValueError("Inconsistent dated constituent change")
+                self.dates.append(change["effective"])
+                self.groups.append((prior - removed) | added)
 
     def names(self, day: str) -> set[str]:
         i = bisect_right(self.dates, day) - 1
         if i < 0:
             raise ValueError("Date precedes membership archive")
-        # After the last snapshot this is explicitly a fixed-cohort extension.
         return self.groups[i]
 
 

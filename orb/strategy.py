@@ -56,8 +56,21 @@ def reference(
     )
     if daily.duplicated(["date", "symbol"]).any():
         raise ValueError("Duplicate daily observation")
+    fields = ["o", "h", "l", "c", "v"]
+    valid = (
+        np.isfinite(daily[fields]).all(axis=1)
+        & (daily.v > 0)
+        & (daily.n > 0)
+        & (daily.l > 0)
+        & (daily.h >= daily[["o", "c"]].max(axis=1))
+        & (daily.l <= daily[["o", "c"]].min(axis=1))
+    )
+    daily = daily.loc[valid]
     actions = pd.read_parquet(root / "actions.parquet")
     grid = sessions(start, end).index
+    subset = actions[
+        ~actions.action_type.isin(["cash_dividends", "capital_gains_distributions"])
+    ]
     tables = []
     for symbol, group in daily.groupby("symbol", sort=False):
         bars = group.set_index("date").reindex(grid)
@@ -66,9 +79,6 @@ def reference(
             [bars.h - bars.l, (bars.h - prev).abs(), (bars.l - prev).abs()], axis=1
         ).max(axis=1)
         tr = tr.where(prev.notna() & bars.h.notna() & bars.l.notna())
-        subset = actions[
-            ~actions.action_type.isin(["cash_dividends", "capital_gains_distributions"])
-        ]
         relevant = pd.Series(False, index=grid)
         for field in (
             "symbol",
@@ -76,6 +86,10 @@ def reference(
             "new_symbol",
             "initiating_symbol",
             "target_symbol",
+            "source_symbol",
+            "acquiree_symbol",
+            "acquirer_symbol",
+            "alternate_symbol",
         ):
             if field not in subset:
                 continue
@@ -84,6 +98,8 @@ def reference(
                 dates = changes.get(
                     "ex_date", pd.Series(index=changes.index, dtype=object)
                 )
+                if "effective_date" in changes:
+                    dates = dates.fillna(changes.effective_date)
                 dates = dates.fillna(changes.process_date)
                 for d in pd.to_datetime(dates.dropna()).unique():
                     k = int(grid.searchsorted(d))

@@ -44,7 +44,11 @@ class MarketData:
                 r = self.client.get(
                     ROOT + path, params=params, timeout=(10, 90), allow_redirects=False
                 )
-            except (requests.Timeout, requests.ConnectionError):
+            except (
+                requests.Timeout,
+                requests.ConnectionError,
+                requests.exceptions.ChunkedEncodingError,
+            ):
                 if attempt == 6:
                     raise RuntimeError("Market data transport unavailable") from None
                 time.sleep(2**attempt)
@@ -65,6 +69,8 @@ def collect(
     start: str,
     end: str,
     root: Path = Path("data/alpaca"),
+    *,
+    adjustment: str = "raw",
 ) -> list[Path]:
     if feed not in {"iex", "sip"} or kind not in KINDS or not symbols:
         raise ValueError("Specify a stock data type, explicit feed and symbols")
@@ -82,7 +88,8 @@ def collect(
             params.update(feed=feed, limit="10000", asof="-")
             if field == "bars":
                 params.update(
-                    timeframe="1Min" if kind == "minute" else "1Day", adjustment="raw"
+                    timeframe="1Min" if kind == "minute" else "1Day",
+                    adjustment=adjustment,
                 )
         request = {"path": path, "params": params.copy()}
         key = hashlib.sha256(json.dumps(request, sort_keys=True).encode()).hexdigest()[

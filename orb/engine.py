@@ -94,7 +94,7 @@ def find_entry(
         return None
     minute = first + int(valid[0])
     raw = bars[minute, 0]
-    if cfg.entry == "breakout":
+    if cfg.entry == "breakout" and minute == trigger_minute:
         raw = max(level, raw) if side > 0 else min(level, raw)
     return Entry(minute, adjusted(raw, side, cfg), trigger_minute, level)
 
@@ -124,12 +124,14 @@ def fill_exits(
     remaining = qty
     exits = []
     for minute in range(first, len(bars)):
-        amount = min(remaining, capacity(bars, minute, cfg))
+        available = capacity(bars, minute, cfg) - (qty if minute == entry.minute else 0)
+        amount = min(remaining, max(0, available))
         if not amount:
             continue
         raw = bars[minute, 0]
         if stopped:
-            raw = min(raw, stop) if side > 0 else max(raw, stop)
+            if minute == stop_at:
+                raw = min(raw, stop) if side > 0 else max(raw, stop)
             reason = "stop"
             # An opening print before an intrabar entry cannot be a later gap.
             # The adverse ordering assumes the stop traded after the entry.
@@ -223,8 +225,19 @@ def simulate(
         if active >= cfg.positions:
             continue
         distance = atr[i] * cfg.atr_multiple if cfg.stop == "atr" else high[i] - low[i]
-        wanted = size(slot, available, entry.price, distance, cfg)
-        qty = min(wanted, capacity(cube[i], minute, cfg))
+        submission_price = (
+            entry.trigger if cfg.entry == "breakout" else cube[i, cfg.window - 1, 3]
+        )
+        wanted = size(slot, slot * cfg.leverage, submission_price, distance, cfg)
+        sell_cost = (
+            cfg.sell_fee_share + entry.price * cfg.sell_fee_bp / 10000
+            if side < 0
+            else 0.0
+        )
+        bp_qty = floor(
+            available / (entry.price + cfg.leverage * (cfg.commission + sell_cost))
+        )
+        qty = min(wanted, bp_qty, capacity(cube[i], minute, cfg))
         if not qty:
             continue
         try:
