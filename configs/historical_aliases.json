@@ -1,0 +1,11 @@
+[
+ {"snapshot_symbol":"AABA","historical_symbol":"YHOO","before":"2017-06-19","source":"https://www.sec.gov/files/litigation/admin/2018/33-10485.pdf"},
+ {"snapshot_symbol":"BKNG","historical_symbol":"PCLN","before":"2018-02-27","source":"https://www.sec.gov/Archives/edgar/data/1075531/000107553118000015/pcln-20171231_10k.htm"},
+ {"snapshot_symbol":"CBRE","historical_symbol":"CBG","before":"2018-03-19","source":"https://ir.cbre.com/financial-reports/sec-filings/content/0001564590-18-004821/cbg-8k_20180308.htm"},
+ {"snapshot_symbol":"CCEP","historical_symbol":"CCE","before":"2016-05-31","source":"https://www.cocacolaep.com/investors/shareholder-center/corporate-transactions/"},
+ {"snapshot_symbol":"CPRI","historical_symbol":"KORS","before":"2019-01-02","source":"https://www.sec.gov/Archives/edgar/data/1530721/000119312518362322/d653406d8k.htm"},
+ {"snapshot_symbol":"JEF","historical_symbol":"LUK","before":"2018-05-24","source":"https://www.sec.gov/Archives/edgar/data/96223/000119312518172047/d578190dex99.htm"},
+ {"snapshot_symbol":"KDP","historical_symbol":"DPS","before":"2018-07-09","source":"https://www.sec.gov/Archives/edgar/data/1418135/000141813519000007/kdp-10kx12312018.htm"},
+ {"snapshot_symbol":"WELL","historical_symbol":"HCN","before":"2018-02-28","source":"https://welltower.com/wp-content/uploads/2018/03/Welltower-Inc.-2017-Annual-Report-Final.pdf"},
+ {"snapshot_symbol":"WYND","historical_symbol":"WYN","before":"2018-06-01","source":"https://www.sec.gov/Archives/edgar/data/1361658/000136165818000019/wynd2q2018earningsrelease.htm"}
+]

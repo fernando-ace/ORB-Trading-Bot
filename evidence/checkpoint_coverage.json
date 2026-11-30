@@ -1,0 +1,41 @@
+{
+  "by_year": {
+    "2016": {
+      "absent_closing_minute_with_observed_open": 2,
+      "complete_five_minute_open": 96097,
+      "observed_minute_slots": 46608909,
+      "observed_name_sessions": 123705,
+      "open_to_close_dense_name_sessions": 49112,
+      "requested_minute_slots": 49577760,
+      "requested_name_sessions": 127356,
+      "sessions": 252
+    },
+    "2017": {
+      "absent_closing_minute_with_observed_open": 0,
+      "complete_five_minute_open": 93579,
+      "observed_minute_slots": 45938032,
+      "observed_name_sessions": 124355,
+      "open_to_close_dense_name_sessions": 36380,
+      "requested_minute_slots": 49345890,
+      "requested_name_sessions": 126995,
+      "sessions": 251
+    }
+  },
+  "code_sha256": "ff5850be8cf0dbf8184f10a92618d451e93f4897a464933bced23fb96288a69e",
+  "end": "2017-12-29",
+  "ordered_source_manifest_hashes_sha256": "5ab48eab81661ef22a6f7b2425b140749b249e1c897d0d5039b115970895e329",
+  "start": "2016-01-04",
+  "unique_constituents_requested": 560,
+  "unique_constituents_with_any_bar": 551,
+  "unique_constituents_without_bars": [
+    "AABA",
+    "BKNG",
+    "CBRE",
+    "CCEP",
+    "CPRI",
+    "JEF",
+    "KDP",
+    "WELL",
+    "WYND"
+  ]
+}

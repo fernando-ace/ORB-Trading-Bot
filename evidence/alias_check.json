@@ -1,0 +1,61 @@
+{
+  "announcements_sha256": "2836b376111dc4f5bedaafac55c44cea9e5f60c41b5f104846532c5b25752b6f",
+  "day": "2016-02-02",
+  "manifest_sha256": "6c8acbbd08549f57b04c9e6f68cce8277f41a77eea3fb81294a9377256812dd9",
+  "rows": [
+    {
+      "historical_ticker": "YHOO",
+      "historical_ticker_bars": 381,
+      "published_snapshot_ticker": "AABA",
+      "snapshot_ticker_bars": 0
+    },
+    {
+      "historical_ticker": "PCLN",
+      "historical_ticker_bars": 340,
+      "published_snapshot_ticker": "BKNG",
+      "snapshot_ticker_bars": 0
+    },
+    {
+      "historical_ticker": "CBG",
+      "historical_ticker_bars": 381,
+      "published_snapshot_ticker": "CBRE",
+      "snapshot_ticker_bars": 0
+    },
+    {
+      "historical_ticker": "CCE",
+      "historical_ticker_bars": 373,
+      "published_snapshot_ticker": "CCEP",
+      "snapshot_ticker_bars": 0
+    },
+    {
+      "historical_ticker": "KORS",
+      "historical_ticker_bars": 381,
+      "published_snapshot_ticker": "CPRI",
+      "snapshot_ticker_bars": 0
+    },
+    {
+      "historical_ticker": "LUK",
+      "historical_ticker_bars": 378,
+      "published_snapshot_ticker": "JEF",
+      "snapshot_ticker_bars": 0
+    },
+    {
+      "historical_ticker": "DPS",
+      "historical_ticker_bars": 380,
+      "published_snapshot_ticker": "KDP",
+      "snapshot_ticker_bars": 0
+    },
+    {
+      "historical_ticker": "HCN",
+      "historical_ticker_bars": 381,
+      "published_snapshot_ticker": "WELL",
+      "snapshot_ticker_bars": 0
+    },
+    {
+      "historical_ticker": "WYN",
+      "historical_ticker_bars": 377,
+      "published_snapshot_ticker": "WYND",
+      "snapshot_ticker_bars": 0
+    }
+  ]
+}
