@@ -1,0 +1,1999 @@
+{
+  "code_sha256": "f94b96bdca03fc0e660f39f5b36e9bde6c71a5460f16a732bcb813ff9672ae6c",
+  "cohort": 2251,
+  "counts": {
+    "1": {
+      "later_stop": 16,
+      "no_later_stop": 64
+    },
+    "100": {
+      "later_stop": 15,
+      "no_later_stop": 65
+    }
+  },
+  "sample": [
+    {
+      "date": "2016-11-16",
+      "ledgers": "414b84b8fbf66160fa9ad4a7f5d2b391066c727e8627a9b0d42c03e8d7b76ab8",
+      "manifests": {
+        "data\\alpaca\\trades\\98cc79b1638192f74984b8bb\\manifest.json": "d69c0cb9e2b255324c8625570a1c7aee816d169368311c814e7b53c1cc0f6420"
+      },
+      "minute_utc": "2016-11-16T14:35:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2016-11-16T14:35:38.866000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2016-11-16T14:35:38.866000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": 1,
+      "stop": 37.30253571428572,
+      "symbol": "ZION",
+      "trigger": 37.42
+    },
+    {
+      "date": "2017-08-07",
+      "ledgers": "9da51c1af14c4006f9993dbfbb6383bd1e3bb57220dadf42b0a8dca4ddf0998b",
+      "manifests": {
+        "data\\alpaca\\trades\\6a9d46a93eb67c9293d7d153\\manifest.json": "16beb778223cef87669aa7fd9e96a6bc5f94fc5984e0e0abf3abcf5b47372545"
+      },
+      "minute_utc": "2017-08-07T13:35:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2017-08-07T13:35:54.652000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2017-08-07T13:35:54.652000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": 1,
+      "stop": 78.38360714285714,
+      "symbol": "CVS",
+      "trigger": 78.5
+    },
+    {
+      "date": "2017-07-28",
+      "ledgers": "7d7e0df39c8e2ba54784599e48f2c976089e5b08f828fa46213a0a2840cd5cc6",
+      "manifests": {
+        "data\\alpaca\\trades\\fc6848fa2aec2230e25ce17e\\manifest.json": "29dc26a64b5e04a22f9329e055005436a00e674c6520f2dadbfaf0006e8098f0"
+      },
+      "minute_utc": "2017-07-28T14:11:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2017-07-28T14:11:35.367000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2017-07-28T14:11:35.367000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": 1,
+      "stop": 31.446285,
+      "symbol": "FE",
+      "trigger": 31.5
+    },
+    {
+      "date": "2017-08-02",
+      "ledgers": "7d15576fca65327d92ae5c4f72936a53337e7e43b2137ba8e11fff23f7dd2624",
+      "manifests": {
+        "data\\alpaca\\trades\\8e5b82debc3d974039c96b21\\manifest.json": "16f9d1fe03d7345c0eebf3b4e38590bf97f80b07a332f3ed9832ae39dbeda5c2"
+      },
+      "minute_utc": "2017-08-02T13:35:00+00:00",
+      "sequence": {
+        "1": {
+          "entry": "2017-08-02T13:35:49.820000+00:00",
+          "seconds": 9.226,
+          "status": "later_stop",
+          "stop": "2017-08-02T13:35:59.046000+00:00",
+          "stop_price": 85.68
+        },
+        "100": {
+          "entry": "2017-08-02T13:35:49.821000+00:00",
+          "seconds": 9.225,
+          "status": "later_stop",
+          "stop": "2017-08-02T13:35:59.046000+00:00",
+          "stop_price": 85.68
+        }
+      },
+      "side": -1,
+      "stop": 85.66122571428572,
+      "symbol": "KHC",
+      "trigger": 85.56
+    },
+    {
+      "date": "2016-11-10",
+      "ledgers": "7d588bea255620da406bfb30c1250af16edd77ccc6481ec7bc15742dec24fb66",
+      "manifests": {
+        "data\\alpaca\\trades\\3c7d6955db34409542100a09\\manifest.json": "18bf9df7188d84044ad0008a799c35f6bc2498c473962ded82a3c1b858897ecd"
+      },
+      "minute_utc": "2016-11-10T14:36:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2016-11-10T14:36:51.352000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2016-11-10T14:36:51.354000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": -1,
+      "stop": 38.47721428571428,
+      "symbol": "XEL",
+      "trigger": 38.4
+    },
+    {
+      "date": "2016-10-21",
+      "ledgers": "042a6f56eb60d5f0c1689519bcebbd93ca8f50da99c578fde0850546cdf486b7",
+      "manifests": {
+        "data\\alpaca\\trades\\c24134308323fe70d92a0a50\\manifest.json": "3d9515b7c3012794397f411b138fa9d71f8becbf0c23d935cfe1a98f19592e7e"
+      },
+      "minute_utc": "2016-10-21T13:44:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2016-10-21T13:44:20.854000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2016-10-21T13:44:20.854000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": 1,
+      "stop": 90.19840928571429,
+      "symbol": "UNP",
+      "trigger": 90.39
+    },
+    {
+      "date": "2016-04-05",
+      "ledgers": "b4c29feeeb4c076aad0ac6afb3d70badc6987ed6c81c94ef795f15ee250ebf99",
+      "manifests": {
+        "data\\alpaca\\trades\\acf3cd7f6ef9e53e403fcfcb\\manifest.json": "db6a9e6a81ca837a45b3635714aa4dde9724e8c1cc1fd63240ce060b081e54a1"
+      },
+      "minute_utc": "2016-04-05T13:35:00+00:00",
+      "sequence": {
+        "1": {
+          "entry": "2016-04-05T13:35:52.653000+00:00",
+          "seconds": 0.287,
+          "status": "later_stop",
+          "stop": "2016-04-05T13:35:52.940000+00:00",
+          "stop_price": 40.53
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2016-04-05T13:35:54.177000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": -1,
+      "stop": 40.52582285714286,
+      "symbol": "BXLT",
+      "trigger": 40.45
+    },
+    {
+      "date": "2016-11-15",
+      "ledgers": "2431c0309fa5c9a42e348fca528fd6c4ebf6e00f871cc01ffc05f4d976b31ba4",
+      "manifests": {
+        "data\\alpaca\\trades\\d4aa7bc8ffb83e8c25ba7fec\\manifest.json": "2b8047764974c3e5fa4f6221d70fa769ff3d5c7eefc1e2915306c5326e79bda9"
+      },
+      "minute_utc": "2016-11-15T14:35:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2016-11-15T14:35:45.850000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2016-11-15T14:35:45.850000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": -1,
+      "stop": 42.32335785714286,
+      "symbol": "BBT",
+      "trigger": 42.24
+    },
+    {
+      "date": "2016-09-08",
+      "ledgers": "277e275c8f37db9702a6b110900c7e46f10aedf3c257ee1b3fdd6def7b32a7f1",
+      "manifests": {
+        "data\\alpaca\\trades\\897bb34e233944c6c46a68c6\\manifest.json": "985e52f007a5cdc586610176b096aafa0576c73ebcce0a083e522f53b606db17"
+      },
+      "minute_utc": "2016-09-08T13:35:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2016-09-08T13:35:21.977000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2016-09-08T13:35:21.977000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": 1,
+      "stop": 58.63208285714286,
+      "symbol": "APC",
+      "trigger": 58.81
+    },
+    {
+      "date": "2017-05-17",
+      "ledgers": "08268d953997f83eadbd46e1d5a607d1471199f3c53a063d39ff10c57924d986",
+      "manifests": {
+        "data\\alpaca\\trades\\2255af0fe89196f0b6075756\\manifest.json": "adf8532fb153cb219c10715f25f642a39b215f6d577e5e912ba30bc6fa2ae712"
+      },
+      "minute_utc": "2017-05-17T13:45:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2017-05-17T13:45:40.579000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2017-05-17T13:45:40.579000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": -1,
+      "stop": 56.152142857142856,
+      "symbol": "TGT",
+      "trigger": 56.05
+    },
+    {
+      "date": "2017-05-17",
+      "ledgers": "08268d953997f83eadbd46e1d5a607d1471199f3c53a063d39ff10c57924d986",
+      "manifests": {
+        "data\\alpaca\\trades\\48487d6a62a4c9ecd7a6c447\\manifest.json": "a4e37322b0b326142ff344f72b28de789496acd67b6eba3660d0c20cc32fad8b"
+      },
+      "minute_utc": "2017-05-17T13:35:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2017-05-17T13:35:59.077000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2017-05-17T13:35:59.077000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": 1,
+      "stop": 52.02142857142857,
+      "symbol": "WFC",
+      "trigger": 52.1
+    },
+    {
+      "date": "2016-04-01",
+      "ledgers": "8a396d408727bc6aa50f594b1c00e833a94dc1356317dbcc0b3dd1df65301090",
+      "manifests": {
+        "data\\alpaca\\trades\\ee8b97d7259ab60e9023e9a7\\manifest.json": "ffe5b6f6fdff485bb2781ce542c2e6cf4954fa7ceb430b1107c63c86c69e4886"
+      },
+      "minute_utc": "2016-04-01T13:35:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2016-04-01T13:35:42.223000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2016-04-01T13:35:42.223000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": 1,
+      "stop": 53.375107142857146,
+      "symbol": "VZ",
+      "trigger": 53.435
+    },
+    {
+      "date": "2017-01-25",
+      "ledgers": "331d904b75869068cdfd3698acef9cd59cd52189ca35d952f623512f804f14df",
+      "manifests": {
+        "data\\alpaca\\trades\\0080e325734a332144178245\\manifest.json": "08669c49ccfa4540082783f6774f93c5a797829462205b4a05841a39e4860d25"
+      },
+      "minute_utc": "2017-01-25T14:39:00+00:00",
+      "sequence": {
+        "1": {
+          "entry": "2017-01-25T14:39:04.001000+00:00",
+          "seconds": 7.004,
+          "status": "later_stop",
+          "stop": "2017-01-25T14:39:11.005000+00:00",
+          "stop_price": 44.85
+        },
+        "100": {
+          "entry": "2017-01-25T14:39:04.001000+00:00",
+          "seconds": 7.013,
+          "status": "later_stop",
+          "stop": "2017-01-25T14:39:11.014000+00:00",
+          "stop_price": 44.79
+        }
+      },
+      "side": 1,
+      "stop": 44.892874285714285,
+      "symbol": "STX",
+      "trigger": 45.0
+    },
+    {
+      "date": "2016-10-24",
+      "ledgers": "213c5604ef177acdb7b441dae4d1d42525676827821b83f3e7b11f3c15bda16a",
+      "manifests": {
+        "data\\alpaca\\trades\\146ec8c886d49edf2fb6569d\\manifest.json": "124d093e08fd4f320635e4d824aa366edd4ddda7f829c8ae5d9121c6beda6477"
+      },
+      "minute_utc": "2016-10-24T13:36:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2016-10-24T13:36:19.698000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2016-10-24T13:36:19.698000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": 1,
+      "stop": 82.95821428571428,
+      "symbol": "EA",
+      "trigger": 83.115
+    },
+    {
+      "date": "2016-05-19",
+      "ledgers": "3c60f53ecadcf010cb82b95d3663af5cbd65307b913d9f997d2048dfbabba412",
+      "manifests": {
+        "data\\alpaca\\trades\\cf35c38eabfd67d4ee408476\\manifest.json": "939b354e3629d7113fabba0168a02cc7b8356c402ed96c991d288a1d5e7f3115"
+      },
+      "minute_utc": "2016-05-19T13:35:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2016-05-19T13:35:50.632000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2016-05-19T13:35:50.632000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": 1,
+      "stop": 29.205392857142858,
+      "symbol": "SCHW",
+      "trigger": 29.28
+    },
+    {
+      "date": "2017-04-07",
+      "ledgers": "fd05725238fbb10af038b58317f6fe654dd1952843c789992175e2321ce87977",
+      "manifests": {
+        "data\\alpaca\\trades\\d0594948fb91bec8cb0255a2\\manifest.json": "ebb7d4a9d2d651d4699aebc55ffd7cde530ba4f8858110f9f85b5b111334b3e7"
+      },
+      "minute_utc": "2017-04-07T13:54:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2017-04-07T13:54:55.834000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2017-04-07T13:54:55.856000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": -1,
+      "stop": 38.08434285714286,
+      "symbol": "CMCSA",
+      "trigger": 38.03
+    },
+    {
+      "date": "2017-06-21",
+      "ledgers": "ded2bf90b3f975e744a2fa49fc64ae272f29db0dd3e4ba9331c814faf63e00a7",
+      "manifests": {
+        "data\\alpaca\\trades\\3c3f3f2b7117edf83af5632d\\manifest.json": "07ed00b844b560ce243c3385f7cd7bb71346ade83b73201c99c510c311449c8a"
+      },
+      "minute_utc": "2017-06-21T13:36:00+00:00",
+      "sequence": {
+        "1": {
+          "entry": "2017-06-21T13:36:09.031000+00:00",
+          "seconds": 3.118,
+          "status": "later_stop",
+          "stop": "2017-06-21T13:36:12.149000+00:00",
+          "stop_price": 106.25
+        },
+        "100": {
+          "entry": "2017-06-21T13:36:10.887000+00:00",
+          "seconds": 46.777,
+          "status": "later_stop",
+          "stop": "2017-06-21T13:36:57.664000+00:00",
+          "stop_price": 105.88
+        }
+      },
+      "side": -1,
+      "stop": 105.87184928571429,
+      "symbol": "CAT",
+      "trigger": 105.7
+    },
+    {
+      "date": "2016-07-26",
+      "ledgers": "f93585270f9532ed08916ca19dbacd3c0cae13af3dcd167cf2c24ff5367e2f9d",
+      "manifests": {
+        "data\\alpaca\\trades\\860fdf149513b787a203bf5a\\manifest.json": "b829ea6e2ead17d2f97da58a8caedcaf22fc2251740118f3cac25b52a42d58c9"
+      },
+      "minute_utc": "2016-07-26T13:36:00+00:00",
+      "sequence": {
+        "1": {
+          "entry": "2016-07-26T13:36:04.406000+00:00",
+          "seconds": 24.84,
+          "status": "later_stop",
+          "stop": "2016-07-26T13:36:29.246000+00:00",
+          "stop_price": 82.219
+        },
+        "100": {
+          "entry": "2016-07-26T13:36:04.406000+00:00",
+          "seconds": 24.84,
+          "status": "later_stop",
+          "stop": "2016-07-26T13:36:29.246000+00:00",
+          "stop_price": 82.219
+        }
+      },
+      "side": -1,
+      "stop": 82.20103571428572,
+      "symbol": "GILD",
+      "trigger": 82.04
+    },
+    {
+      "date": "2016-08-09",
+      "ledgers": "089fc9b3cd13d23bfe9fa780e9be1cbc7769b49d58a8e237a0e8e726d3f1cdb8",
+      "manifests": {
+        "data\\alpaca\\trades\\bd28dd3a6c295b7714428ea3\\manifest.json": "bd9daad4e3b072e7679c9eab23afaaac1f8891e57498782be2e09b60c6e0b2b8"
+      },
+      "minute_utc": "2016-08-09T13:36:00+00:00",
+      "sequence": {
+        "1": {
+          "entry": "2016-08-09T13:36:12.386000+00:00",
+          "seconds": 37.666,
+          "status": "later_stop",
+          "stop": "2016-08-09T13:36:50.052000+00:00",
+          "stop_price": 35.38
+        },
+        "100": {
+          "entry": "2016-08-09T13:36:12.386000+00:00",
+          "seconds": 37.666,
+          "status": "later_stop",
+          "stop": "2016-08-09T13:36:50.052000+00:00",
+          "stop_price": 35.38
+        }
+      },
+      "side": 1,
+      "stop": 35.38019357142857,
+      "symbol": "AAL",
+      "trigger": 35.49
+    },
+    {
+      "date": "2017-09-22",
+      "ledgers": "a65ad4b032d5cf0a7e8f531b050776d257639fed8d3bd89d641e5a62846868a2",
+      "manifests": {
+        "data\\alpaca\\trades\\ab80360a0471409d58b6e587\\manifest.json": "6a9b83ed65217298b90ff5f48c8522e7cf0884a51b5ef5af49445612266a4a5e"
+      },
+      "minute_utc": "2017-09-22T13:58:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2017-09-22T13:58:57.800000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2017-09-22T13:58:57.800000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": -1,
+      "stop": 151.29732142857142,
+      "symbol": "AAPL",
+      "trigger": 151.01
+    },
+    {
+      "date": "2016-10-17",
+      "ledgers": "b7fb2dc50007f2cddbc4e95dd675921d7b30b855e66a9087c999c412fc1bde14",
+      "manifests": {
+        "data\\alpaca\\trades\\34cd33b63512147b2db46e8e\\manifest.json": "0a887e126d97d005a8690b3032fb578fafab5dbc677e45de50a9af9b4718854d"
+      },
+      "minute_utc": "2016-10-17T14:26:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2016-10-17T14:26:55.052000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2016-10-17T14:26:55.052000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": 1,
+      "stop": 99.17685,
+      "symbol": "CELG",
+      "trigger": 99.39
+    },
+    {
+      "date": "2017-07-13",
+      "ledgers": "ebfe566fc1b4b1a1556f94b420498b35ec2e2c1b5f68829063ebab8005b32e58",
+      "manifests": {
+        "data\\alpaca\\trades\\62c3adc18deb1f43ce147b6a\\manifest.json": "31ca66049d70480598facbff5c02d9a5d33fb1f94e6d4f443aeb38dc4aa98e9c"
+      },
+      "minute_utc": "2017-07-13T13:35:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2017-07-13T13:35:51.090000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2017-07-13T13:35:51.090000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": 1,
+      "stop": 21.763432857142856,
+      "symbol": "M",
+      "trigger": 21.83
+    },
+    {
+      "date": "2016-06-13",
+      "ledgers": "5888d4b136a54445a31fc8d1edb840363d7b5b763efbddc4ebf1b19a9be7aec6",
+      "manifests": {
+        "data\\alpaca\\trades\\9aa85103e9031ce929a3a757\\manifest.json": "369e616b61fb030fb0b13a4af12a58fc7865bd88b18c07296e894a867097f7ec"
+      },
+      "minute_utc": "2016-06-13T13:36:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2016-06-13T13:36:48.737000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2016-06-13T13:36:48.737000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": 1,
+      "stop": 27.64475,
+      "symbol": "MOS",
+      "trigger": 27.75
+    },
+    {
+      "date": "2017-09-27",
+      "ledgers": "327a3662d90533b3ed57b6fc2391ad763358e394c21194796dabd3ff0cd8f6eb",
+      "manifests": {
+        "data\\alpaca\\trades\\0403e9f50f6654ee641b1259\\manifest.json": "abab7a88973dba2ba9362ed08197b01942676ed351d5cb62f3ebcf4a2547b31b"
+      },
+      "minute_utc": "2017-09-27T13:35:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2017-09-27T13:35:39.963000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2017-09-27T13:35:39.963000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": -1,
+      "stop": 45.774857142857144,
+      "symbol": "BBT",
+      "trigger": 45.7
+    },
+    {
+      "date": "2017-07-17",
+      "ledgers": "ab7d03bdfbccc4cdf691a3e59d26dfc965a564ed5ba20cdbb4f6faf989d8cb8e",
+      "manifests": {
+        "data\\alpaca\\trades\\22e3c2e37c19a96d61dcacdf\\manifest.json": "b31c5d1a6246d5678c54a642645fa184650630f076f11e7d3bc2001b7ad76b0b"
+      },
+      "minute_utc": "2017-07-17T13:35:00+00:00",
+      "sequence": {
+        "1": {
+          "entry": "2017-07-17T13:35:05.514000+00:00",
+          "seconds": 26.738,
+          "status": "later_stop",
+          "stop": "2017-07-17T13:35:32.252000+00:00",
+          "stop_price": 119.43
+        },
+        "100": {
+          "entry": "2017-07-17T13:35:05.514000+00:00",
+          "seconds": 26.738,
+          "status": "later_stop",
+          "stop": "2017-07-17T13:35:32.252000+00:00",
+          "stop_price": 119.43
+        }
+      },
+      "side": 1,
+      "stop": 119.46281428571429,
+      "symbol": "PM",
+      "trigger": 119.61
+    },
+    {
+      "date": "2017-01-09",
+      "ledgers": "2d12d630652091c635a4ddd47ce112935745cd2c5fa1b39fe46960dd7b17a2e9",
+      "manifests": {
+        "data\\alpaca\\trades\\11788e413d0727c7549e8d58\\manifest.json": "2ea46997c1bd2c90a78f1b4e9a2d089268334009280894ca453429cd71a6784a"
+      },
+      "minute_utc": "2017-01-09T14:35:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2017-01-09T14:35:38.015000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2017-01-09T14:35:38.015000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": 1,
+      "stop": 76.13239142857142,
+      "symbol": "SWKS",
+      "trigger": 76.28
+    },
+    {
+      "date": "2017-04-05",
+      "ledgers": "ee06d38e98372372ddb158316450afd7d93d017527879acf78e5635c32ed67e6",
+      "manifests": {
+        "data\\alpaca\\trades\\c1156a394e33604fbae29c2b\\manifest.json": "60ee6efb200d77d739df7efecbc86774f96b7dd3a231b5a03021e738e0412942"
+      },
+      "minute_utc": "2017-04-05T13:40:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2017-04-05T13:40:11.007000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2017-04-05T13:40:11.012000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": -1,
+      "stop": 81.653615,
+      "symbol": "WBA",
+      "trigger": 81.55
+    },
+    {
+      "date": "2016-10-20",
+      "ledgers": "2b15381f13fda0fb8fe7266390c4da6a6fd103da05f187a58f264836269c1d05",
+      "manifests": {
+        "data\\alpaca\\trades\\c4d206c311a6acb8982629bb\\manifest.json": "2989b10917e83c0827ba2ca617ad06ae3d86ea3c954817c119de59b86f7fbe51"
+      },
+      "minute_utc": "2016-10-20T13:35:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2016-10-20T13:35:58.588000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2016-10-20T13:35:58.588000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": -1,
+      "stop": 49.15207142857143,
+      "symbol": "VZ",
+      "trigger": 49.09
+    },
+    {
+      "date": "2017-03-17",
+      "ledgers": "fa13070eb0fd07e9f7847c86b83d352275922d79f55ae840060ac93d282bdbdf",
+      "manifests": {
+        "data\\alpaca\\trades\\59e01d02c6e76061626c553e\\manifest.json": "de59f183415c1bcd672962e12f7d59e4cae7c257f835539a4243a85166999b04"
+      },
+      "minute_utc": "2017-03-17T13:43:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2017-03-17T13:43:30.518000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2017-03-17T13:43:30.518000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": -1,
+      "stop": 124.4724642857143,
+      "symbol": "ACN",
+      "trigger": 124.34
+    },
+    {
+      "date": "2016-04-08",
+      "ledgers": "3d5944f71666bccc98953008d419580e0fe9c395711b5cbaaa5f4a1c6a4c7fda",
+      "manifests": {
+        "data\\alpaca\\trades\\c38b22e4dacc31e72d3308b9\\manifest.json": "f2d8e3fb7fbc7389d7492776c6f352916cd3724b49748933d9e920ebf92a17b4"
+      },
+      "minute_utc": "2016-04-08T13:35:00+00:00",
+      "sequence": {
+        "1": {
+          "entry": "2016-04-08T13:35:00.556000+00:00",
+          "seconds": 48.616,
+          "status": "later_stop",
+          "stop": "2016-04-08T13:35:49.172000+00:00",
+          "stop_price": 75.41
+        },
+        "100": {
+          "entry": "2016-04-08T13:35:00.556000+00:00",
+          "seconds": 48.616,
+          "status": "later_stop",
+          "stop": "2016-04-08T13:35:49.172000+00:00",
+          "stop_price": 75.41
+        }
+      },
+      "side": -1,
+      "stop": 75.40605714285715,
+      "symbol": "LOW",
+      "trigger": 75.305
+    },
+    {
+      "date": "2016-08-16",
+      "ledgers": "7680e6b8f3b996a75bf5d0289d047a4dd50eb37912bf20330e2e592239542bf0",
+      "manifests": {
+        "data\\alpaca\\trades\\6b0d866e61d53497b4f07eac\\manifest.json": "988f9d6063400a9aaec94269bbf130bde4a0293d80e61b39c537fa83fd9b3952"
+      },
+      "minute_utc": "2016-08-16T14:21:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2016-08-16T14:21:59.014000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2016-08-16T14:21:59.014000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": 1,
+      "stop": 52.015214285714286,
+      "symbol": "SYY",
+      "trigger": 52.08
+    },
+    {
+      "date": "2017-12-07",
+      "ledgers": "26481ac0800d597e279989f67468efa00718485d28a11bd374be41e4b88627fd",
+      "manifests": {
+        "data\\alpaca\\trades\\75c66ab013334c0eed7abe54\\manifest.json": "04ecaa5450831ba2b57e4bf6e635d295099de687320dd3cf349052a1430aa2cb"
+      },
+      "minute_utc": "2017-12-07T14:36:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2017-12-07T14:36:56.739000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2017-12-07T14:36:56.739000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": 1,
+      "stop": 32.91494285714286,
+      "symbol": "FOX",
+      "trigger": 33.02
+    },
+    {
+      "date": "2016-02-26",
+      "ledgers": "22fa7716e491c388f3ffe8092e966b04e8f7d4f88c9d5394049a2f0cc2648544",
+      "manifests": {
+        "data\\alpaca\\trades\\b4982d9a2c16532b527604fc\\manifest.json": "8de9f2b7f9d9361acdead72f1bd558a9d1cae3f1e85732d05db10158a8040431"
+      },
+      "minute_utc": "2016-02-26T14:35:00+00:00",
+      "sequence": {
+        "1": {
+          "entry": "2016-02-26T14:35:02.328000+00:00",
+          "seconds": 22.553,
+          "status": "later_stop",
+          "stop": "2016-02-26T14:35:24.881000+00:00",
+          "stop_price": 49.84
+        },
+        "100": {
+          "entry": "2016-02-26T14:35:02.328000+00:00",
+          "seconds": 22.553,
+          "status": "later_stop",
+          "stop": "2016-02-26T14:35:24.881000+00:00",
+          "stop_price": 49.84
+        }
+      },
+      "side": -1,
+      "stop": 49.77527142857143,
+      "symbol": "ADSK",
+      "trigger": 49.56
+    },
+    {
+      "date": "2017-10-17",
+      "ledgers": "f9681fef730e41feb8b636f2e414d3813502656697937e7b795f2387a12ad7bf",
+      "manifests": {
+        "data\\alpaca\\trades\\6c5b1989b9f07dabaa23bfbd\\manifest.json": "95f69d9ecd8fb3a8d01c044d71b379d5e7a457c26c46d1ffa3d3e066afdbf98b"
+      },
+      "minute_utc": "2017-10-17T13:35:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2017-10-17T13:35:01.176636+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2017-10-17T13:35:02.466209+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": 1,
+      "stop": 110.76882571428573,
+      "symbol": "UNP",
+      "trigger": 110.9
+    },
+    {
+      "date": "2017-01-31",
+      "ledgers": "abd3a6e890311b34b3a4fd8a9355b354a8bb40ee6d3d3e65291e659a657c46c0",
+      "manifests": {
+        "data\\alpaca\\trades\\68ec7542f30f60742faeb76f\\manifest.json": "4164a7ef72889677a8de632f49c70393ca4885f1f2fd9b52d17500b81151d267"
+      },
+      "minute_utc": "2017-01-31T14:35:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2017-01-31T14:35:13.022000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2017-01-31T14:35:13.022000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": 1,
+      "stop": 26.219757857142856,
+      "symbol": "FITB",
+      "trigger": 26.285
+    },
+    {
+      "date": "2017-11-29",
+      "ledgers": "6703fd3979b0dbc61b74bb77993fa6235e2209402877a4104bc6d17f23e8377c",
+      "manifests": {
+        "data\\alpaca\\trades\\514673faad4e9c0437f66814\\manifest.json": "84fb8ce254c9bf4b36b92ee803efaa25955bebc6880f6408f72dcfe6c48c35b0"
+      },
+      "minute_utc": "2017-11-29T14:38:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2017-11-29T14:38:42.148619+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2017-11-29T14:38:42.698328+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": 1,
+      "stop": 220.09157142857143,
+      "symbol": "UNH",
+      "trigger": 220.325
+    },
+    {
+      "date": "2016-02-18",
+      "ledgers": "1ee77820e02c322223175941f6ed5b6f9e3807f7a06334f588a4e0830ccc2fb7",
+      "manifests": {
+        "data\\alpaca\\trades\\efa857cc3ff2433d49f98525\\manifest.json": "06bf44d7b88c7c3d650ecdc1e48d57d1df0dcb36d573aa9ae4d19edfd3920711"
+      },
+      "minute_utc": "2016-02-18T14:35:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2016-02-18T14:35:53.307000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2016-02-18T14:35:53.307000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": -1,
+      "stop": 74.08292785714285,
+      "symbol": "WYNN",
+      "trigger": 73.6
+    },
+    {
+      "date": "2017-10-24",
+      "ledgers": "34fe002c9ec302a2d53307afc759c8043d55d06333f9fba514e6ab6c83bb18db",
+      "manifests": {
+        "data\\alpaca\\trades\\116dbddb183ee13adcb1b8a6\\manifest.json": "a53cc59c14536888345036b6657afc94099c0b16799bd28fa9d7e5ca436c3f83"
+      },
+      "minute_utc": "2017-10-24T13:38:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2017-10-24T13:38:11.216060+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2017-10-24T13:38:11.680775+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": -1,
+      "stop": 92.86023928571429,
+      "symbol": "ABBV",
+      "trigger": 92.68
+    },
+    {
+      "date": "2017-11-14",
+      "ledgers": "33949c8d60884898cd70a3f7d346b5785d950ed4dc44dc0ea9c53a22e2c2535c",
+      "manifests": {
+        "data\\alpaca\\trades\\d7103a605d3de551998e12c7\\manifest.json": "9d22fb11ee4cbcef8c428547f6c23a9cdedd433b2f8518486525bdc81e34cbe0"
+      },
+      "minute_utc": "2017-11-14T14:36:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2017-11-14T14:36:57.144902+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2017-11-14T14:36:57.164668+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": -1,
+      "stop": 51.95339285714286,
+      "symbol": "COP",
+      "trigger": 51.84
+    },
+    {
+      "date": "2017-10-27",
+      "ledgers": "a9ec8b68fbb753ce7a782d7a28336b8eb88185e460d407d064f8947aa19f39d5",
+      "manifests": {
+        "data\\alpaca\\trades\\3e822fc28495aa6bebd08785\\manifest.json": "9d308e3fdbc0d843e769c6289b0ca2f21fa4d2b65b57949ee895d497c3a1d7a1"
+      },
+      "minute_utc": "2017-10-27T13:43:00+00:00",
+      "sequence": {
+        "1": {
+          "entry": "2017-10-27T13:43:02.616000+00:00",
+          "seconds": 36.963,
+          "status": "later_stop",
+          "stop": "2017-10-27T13:43:39.579000+00:00",
+          "stop_price": 64.86
+        },
+        "100": {
+          "entry": "2017-10-27T13:43:02.617000+00:00",
+          "seconds": 36.962,
+          "status": "later_stop",
+          "stop": "2017-10-27T13:43:39.579000+00:00",
+          "stop_price": 64.86
+        }
+      },
+      "side": -1,
+      "stop": 64.84719500000001,
+      "symbol": "WBA",
+      "trigger": 64.68
+    },
+    {
+      "date": "2017-05-04",
+      "ledgers": "1c0c21fc909eb4191b524842656a315444a5a0407c3f591200b73a4755ddd735",
+      "manifests": {
+        "data\\alpaca\\trades\\38d7fe1cd00cbf21f4caa4b5\\manifest.json": "d7a09fa59ef75d563a6df36c0c8c82e4cc6e699a290a2cfedf24b86edf2a42be"
+      },
+      "minute_utc": "2017-05-04T13:35:00+00:00",
+      "sequence": {
+        "1": {
+          "entry": "2017-05-04T13:35:14.179000+00:00",
+          "seconds": 33.015,
+          "status": "later_stop",
+          "stop": "2017-05-04T13:35:47.194000+00:00",
+          "stop_price": 61.56
+        },
+        "100": {
+          "entry": "2017-05-04T13:35:14.179000+00:00",
+          "seconds": 33.015,
+          "status": "later_stop",
+          "stop": "2017-05-04T13:35:47.194000+00:00",
+          "stop_price": 61.56
+        }
+      },
+      "side": -1,
+      "stop": 61.51242857142857,
+      "symbol": "CBS",
+      "trigger": 61.37
+    },
+    {
+      "date": "2017-10-31",
+      "ledgers": "877c4a4429ff88049ab1e867fc9fea8f5a470fdc308674a32861b6c67a2557bf",
+      "manifests": {
+        "data\\alpaca\\trades\\531b7f1095da18abb819eeb3\\manifest.json": "5589c15475e446fa4bc6df2fb81a148ad6f41418bd5616ab785736f276cdbfe4"
+      },
+      "minute_utc": "2017-10-31T13:35:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2017-10-31T13:35:39.121000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2017-10-31T13:35:39.121000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": -1,
+      "stop": 51.28617714285715,
+      "symbol": "QCOM",
+      "trigger": 51.2
+    },
+    {
+      "date": "2016-06-14",
+      "ledgers": "d0d634175074124d651840498229cc346ecfe8b0b11b838b3c7280e45d026010",
+      "manifests": {
+        "data\\alpaca\\trades\\d8c136fe14f46fec6793a2e5\\manifest.json": "1b82cdede1c9f61dae267215088ee2b67e0af547f25d14befb27ee13e82969f4"
+      },
+      "minute_utc": "2016-06-14T13:35:00+00:00",
+      "sequence": {
+        "1": {
+          "entry": "2016-06-14T13:35:18.590000+00:00",
+          "seconds": 11.148,
+          "status": "later_stop",
+          "stop": "2016-06-14T13:35:29.738000+00:00",
+          "stop_price": 33.29
+        },
+        "100": {
+          "entry": "2016-06-14T13:35:18.590000+00:00",
+          "seconds": 11.148,
+          "status": "later_stop",
+          "stop": "2016-06-14T13:35:29.738000+00:00",
+          "stop_price": 33.29
+        }
+      },
+      "side": 1,
+      "stop": 33.30007142857143,
+      "symbol": "WFM",
+      "trigger": 33.38
+    },
+    {
+      "date": "2017-04-10",
+      "ledgers": "7e67f0017f4d2b025bdbe1f8289f5c2c0f05da52b6a2870846764af02be14c23",
+      "manifests": {
+        "data\\alpaca\\trades\\d3cf1202c8b17ea84ba8c78c\\manifest.json": "0afe58553201da27dddd27b5b1a7759ac0b853c251f833e2705f5a3dd7c8b501"
+      },
+      "minute_utc": "2017-04-10T13:35:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2017-04-10T13:35:58.742000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2017-04-10T13:35:58.742000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": 1,
+      "stop": 54.591950714285716,
+      "symbol": "VFC",
+      "trigger": 54.7
+    },
+    {
+      "date": "2016-12-05",
+      "ledgers": "3e1e5191b1ab995ef987141f0015c28f7d6e5009b2b1c8e9f3fb26a4ab76a3cb",
+      "manifests": {
+        "data\\alpaca\\trades\\48884ce6e30db0887d8279dc\\manifest.json": "c44fe9e7ec2c309082635d3b1a175d75946cfc2e830331ab51baf5ff15c69cc9"
+      },
+      "minute_utc": "2016-12-05T14:36:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2016-12-05T14:36:47.960000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2016-12-05T14:36:47.961000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": 1,
+      "stop": 23.194107142857142,
+      "symbol": "COG",
+      "trigger": 23.29
+    },
+    {
+      "date": "2016-05-13",
+      "ledgers": "380f276d44709e1b539c155a507b570db588a4a40f37857e9580b9ed84b767e0",
+      "manifests": {
+        "data\\alpaca\\trades\\27d71b3feec1b8c0fecb379c\\manifest.json": "eb975dd358e4b45c98500205a79cdd3325353a7a0ec623950e9932e05761cc58"
+      },
+      "minute_utc": "2016-05-13T13:35:00+00:00",
+      "sequence": {
+        "1": {
+          "entry": "2016-05-13T13:35:15.620000+00:00",
+          "seconds": 14.89,
+          "status": "later_stop",
+          "stop": "2016-05-13T13:35:30.510000+00:00",
+          "stop_price": 129.74
+        },
+        "100": {
+          "entry": "2016-05-13T13:35:15.620000+00:00",
+          "seconds": 14.89,
+          "status": "later_stop",
+          "stop": "2016-05-13T13:35:30.510000+00:00",
+          "stop_price": 129.74
+        }
+      },
+      "side": -1,
+      "stop": 129.73606928571428,
+      "symbol": "MCD",
+      "trigger": 129.57
+    },
+    {
+      "date": "2016-03-22",
+      "ledgers": "626fb7fc2dce02a7bb0fcfb8ec9beb911b2ca7c3f9fa3a3cc4d26b9485a8cb1c",
+      "manifests": {
+        "data\\alpaca\\trades\\ed96d637a36d1cc5fd97df87\\manifest.json": "4572ee0cf84fa15264c9cde6c2b231df5fb19234c6ef093e0656d27bafe435ef"
+      },
+      "minute_utc": "2016-03-22T13:35:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2016-03-22T13:35:35.193000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2016-03-22T13:35:35.193000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": 1,
+      "stop": 95.92844357142856,
+      "symbol": "WYNN",
+      "trigger": 96.32
+    },
+    {
+      "date": "2017-02-16",
+      "ledgers": "d5be1d1330bf31e946808cdff305cbec1d858cdf8f985689952c77731c1ef225",
+      "manifests": {
+        "data\\alpaca\\trades\\28e3174d882f1c1ccef71e70\\manifest.json": "79f6d3522b3e1e86b651613c72ea07290a6e678438bb002d7d38709566ecf28a"
+      },
+      "minute_utc": "2017-02-16T14:37:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2017-02-16T14:37:33.792000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2017-02-16T14:37:33.792000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": 1,
+      "stop": 44.94182142857143,
+      "symbol": "DVN",
+      "trigger": 45.09
+    },
+    {
+      "date": "2016-06-10",
+      "ledgers": "80128f19f0d2429380eb84ce254eae41db2493742fc08fd23e1e00e54c56d005",
+      "manifests": {
+        "data\\alpaca\\trades\\e2870c0a5cec06d19779e3d5\\manifest.json": "d464893caa240d763cef0e73f299aa34b136ece0ce88d2e25afc5e0c1fa4e173"
+      },
+      "minute_utc": "2016-06-10T13:35:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2016-06-10T13:35:29.618000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2016-06-10T13:35:29.618000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": 1,
+      "stop": 51.05262142857143,
+      "symbol": "SO",
+      "trigger": 51.11
+    },
+    {
+      "date": "2016-07-28",
+      "ledgers": "771ee34f89f9b0fe8d1d3a0954d45184e4410783696ee08049124e96ad27c482",
+      "manifests": {
+        "data\\alpaca\\trades\\e05a343e0e8efe21567032d4\\manifest.json": "12fec728cb1861af399a82b48836cb49a041304ace52613897b3c4e8699754e3"
+      },
+      "minute_utc": "2016-07-28T13:35:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2016-07-28T13:35:24.675000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2016-07-28T13:35:24.675000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": 1,
+      "stop": 44.172690714285714,
+      "symbol": "ABT",
+      "trigger": 44.23
+    },
+    {
+      "date": "2016-03-07",
+      "ledgers": "7f1c7f69966582895bfc7e42d5e64b85bcfe6dedb1543c275c50a1bc14ad9b59",
+      "manifests": {
+        "data\\alpaca\\trades\\ea7dbe4e5a8b5a0179f88b95\\manifest.json": "5a6742e176309ae1bec628f18ed034bc797d8fa09465ee8213454becefee6637"
+      },
+      "minute_utc": "2016-03-07T14:35:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2016-03-07T14:35:51.609000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2016-03-07T14:35:51.609000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": -1,
+      "stop": 48.38632142857143,
+      "symbol": "SO",
+      "trigger": 48.3
+    },
+    {
+      "date": "2017-01-10",
+      "ledgers": "aea400f5f5d68098065bd9a9d1e877848e2e5a4a5f0f80f3c4abde075089a2df",
+      "manifests": {
+        "data\\alpaca\\trades\\a2a4cb63a72a112fcf986ed8\\manifest.json": "775a3bdd4df251fbddb96c81e93cdabe32af91dc7f3e1e3bc4571d40e356140a"
+      },
+      "minute_utc": "2017-01-10T14:35:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2017-01-10T14:35:39.140000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2017-01-10T14:35:40.614000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": -1,
+      "stop": 67.87018142857143,
+      "symbol": "MO",
+      "trigger": 67.8
+    },
+    {
+      "date": "2016-07-05",
+      "ledgers": "5c234821811824c6e65212f25015d6b1cd1ee109bf86304c59521d09f1729edd",
+      "manifests": {
+        "data\\alpaca\\trades\\16e9bd4d8d3032f557a7a9ef\\manifest.json": "c4d03da859f4ee2ce3ebd5df062fdc82292e884000039ca99febc7c900b424d3"
+      },
+      "minute_utc": "2016-07-05T13:35:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2016-07-05T13:35:50.665000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2016-07-05T13:35:52.323000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": -1,
+      "stop": 35.48067857142857,
+      "symbol": "DAL",
+      "trigger": 35.35
+    },
+    {
+      "date": "2017-05-11",
+      "ledgers": "4d062f1813d6822dbcfdda13479e7312e14a6a755527d6a2f46344988e0876e8",
+      "manifests": {
+        "data\\alpaca\\trades\\33f05f8f0a8b14f4b9663cea\\manifest.json": "8a8b9f51ee1e6ae0a2636aa138e26dc980184632278f3f200bd554f4bdf0a1ed"
+      },
+      "minute_utc": "2017-05-11T13:37:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2017-05-11T13:37:39.464000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2017-05-11T13:37:39.464000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": -1,
+      "stop": 49.762320714285714,
+      "symbol": "DAL",
+      "trigger": 49.66
+    },
+    {
+      "date": "2016-06-15",
+      "ledgers": "324962e18dd981427f8dd4a5d9a84d5ca311c57df860cd4d230b4ab2a3899ac7",
+      "manifests": {
+        "data\\alpaca\\trades\\4be18eb80517363321000bc5\\manifest.json": "8b96bdf609ab661bfd847a0f71bdb4d7a4cd3bafb2e9816aa25d21d3167c6738"
+      },
+      "minute_utc": "2016-06-15T13:35:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2016-06-15T13:35:24.153000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2016-06-15T13:35:24.156000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": 1,
+      "stop": 28.954392857142857,
+      "symbol": "BBY",
+      "trigger": 29.04
+    },
+    {
+      "date": "2016-11-10",
+      "ledgers": "7d588bea255620da406bfb30c1250af16edd77ccc6481ec7bc15742dec24fb66",
+      "manifests": {
+        "data\\alpaca\\trades\\c0c777784aac05b6f2be895c\\manifest.json": "5332b32ad7396b6b190da83b81f42eef288d65bb671ad2988629f8cd22ac831f"
+      },
+      "minute_utc": "2016-11-10T14:35:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2016-11-10T14:35:13.741000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2016-11-10T14:35:15.802000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": 1,
+      "stop": 41.32360642857143,
+      "symbol": "BBT",
+      "trigger": 41.39
+    },
+    {
+      "date": "2017-11-06",
+      "ledgers": "a61c532e125787d188a39daafb309284ced3c2391aa273a521187ba86e89e6e0",
+      "manifests": {
+        "data\\alpaca\\trades\\03bbddccc934276861d0a7cd\\manifest.json": "638ca1ca8265192bb46472819eb361647879227fafdebf796221e5843a2a0859"
+      },
+      "minute_utc": "2017-11-06T18:31:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2017-11-06T18:31:37.821000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2017-11-06T18:31:37.821000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": 1,
+      "stop": 16.65567857142857,
+      "symbol": "DISCA",
+      "trigger": 16.72
+    },
+    {
+      "date": "2016-07-15",
+      "ledgers": "19554d591e10a9bd7d040bd26a49b08c9ad3a8e8dc0583ef8bdd0ad253894a92",
+      "manifests": {
+        "data\\alpaca\\trades\\65875d2998de35ab823b3fdc\\manifest.json": "93f2def33eeea983e1b6cd6155ebe37301d2792fe94b8aab513d4acec62c4ec0"
+      },
+      "minute_utc": "2016-07-15T13:35:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2016-07-15T13:35:50.681000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2016-07-15T13:35:50.681000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": -1,
+      "stop": 83.4796,
+      "symbol": "PNC",
+      "trigger": 83.28
+    },
+    {
+      "date": "2017-05-26",
+      "ledgers": "ede2c3a31cff78b71d98f7bdde6e6da14bcd50d7ac62298b1d93371db6fbe070",
+      "manifests": {
+        "data\\alpaca\\trades\\ab42c625714e7750abc7b972\\manifest.json": "0cc869c0c3ae0cf1113250e60f36a9172ee4550213cc4e87bf3bc569a9d6f3bf"
+      },
+      "minute_utc": "2017-05-26T13:35:00+00:00",
+      "sequence": {
+        "1": {
+          "entry": "2017-05-26T13:35:10.630000+00:00",
+          "seconds": 27.691,
+          "status": "later_stop",
+          "stop": "2017-05-26T13:35:38.321000+00:00",
+          "stop_price": 60.43
+        },
+        "100": {
+          "entry": "2017-05-26T13:35:10.630000+00:00",
+          "seconds": 27.691,
+          "status": "later_stop",
+          "stop": "2017-05-26T13:35:38.321000+00:00",
+          "stop_price": 60.43
+        }
+      },
+      "side": 1,
+      "stop": 60.435428571428574,
+      "symbol": "BBY",
+      "trigger": 60.6
+    },
+    {
+      "date": "2017-11-29",
+      "ledgers": "6703fd3979b0dbc61b74bb77993fa6235e2209402877a4104bc6d17f23e8377c",
+      "manifests": {
+        "data\\alpaca\\trades\\501243aa4eb310d9ef6bf690\\manifest.json": "ad42d8448b1c6944cc6943baf5165b7451e62461a2930d2e3aad131b757248a2"
+      },
+      "minute_utc": "2017-11-29T14:35:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2017-11-29T14:35:54.980257+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2017-11-29T14:35:54.980257+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": 1,
+      "stop": 58.89835714285714,
+      "symbol": "BBY",
+      "trigger": 59.05
+    },
+    {
+      "date": "2016-04-21",
+      "ledgers": "701006c4b99e2558a646b76bb5a8ca928ae366eb4a1da2a3dd90757b451cb119",
+      "manifests": {
+        "data\\alpaca\\trades\\bdc82eed3669e34e789043f5\\manifest.json": "f7502c29cd8e693bf1ef21232a204dfd6a0ef60958a960db90257c026ae1ffbe"
+      },
+      "minute_utc": "2016-04-21T13:42:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2016-04-21T13:42:57.073000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2016-04-21T13:42:57.093000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": -1,
+      "stop": 50.38564285714286,
+      "symbol": "VZ",
+      "trigger": 50.31
+    },
+    {
+      "date": "2016-08-02",
+      "ledgers": "c6f28af42c8550255e51e6d3c8c85b6828be9d4229c443f112760890e9418738",
+      "manifests": {
+        "data\\alpaca\\trades\\0fc48bfb6b08bb6200c77012\\manifest.json": "cd1940c10b81756a26862f7dffd67feaff5dc66a1b9cc478dab47fb515ce5772"
+      },
+      "minute_utc": "2016-08-02T13:41:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2016-08-02T13:41:56.612000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2016-08-02T13:41:56.612000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": 1,
+      "stop": 23.8908,
+      "symbol": "WMB",
+      "trigger": 24.0
+    },
+    {
+      "date": "2017-10-06",
+      "ledgers": "a05befe74bc211ec374de8c6845f21e19b6047e41d3ce3ed9875cb002f5bfac9",
+      "manifests": {
+        "data\\alpaca\\trades\\f5319cad6b36e772cb0467af\\manifest.json": "c1f608a2297846ef362ba79b38d1a3a79964f9e37478a5b73b08f69bffdd75b7"
+      },
+      "minute_utc": "2017-10-06T13:38:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2017-10-06T13:38:27.839000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2017-10-06T13:38:27.839000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": 1,
+      "stop": 44.43232142857143,
+      "symbol": "GM",
+      "trigger": 44.5
+    },
+    {
+      "date": "2016-06-02",
+      "ledgers": "63750ea1618f35e8dda8a445572877e3c57f8ce4d903208b2350dda0e33643d2",
+      "manifests": {
+        "data\\alpaca\\trades\\3546ddab03c651e300e29506\\manifest.json": "aeae458a9c5818d30c23e909d30c5c5048377e357cc6a38a6a6205b95ffbacb1"
+      },
+      "minute_utc": "2016-06-02T13:35:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2016-06-02T13:35:56.778000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2016-06-02T13:35:56.780000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": 1,
+      "stop": 45.32355714285715,
+      "symbol": "MYL",
+      "trigger": 45.45
+    },
+    {
+      "date": "2017-05-18",
+      "ledgers": "3a7475608bc72e2910f983ac44957027a6a711bd1b142985810861c35a7be1f9",
+      "manifests": {
+        "data\\alpaca\\trades\\18160c7e84db68aba2824d99\\manifest.json": "bd4876c57bb9f6d971117f1af5aedbe916b97e7ec3dbdbccf9bb346d5a68ea27"
+      },
+      "minute_utc": "2017-05-18T13:45:00+00:00",
+      "sequence": {
+        "1": {
+          "entry": "2017-05-18T13:45:41.678000+00:00",
+          "seconds": 8.974,
+          "status": "later_stop",
+          "stop": "2017-05-18T13:45:50.652000+00:00",
+          "stop_price": 59.6864
+        },
+        "100": {
+          "entry": "2017-05-18T13:45:41.678000+00:00",
+          "seconds": 8.974,
+          "status": "later_stop",
+          "stop": "2017-05-18T13:45:50.652000+00:00",
+          "stop_price": 59.6864
+        }
+      },
+      "side": -1,
+      "stop": 59.32543,
+      "symbol": "C",
+      "trigger": 59.23
+    },
+    {
+      "date": "2017-01-12",
+      "ledgers": "09050e1a9e5ae3c39c3dc56c6983407608c8852807ae4a4a7e184b694335f810",
+      "manifests": {
+        "data\\alpaca\\trades\\8414aeceea3c4ce0b93c1034\\manifest.json": "eda080b55714784464858ceb55178392e0a0eb6ab60f90197bd60c15c0ef37c5"
+      },
+      "minute_utc": "2017-01-12T14:35:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2017-01-12T14:35:35.001000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2017-01-12T14:35:35.189000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": 1,
+      "stop": 803.629085,
+      "symbol": "AMZN",
+      "trigger": 804.8373
+    },
+    {
+      "date": "2016-09-16",
+      "ledgers": "38ea59aac437f0e09d87f039accabf55d120dedf9cb777f9031655d98a0e4286",
+      "manifests": {
+        "data\\alpaca\\trades\\e58bb59ce49f1c175645f6c9\\manifest.json": "cca0d41cf6ed60be6a82b85b1304b66007ea2aa2353788044c0d8e0c3ef98b30"
+      },
+      "minute_utc": "2016-09-16T13:35:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2016-09-16T13:35:40.180000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2016-09-16T13:35:40.180000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": -1,
+      "stop": 101.77903428571427,
+      "symbol": "UTX",
+      "trigger": 101.63
+    },
+    {
+      "date": "2017-10-19",
+      "ledgers": "de10876c60d50d27e8aa34d81c5b241a26147011608d52b1e438c9009baf736c",
+      "manifests": {
+        "data\\alpaca\\trades\\b1e920bc5071e2ac3df4772c\\manifest.json": "46d7ebdace8815fb0a6baf4f216009a2fa671a17d2a7e794f4d4a34a428e1d32"
+      },
+      "minute_utc": "2017-10-19T13:51:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2017-10-19T13:51:44.425084+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2017-10-19T13:51:44.425084+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": 1,
+      "stop": 46.135250000000006,
+      "symbol": "BBT",
+      "trigger": 46.2
+    },
+    {
+      "date": "2016-11-03",
+      "ledgers": "1b18ded6dcbd22f48a7b7d5ac01cb61c2d6501525ae7df812c3bcbcb3ae270d2",
+      "manifests": {
+        "data\\alpaca\\trades\\a4fcfb0d8dfdb632be2b41cf\\manifest.json": "58de9e7ead26956a42d9b15fb479f46f5435a8428a4fcc17401bfa58a41dc70d"
+      },
+      "minute_utc": "2016-11-03T13:36:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2016-11-03T13:36:36.120000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2016-11-03T13:36:36.120000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": -1,
+      "stop": 36.401740714285715,
+      "symbol": "FSLR",
+      "trigger": 36.28
+    },
+    {
+      "date": "2017-08-29",
+      "ledgers": "9602ef9fdeec026f0fd78b1c4caee7414f8e989a31b51e5ddb156c992b666ae4",
+      "manifests": {
+        "data\\alpaca\\trades\\bfc937c466de9337e6f51d52\\manifest.json": "86db2ebda86ba980a6883b3fc4f6420b72471a954055b7b76ec69c0f694cbf3c"
+      },
+      "minute_utc": "2017-08-29T13:35:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2017-08-29T13:35:45.199000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2017-08-29T13:35:50.271000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": 1,
+      "stop": 46.25000714285714,
+      "symbol": "DAL",
+      "trigger": 46.355
+    },
+    {
+      "date": "2016-12-19",
+      "ledgers": "05dcc323ede386911b51767ed6a0f40052fa27498ea11bcce798f496bcadff60",
+      "manifests": {
+        "data\\alpaca\\trades\\6fa4c9cedaa3f653f669a453\\manifest.json": "99512362f8a5008d422a019a67264e2a05b67639ab5027faebbbe8a9b33c5acb"
+      },
+      "minute_utc": "2016-12-19T14:35:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2016-12-19T14:35:42.014000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2016-12-19T14:35:42.014000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": 1,
+      "stop": 32.598192142857144,
+      "symbol": "WFM",
+      "trigger": 32.67
+    },
+    {
+      "date": "2017-10-23",
+      "ledgers": "72ffdbb20c420e57cd8f3c2b8b66c4ad230a0566d33f4fa7554e402644202049",
+      "manifests": {
+        "data\\alpaca\\trades\\0e1b0b48bfb65da9664cdcb9\\manifest.json": "bd5b8363a948c5ad8c67c946be1d004aeed74b9e70c8d1729388ddb64f6982cd"
+      },
+      "minute_utc": "2017-10-23T13:35:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2017-10-23T13:35:43.522577+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2017-10-23T13:35:43.522577+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": -1,
+      "stop": 33.06582285714286,
+      "symbol": "SYF",
+      "trigger": 32.99
+    },
+    {
+      "date": "2016-08-29",
+      "ledgers": "44ef74e95a84b7ff8b8d0c93aa359b3f7c85ef3f54b1abb549ab9767bcd7b758",
+      "manifests": {
+        "data\\alpaca\\trades\\90c1b8ea22f6d5f825312a90\\manifest.json": "898b6fa661a31a533734628b00da9fd8a37cb34068e78b7524877aa2bf4e8d51"
+      },
+      "minute_utc": "2016-08-29T13:46:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2016-08-29T13:46:32.242000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2016-08-29T13:46:32.242000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": -1,
+      "stop": 96.84829857142857,
+      "symbol": "NFLX",
+      "trigger": 96.67
+    },
+    {
+      "date": "2017-09-15",
+      "ledgers": "421192858db71ce8d758a7912dfebbe4fdce280551c856e8ba7003fd660657b3",
+      "manifests": {
+        "data\\alpaca\\trades\\0f3735cc8e96c7d70778777f\\manifest.json": "a1aa19b0b69d2cd8e317e93420ef67570917796c9def6133227af621bd7cddd4"
+      },
+      "minute_utc": "2017-09-15T13:35:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2017-09-15T13:35:11.401000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2017-09-15T13:35:11.814000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": -1,
+      "stop": 198.28971428571427,
+      "symbol": "UNH",
+      "trigger": 198.07
+    },
+    {
+      "date": "2017-12-06",
+      "ledgers": "9c3846fd4b387d48125df2e97d55b230a355e4af893e1b34bcbaa1e81377e2e9",
+      "manifests": {
+        "data\\alpaca\\trades\\df9e78be7191166f559d6cbc\\manifest.json": "123d53287c8bb96fea328e85200c9172ae7939cf6b51f26f6cbe0072aa75ff69"
+      },
+      "minute_utc": "2017-12-06T14:40:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2017-12-06T14:40:49.671926+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2017-12-06T14:40:49.673793+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": -1,
+      "stop": 40.483178571428574,
+      "symbol": "CFG",
+      "trigger": 40.38
+    },
+    {
+      "date": "2016-11-10",
+      "ledgers": "7d588bea255620da406bfb30c1250af16edd77ccc6481ec7bc15742dec24fb66",
+      "manifests": {
+        "data\\alpaca\\trades\\a46c49618ead7480dd50b848\\manifest.json": "0c75e7f9b8ca817549789daf3cce85b83427b03a0f493c0394d517cdac657746"
+      },
+      "minute_utc": "2016-11-10T14:36:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2016-11-10T14:36:50.007000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2016-11-10T14:36:50.007000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": -1,
+      "stop": 75.35276,
+      "symbol": "DUK",
+      "trigger": 75.22
+    },
+    {
+      "date": "2016-08-03",
+      "ledgers": "81f2c85d71782a49928cc33dd9ef9523a66d1cec1fef7f079b5e1d6de2171545",
+      "manifests": {
+        "data\\alpaca\\trades\\f040ed314a759227238d8622\\manifest.json": "695fc14f4ce59f42715eba11cad51787b4e3ae1f9621cbd5311b1b0fe3dc5915"
+      },
+      "minute_utc": "2016-08-03T13:36:00+00:00",
+      "sequence": {
+        "1": {
+          "entry": "2016-08-03T13:36:06.647000+00:00",
+          "seconds": 13.048,
+          "status": "later_stop",
+          "stop": "2016-08-03T13:36:19.695000+00:00",
+          "stop_price": 30.274
+        },
+        "100": {
+          "entry": "2016-08-03T13:36:06.647000+00:00",
+          "seconds": 13.048,
+          "status": "later_stop",
+          "stop": "2016-08-03T13:36:19.695000+00:00",
+          "stop_price": 30.274
+        }
+      },
+      "side": -1,
+      "stop": 30.27139857142857,
+      "symbol": "STX",
+      "trigger": 30.15
+    },
+    {
+      "date": "2016-06-29",
+      "ledgers": "19143cfa440125b302aa8dc620980516c67c8dcd88e4c4a006f65b6c7997c8b5",
+      "manifests": {
+        "data\\alpaca\\trades\\c6cb49cee6dd651105424383\\manifest.json": "dbe176cb2c3e14d9c74d115bbc9b66380dd562b77212f0b665d46685f0151f3a"
+      },
+      "minute_utc": "2016-06-29T13:35:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2016-06-29T13:35:37.263000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2016-06-29T13:35:37.263000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": -1,
+      "stop": 15.85975,
+      "symbol": "ENDP",
+      "trigger": 15.75
+    },
+    {
+      "date": "2017-12-13",
+      "ledgers": "53b932d939d79fd9bb72f3b00fb86a20135d7941a9743f815b57e035f72e1f19",
+      "manifests": {
+        "data\\alpaca\\trades\\bf895db4904f88b0cc362e0c\\manifest.json": "ed2bebc3f29907af46f99bfd05ccad68b341504abb0900af51baa50936c48e96"
+      },
+      "minute_utc": "2017-12-13T14:35:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2017-12-13T14:35:20.405000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2017-12-13T14:35:20.405000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": -1,
+      "stop": 84.55646714285714,
+      "symbol": "WDC",
+      "trigger": 84.275
+    },
+    {
+      "date": "2017-01-05",
+      "ledgers": "1245a5bfc1937e0a8b266f8e29b4e31a5eec0330e4fc66b962c3f944653f8f86",
+      "manifests": {
+        "data\\alpaca\\trades\\08034235008c0e7d59e8da2f\\manifest.json": "e2673eb6f7c068fe0b89451e38d8e6d0a897ba98628a6895a7b75dfb3a45bfca"
+      },
+      "minute_utc": "2017-01-05T14:36:00+00:00",
+      "sequence": {
+        "1": {
+          "earlier_stop_print": true,
+          "entry": "2017-01-05T14:36:21.142000+00:00",
+          "status": "no_later_stop"
+        },
+        "100": {
+          "earlier_stop_print": true,
+          "entry": "2017-01-05T14:36:22.433000+00:00",
+          "status": "no_later_stop"
+        }
+      },
+      "side": -1,
+      "stop": 74.12889428571428,
+      "symbol": "SWKS",
+      "trigger": 73.96
+    }
+  ],
+  "seed": "4729284-ambiguous-stop"
+}
