@@ -12,7 +12,7 @@
 | Independent implementation audit | [Report](AUDIT.md), [reconstruction script](../evidence/audit_reconcile.py), [corrected evidence](../evidence/audit_corrected_pilot.json) |
 | Execution sensitivity | [Sampled entry quotes](../evidence/execution_check.json), [80 ambiguous tick sequences](../evidence/stop_sequence.json), [selected-path parity](../evidence/selected_parity.json) |
 | Wider-universe selection | [Post hoc scope](BREADTH_PROTOCOL.md), [dated roster receipts](../evidence/breadth_directories.json) |
-| Offline report generation | `python -m orb.report`, local `reports/orb.html` with embedded JavaScript, [2016–2017 verified metrics](../evidence/checkpoint_metrics.json) and frozen model configs |
+| Offline report generation | `python -m orb.report`, local `reports/orb.html` with embedded JavaScript, [2016–2018 study and native holdout metrics](../evidence/expanded_checkpoint.json), [initial 2016–2017 checkpoint](../evidence/checkpoint_metrics.json) and frozen model configs |
 | Operational boundaries | Market-data GET requests, no execution client, no real or paper orders, no purchased subscription |
 
 The native data download and calculation use per-page and per-day checkpoints. Runtime outputs alone establish completion of a full interval. A pilot or green test suite cannot substitute for the final portfolio ledgers. [Reproduction commands](../README.md)
