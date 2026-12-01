@@ -16,7 +16,14 @@ from .storage import digest, sessions, write_json
 
 
 def settle(
-    root: Path, start: str, end: str, report: Path, path_root: Path | None = None
+    root: Path,
+    start: str,
+    end: str,
+    report: Path,
+    path_root: Path | None = None,
+    *,
+    benchmark_source: tuple[Path, str] | None = None,
+    starting_equity: dict[str, float] | None = None,
 ) -> None:
     path = root / "signals.parquet"
     signal_receipt = root / "signal_manifest.json"
@@ -29,21 +36,28 @@ def settle(
     sig = pd.read_parquet(path)
     groups = dict(tuple(sig.groupby("date")))
     members = Membership()
-    benchmark = pd.read_parquet("data/benchmark.parquet")
-    if (
-        digest(Path("data/benchmark.parquet"))
-        != json.loads(Path("evidence/reference.json").read_text())["benchmark"][
-            "sha256"
-        ]
-    ):
+    benchmark_file, benchmark_hash = benchmark_source or (
+        Path("data/benchmark.parquet"),
+        json.loads(Path("evidence/reference.json").read_text())["benchmark"]["sha256"],
+    )
+    if digest(benchmark_file) != benchmark_hash:
         raise ValueError("Invalid benchmark")
+    benchmark = pd.read_parquet(benchmark_file)
     benchmark.index = pd.to_datetime(benchmark.t, utc=True).dt.strftime("%Y-%m-%d")
     spy = benchmark.c.pct_change(fill_method=None)
     spy.iloc[0] = benchmark.c.iloc[0] / benchmark.o.iloc[0] - 1
     output = root / "results"
     output.mkdir(exist_ok=True)
     receipts, trades, dailies = {}, [], []
-    equity = {k: c.cash for k, c in models.items()}
+    equity = (
+        {k: c.cash for k, c in models.items()}
+        if starting_equity is None
+        else starting_equity.copy()
+    )
+    if equity.keys() != models.keys() or any(
+        not np.isfinite(v) or v <= 0 for v in equity.values()
+    ):
+        raise ValueError("Invalid opening portfolio state")
     carry: dict[str, list] = {k: [] for k in models}
     final_carry = {}
     for stamp, bounds in sessions(start, end).iterrows():
@@ -173,7 +187,9 @@ def settle(
             "models": summary,
             "residuals": final_carry,
             "signal_manifest": digest(signal_receipt),
-            "benchmark_sha256": digest(Path("data/benchmark.parquet")),
+            "benchmark_sha256": benchmark_hash,
+            "starting_equity": starting_equity
+            or {k: c.cash for k, c in models.items()},
             "source_code": {
                 m: digest(Path("orb") / m)
                 for m in [

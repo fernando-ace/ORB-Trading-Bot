@@ -1,0 +1,161 @@
+{
+  "benchmark_total_return_through_latest": 0.6058275210220945,
+  "files": {
+    "data\\forward\\2026-12-01\\results\\daily.parquet": "ea366e36f0b035051ea7827d1b5d9b94d2359008ebffdad5cd603e87ec7165f9",
+    "data\\forward\\2026-12-01\\results\\paths.json": "ac59e7e3aa539a2b51fc29757bde64bc64afec40c4f407ae87732c6e54ac9fad",
+    "data\\forward\\2026-12-01\\results\\trades.parquet": "0e9de9d5f7b1cd3b89556a09a1635d5d4ca959c5aaaf5ace052d0e205f88aef9"
+  },
+  "forward_features": "050f97a495ff3cd6fe328ba3f0811c2fcf8e5e265e167efebf3b5ab5a598c80c",
+  "forward_run": "05beb6e1839198a4ebdefdf1ce2964c41132660c62289bb182a4e556a8018a76",
+  "forward_signal_manifest": "73a90eb58983fdf6911fd9ffe6faebf320022b6e7ed49f36b17fd4155f797bdd",
+  "latest_complete_session": "2026-12-01",
+  "models": {
+    "academic": {
+      "combined": {
+        "ambiguous_trades": 4187,
+        "annual_vol": 0.08823668874984614,
+        "beta": -0.007781684544713288,
+        "borrow": 0.0,
+        "break_even_additional_bp_side": -2.9243873707302863,
+        "break_even_all_in_bp_side": -2.3788280738475223,
+        "cagr_252": -0.32236644102869083,
+        "calmar": -0.47608485346417656,
+        "carry_session_count": 0,
+        "drawdown_sessions": 732,
+        "expectancy": -1.4640433829447455,
+        "fees": 3157.868,
+        "first": "2024-01-02",
+        "gross_exposure_time_mean": 0.395452989775958,
+        "last": "2026-12-01",
+        "long_pnl": -6230.855974700004,
+        "long_trades": 5874,
+        "max_drawdown": -0.6771197165442853,
+        "mc_drawdown_5_50_95": [
+          -0.7545304718172827,
+          -0.6833751618516233,
+          -0.5892680746632734
+        ],
+        "mc_loss_frequency": 1.0,
+        "mc_terminal_return_5_50_95": [
+          -0.7513947687936249,
+          -0.677635160068501,
+          -0.5802652141996639
+        ],
+        "mean_daily_95ci": [
+          -0.0019540064230907338,
+          -0.0010946732186598316
+        ],
+        "mean_loss": -6.827272627323537,
+        "mean_win": 37.40215427960056,
+        "partially_filled_entries": 0,
+        "peak_gross": 3.9986069805434443,
+        "pnl": -16927.269593607147,
+        "positive_day_profit_top5_share": 0.09066129503085589,
+        "positive_symbol_profit_top5_share": 0.20461839230487044,
+        "profit_factor": 0.7559684616632032,
+        "sessions": 732,
+        "sharpe": -4.362958920481987,
+        "short_pnl": -10696.41361890714,
+        "sortino": -5.710049748586556,
+        "spread_slippage": 0.0,
+        "total_return": -0.6770907837442854,
+        "trades": 11562,
+        "turnover": 57883130.5422442,
+        "win_rate": 0.12125929769935997
+      },
+      "updates": [
+        {
+          "date": "2026-11-30",
+          "entries": 16,
+          "equity": 8103.454636392863,
+          "pnl": 19.573083571428562,
+          "return": 0.002421248189194109
+        },
+        {
+          "date": "2026-12-01",
+          "entries": 13,
+          "equity": 8072.730406392863,
+          "pnl": -30.724229999999896,
+          "return": -0.0037914977473948504
+        }
+      ]
+    },
+    "broker": {
+      "combined": {
+        "ambiguous_trades": 0,
+        "annual_vol": 0.042605160269587314,
+        "beta": 0.055452290142627016,
+        "borrow": 0.0,
+        "break_even_additional_bp_side": -3.738306028459026,
+        "break_even_all_in_bp_side": 1.401686610876522,
+        "cagr_252": -0.12627185302635657,
+        "calmar": -0.3817331316715097,
+        "carry_session_count": 0,
+        "drawdown_sessions": 731,
+        "expectancy": -0.7769591978055743,
+        "fees": 303.67088779263986,
+        "first": "2024-01-02",
+        "gross_exposure_time_mean": 0.12389695762598797,
+        "last": "2026-12-01",
+        "long_pnl": -8109.123147496779,
+        "long_trades": 10437,
+        "max_drawdown": -0.3307856786583997,
+        "mc_drawdown_5_50_95": [
+          -0.40089826212272234,
+          -0.33178023026009623,
+          -0.24723497025951893
+        ],
+        "mc_loss_frequency": 1.0,
+        "mc_terminal_return_5_50_95": [
+          -0.3963100482364142,
+          -0.324172039647476,
+          -0.23302256752109887
+        ],
+        "mean_daily_95ci": [
+          -0.0007171157029298291,
+          -0.00032555416979604016
+        ],
+        "mean_loss": -3.5875075092557873,
+        "mean_win": 18.125070378683425,
+        "partially_filled_entries": 242,
+        "peak_gross": 0.9948477492022135,
+        "pnl": -8109.123147496778,
+        "positive_day_profit_top5_share": 0.14787038484774137,
+        "positive_symbol_profit_top5_share": 0.28894317180224094,
+        "profit_factor": 0.7512240779745385,
+        "sessions": 732,
+        "sharpe": -3.146281814996324,
+        "short_pnl": 0.0,
+        "sortino": -5.033813960509876,
+        "spread_slippage": 10845.986997969132,
+        "total_return": -0.32436492589987054,
+        "trades": 10437,
+        "turnover": 21691972.475670896,
+        "win_rate": 0.12944332662642521
+      },
+      "updates": [
+        {
+          "date": "2026-11-30",
+          "entries": 16,
+          "equity": 16856.057180413627,
+          "pnl": -52.81278164756148,
+          "return": -0.0031233773614711513
+        },
+        {
+          "date": "2026-12-01",
+          "entries": 15,
+          "equity": 16890.876852503217,
+          "pnl": 34.819672089588664,
+          "return": 0.00206570680894749
+        }
+      ]
+    }
+  },
+  "original_holdout": "c72139d509467c33f44352730dccb73f646eb5b8d06300a3d91792fa4069d4f3",
+  "residual": {
+    "holdout": {
+      "academic": [],
+      "broker": []
+    }
+  }
+}
