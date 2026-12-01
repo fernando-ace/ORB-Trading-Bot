@@ -1,0 +1,392 @@
+{
+  "code_sha256": "c79eb68c0170fcef3e67815082fed221da64c5b000a812fdffcc798754a6f4e1",
+  "holdout_sha256": "c72139d509467c33f44352730dccb73f646eb5b8d06300a3d91792fa4069d4f3",
+  "holdout_verification_sha256": "008b2f6b2e20b052897f0f8e686c2d49cbdc2f89b08af9c2424a6c2999652984",
+  "lagged_spy_regimes": {
+    "academic": {
+      "vol<=20% falling": {
+        "mean_daily_bp": -18.514670492109886,
+        "sessions": 161
+      },
+      "vol<=20% rising": {
+        "mean_daily_bp": -14.737867752929692,
+        "sessions": 501
+      },
+      "vol>20% falling": {
+        "mean_daily_bp": -9.183038795276415,
+        "sessions": 48
+      },
+      "vol>20% rising": {
+        "mean_daily_bp": -18.17641996345732,
+        "sessions": 20
+      }
+    },
+    "broker": {
+      "vol<=20% falling": {
+        "mean_daily_bp": -5.972500906846558,
+        "sessions": 161
+      },
+      "vol<=20% rising": {
+        "mean_daily_bp": -4.8429287732890485,
+        "sessions": 501
+      },
+      "vol>20% falling": {
+        "mean_daily_bp": -6.574033066652335,
+        "sessions": 48
+      },
+      "vol>20% rising": {
+        "mean_daily_bp": -8.988018241662116,
+        "sessions": 20
+      }
+    }
+  },
+  "protocol": "descriptive, fixed fills",
+  "trade_groups": {
+    "academic": {
+      "all": {
+        "holding_minutes_median": 3.0,
+        "mean_net": -1.466757864144505,
+        "modeled_cost": 3154.746,
+        "net": -16916.118447178575,
+        "net_basis_points_of_turnover": -2.925437650436955,
+        "net_before_modeled_costs": -13761.372447178574,
+        "trades": 11533,
+        "win_rate": 0.12113066851643112
+      },
+      "ambiguous": {
+        "False": {
+          "holding_minutes_median": 13.0,
+          "mean_net": 1.5238415627562811,
+          "modeled_cost": 2106.454,
+          "net": 11201.759327821423,
+          "net_basis_points_of_turnover": 3.0506732836278316,
+          "net_before_modeled_costs": 13308.213327821424,
+          "trades": 7351,
+          "win_rate": 0.19004217113317917
+        },
+        "True": {
+          "holding_minutes_median": 0.0,
+          "mean_net": -6.723548009325681,
+          "modeled_cost": 1048.292,
+          "net": -28117.877774999997,
+          "net_basis_points_of_turnover": -13.32268874721913,
+          "net_before_modeled_costs": -27069.585775,
+          "trades": 4182,
+          "win_rate": 0.0
+        }
+      },
+      "entry_window_et": {
+        "09:35\u201309:59": {
+          "holding_minutes_median": 1.0,
+          "mean_net": -1.6385386402710387,
+          "modeled_cost": 2618.6580000000004,
+          "net": -15726.693869321429,
+          "net_basis_points_of_turnover": -3.2695567026499037,
+          "net_before_modeled_costs": -13108.03586932143,
+          "trades": 9598,
+          "win_rate": 0.10512606793081893
+        },
+        "10:00\u201310:59": {
+          "holding_minutes_median": 13.5,
+          "mean_net": -0.8104428674574496,
+          "modeled_cost": 298.74600000000004,
+          "net": -897.9706971428542,
+          "net_basis_points_of_turnover": -1.6106944628070348,
+          "net_before_modeled_costs": -599.2246971428539,
+          "trades": 1108,
+          "win_rate": 0.15703971119133575
+        },
+        "11:00\u201312:59": {
+          "holding_minutes_median": 36.0,
+          "mean_net": -0.6894188913043564,
+          "modeled_cost": 127.967,
+          "net": -317.13269000000395,
+          "net_basis_points_of_turnover": -1.3879642019489207,
+          "net_before_modeled_costs": -189.16569000000374,
+          "trades": 460,
+          "win_rate": 0.20869565217391303
+        },
+        "13:00\u2013close": {
+          "holding_minutes_median": 22.0,
+          "mean_net": 0.06996950759050147,
+          "modeled_cost": 109.375,
+          "net": 25.67880928571404,
+          "net_basis_points_of_turnover": 0.13776803510250865,
+          "net_before_modeled_costs": 135.0538092857141,
+          "trades": 367,
+          "win_rate": 0.3215258855585831
+        }
+      },
+      "exit_path": {
+        "scheduled": {
+          "holding_minutes_median": 381.0,
+          "mean_net": 35.76424417808219,
+          "modeled_cost": 412.433,
+          "net": 52215.7965,
+          "net_basis_points_of_turnover": 72.56055943014275,
+          "net_before_modeled_costs": 52628.22949999999,
+          "trades": 1460,
+          "win_rate": 0.9568493150684931
+        },
+        "stop": {
+          "holding_minutes_median": 1.0,
+          "mean_net": -6.863090930922125,
+          "modeled_cost": 2742.313,
+          "net": -69131.91494717856,
+          "net_basis_points_of_turnover": -13.6548605091348,
+          "net_before_modeled_costs": -66389.60194717857,
+          "trades": 10073,
+          "win_rate": 0.0
+        }
+      },
+      "first_stop_fill_vs_intended_stop": {
+        "better_after_removing_configured_friction": 0,
+        "median_signed_price_difference_bp": 0.0,
+        "trades": 10073,
+        "worse_after_removing_configured_friction": 279
+      },
+      "rvol": {
+        "1.5\u2013<2": {
+          "holding_minutes_median": 4.0,
+          "mean_net": -0.6979118225747738,
+          "modeled_cost": 883.204,
+          "net": -2326.838016464296,
+          "net_basis_points_of_turnover": -1.451482113206726,
+          "net_before_modeled_costs": -1443.634016464296,
+          "trades": 3334,
+          "win_rate": 0.138872225554889
+        },
+        "1\u2013<1.5": {
+          "holding_minutes_median": 7.0,
+          "mean_net": -1.166564549285129,
+          "modeled_cost": 760.0880000000001,
+          "net": -2867.4156621428474,
+          "net_basis_points_of_turnover": -2.084107197553162,
+          "net_before_modeled_costs": -2107.327662142847,
+          "trades": 2458,
+          "win_rate": 0.145240032546786
+        },
+        "2\u2013<3": {
+          "holding_minutes_median": 2.0,
+          "mean_net": -1.2148563657222688,
+          "modeled_cost": 744.926,
+          "net": -3479.348631428578,
+          "net_basis_points_of_turnover": -2.517882862034947,
+          "net_before_modeled_costs": -2734.422631428578,
+          "trades": 2864,
+          "win_rate": 0.12185754189944134
+        },
+        "3 or higher": {
+          "holding_minutes_median": 0.0,
+          "mean_net": -2.8649691126669627,
+          "modeled_cost": 766.528,
+          "net": -8242.516137142851,
+          "net_basis_points_of_turnover": -5.79788215530987,
+          "net_before_modeled_costs": -7475.988137142852,
+          "trades": 2877,
+          "win_rate": 0.07924921793534932
+        }
+      },
+      "year": {
+        "2024": {
+          "holding_minutes_median": 2.5,
+          "mean_net": -2.071956805006523,
+          "modeled_cost": 1673.56,
+          "net": -8167.653725335714,
+          "net_basis_points_of_turnover": -2.762596916681538,
+          "net_before_modeled_costs": -6494.093725335713,
+          "trades": 3942,
+          "win_rate": 0.11998985286656519
+        },
+        "2025": {
+          "holding_minutes_median": 3.0,
+          "mean_net": -1.3558062846982841,
+          "modeled_cost": 964.922,
+          "net": -5337.809342857145,
+          "net_basis_points_of_turnover": -2.9649612356237904,
+          "net_before_modeled_costs": -4372.887342857144,
+          "trades": 3937,
+          "win_rate": 0.1206502413004826
+        },
+        "2026": {
+          "holding_minutes_median": 3.0,
+          "mean_net": -0.9334032235866764,
+          "modeled_cost": 516.264,
+          "net": -3410.6553789857153,
+          "net_basis_points_of_turnover": -3.325477737089781,
+          "net_before_modeled_costs": -2894.391378985715,
+          "trades": 3654,
+          "win_rate": 0.12287903667214012
+        }
+      }
+    },
+    "broker": {
+      "all": {
+        "holding_minutes_median": 4.0,
+        "mean_net": -0.7775446894040752,
+        "modeled_cost": 11125.763593889513,
+        "net": -8091.130037938806,
+        "net_basis_points_of_turnover": -3.73802882259486,
+        "net_before_modeled_costs": 3034.633555950706,
+        "trades": 10406,
+        "win_rate": 0.12934845281568325
+      },
+      "ambiguous": {
+        "False": {
+          "holding_minutes_median": 4.0,
+          "mean_net": -0.7775446894040752,
+          "modeled_cost": 11125.763593889513,
+          "net": -8091.130037938806,
+          "net_basis_points_of_turnover": -3.73802882259486,
+          "net_before_modeled_costs": 3034.633555950706,
+          "trades": 10406,
+          "win_rate": 0.12934845281568325
+        }
+      },
+      "entry_window_et": {
+        "09:35\u201309:59": {
+          "holding_minutes_median": 3.0,
+          "mean_net": -0.740621879599765,
+          "modeled_cost": 9265.1194314346,
+          "net": -6418.9698304911635,
+          "net_basis_points_of_turnover": -3.561050049574195,
+          "net_before_modeled_costs": 2846.1496009434372,
+          "trades": 8667,
+          "win_rate": 0.12114918656974731
+        },
+        "10:00\u201310:59": {
+          "holding_minutes_median": 9.0,
+          "mean_net": -0.9850537710422983,
+          "modeled_cost": 1107.9102310153376,
+          "net": -1017.5605454866942,
+          "net_basis_points_of_turnover": -4.720406994675954,
+          "net_before_modeled_costs": 90.34968552864368,
+          "trades": 1033,
+          "win_rate": 0.14908034849951599
+        },
+        "11:00\u201312:59": {
+          "holding_minutes_median": 23.0,
+          "mean_net": -0.8685978533323749,
+          "modeled_cost": 453.28027363580617,
+          "net": -376.1028704929183,
+          "net_basis_points_of_turnover": -4.265078598110856,
+          "net_before_modeled_costs": 77.17740314288793,
+          "trades": 433,
+          "win_rate": 0.18013856812933027
+        },
+        "13:00\u2013close": {
+          "holding_minutes_median": 21.0,
+          "mean_net": -1.020134767282164,
+          "modeled_cost": 299.4536578037679,
+          "net": -278.4967914680307,
+          "net_basis_points_of_turnover": -4.781336580402708,
+          "net_before_modeled_costs": 20.95686633573723,
+          "trades": 273,
+          "win_rate": 0.23443223443223443
+        }
+      },
+      "exit_path": {
+        "scheduled": {
+          "holding_minutes_median": 377.0,
+          "mean_net": 17.178709068120767,
+          "modeled_cost": 1504.4846595411614,
+          "net": 24325.052040459006,
+          "net_basis_points_of_turnover": 83.12109968188052,
+          "net_before_modeled_costs": 25829.536700000164,
+          "trades": 1416,
+          "win_rate": 0.9505649717514124
+        },
+        "stop": {
+          "holding_minutes_median": 2.0,
+          "mean_net": -3.605804458108766,
+          "modeled_cost": 9621.278934348351,
+          "net": -32416.182078397807,
+          "net_basis_points_of_turnover": -17.317274169842182,
+          "net_before_modeled_costs": -22794.90314404946,
+          "trades": 8990,
+          "win_rate": 0.0
+        }
+      },
+      "first_stop_fill_vs_intended_stop": {
+        "better_after_removing_configured_friction": 18,
+        "median_signed_price_difference_bp": 0.0,
+        "trades": 8990,
+        "worse_after_removing_configured_friction": 346
+      },
+      "rvol": {
+        "1.5\u2013<2": {
+          "holding_minutes_median": 4.0,
+          "mean_net": -0.7650422386794014,
+          "modeled_cost": 2589.7621336354605,
+          "net": -1960.8032577353056,
+          "net_basis_points_of_turnover": -3.891996958748376,
+          "net_before_modeled_costs": 628.9588759001549,
+          "trades": 2563,
+          "win_rate": 0.129145532579009
+        },
+        "1\u2013<1.5": {
+          "holding_minutes_median": 5.0,
+          "mean_net": -0.8458465475965478,
+          "modeled_cost": 5235.160083361424,
+          "net": -3879.898113825365,
+          "net_basis_points_of_turnover": -3.8092644193896126,
+          "net_before_modeled_costs": 1355.2619695360593,
+          "trades": 4587,
+          "win_rate": 0.1419228253760628
+        },
+        "2\u2013<3": {
+          "holding_minutes_median": 3.0,
+          "mean_net": -0.7444364386971112,
+          "modeled_cost": 1683.877867028443,
+          "net": -1242.4644161854785,
+          "net_basis_points_of_turnover": -3.7926383638880776,
+          "net_before_modeled_costs": 441.41345084296466,
+          "trades": 1669,
+          "win_rate": 0.12103055721989216
+        },
+        "3 or higher": {
+          "holding_minutes_median": 2.0,
+          "mean_net": -0.6351381538706095,
+          "modeled_cost": 1616.9635098641843,
+          "net": -1007.9642501926572,
+          "net_basis_points_of_turnover": -3.203964148803733,
+          "net_before_modeled_costs": 608.9992596715272,
+          "trades": 1587,
+          "win_rate": 0.10207939508506617
+        }
+      },
+      "year": {
+        "2024": {
+          "holding_minutes_median": 3.0,
+          "mean_net": -1.269728977019362,
+          "modeled_cost": 4469.794473948112,
+          "net": -4325.966624704966,
+          "net_basis_points_of_turnover": -4.975032590606777,
+          "net_before_modeled_costs": 143.82784924314547,
+          "trades": 3407,
+          "win_rate": 0.11388318168476666
+        },
+        "2025": {
+          "holding_minutes_median": 4.0,
+          "mean_net": -0.8614539401651714,
+          "modeled_cost": 3647.077498238239,
+          "net": -3066.77602698801,
+          "net_basis_points_of_turnover": -4.322412425809365,
+          "net_before_modeled_costs": 580.3014712502297,
+          "trades": 3560,
+          "win_rate": 0.12893258426966292
+        },
+        "2026": {
+          "holding_minutes_median": 4.0,
+          "mean_net": -0.20307862350852862,
+          "modeled_cost": 3008.891621703161,
+          "net": -698.3873862458299,
+          "net_basis_points_of_turnover": -1.1927977636231855,
+          "net_before_modeled_costs": 2310.5042354573316,
+          "trades": 3439,
+          "win_rate": 0.14510031986042454
+        }
+      }
+    }
+  }
+}
