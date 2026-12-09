@@ -2,7 +2,7 @@
 
 A local Python platform for testing whether the published opening-range strategy survives realistic execution, a different universe and a chronological holdout. The default candidate is the five-minute stocks-in-play rule. All financial results are historical simulations.
 
-Start with the [results](docs/BACKTEST_RESULTS.md), [risk analysis](docs/RISK_ANALYSIS.md) and [evidence ledger](docs/GOAL1_EVIDENCE.md). The [strategy](docs/STRATEGY.md), [data quality](docs/DATA_QUALITY.md), [independent audit](docs/AUDIT.md) and [research review](docs/RESEARCH.md) explain the assumptions behind the numbers.
+Start with the [results](docs/BACKTEST_RESULTS.md), [interactive report](reports/orb.html), [risk analysis](docs/RISK_ANALYSIS.md) and [evidence ledger](docs/GOAL1_EVIDENCE.md). The [strategy](docs/STRATEGY.md), [data quality](docs/DATA_QUALITY.md), [independent audit](docs/AUDIT.md) and [research review](docs/RESEARCH.md) explain the assumptions behind the numbers.
 
 ## Install
 
@@ -28,7 +28,7 @@ When setting up a fresh checkout, fill the two empty fields in the ignored .env 
 .venv/Scripts/python -m orb.report --study data/study --holdout data/holdout --html reports/orb.html --metrics evidence/metrics.json
 ```
 
-Open the generated HTML directly in a local browser. It embeds Plotly and the chart data. The report also reads the checked-in independent ledgers. Use the same data cache and environment for exact numerical reproduction. The study has 32 configurations and the holdout admits only the two frozen profiles. To run a custom study-period scenario, pass a validated JSON configuration to `orb.replay --config` with a new output directory. The primary acquisition and replay can overlap with `--follow`. Downloads resume at the last committed page. A shared request clock paces separate processes using the same workspace.
+Open the checked-in HTML directly in a local browser; it embeds Plotly and the chart data. Regeneration and exact numerical reproduction require the local market-data cache, which is excluded from Git. The study has 32 configurations and the holdout admits only the two frozen profiles. To run a custom study-period scenario, pass a validated JSON configuration to `orb.replay --config` with a new output directory. The primary acquisition and replay can overlap with `--follow`. Downloads resume at the last committed page. A shared request clock paces separate processes using the same workspace.
 
 The completed full study and frozen holdout report can be rebuilt from the verified local caches:
 
