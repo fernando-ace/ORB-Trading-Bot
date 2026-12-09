@@ -1,0 +1,113 @@
+{
+  "checkpoint_daily_rows_matched": 1508,
+  "checkpoint_sha256": "4804d8c74d90f039f77ee1d9fcb3101744e5769b807930fa596e82e70f801fee",
+  "checkpoint_trades_matched": 22224,
+  "complete_five_minute_open_symbol_sessions": 2131406,
+  "models": {
+    "study_academic": {
+      "annual_returns": {
+        "2016": 0.08993011719999822,
+        "2017": -0.03521448516484349,
+        "2018": -0.02340266772754307,
+        "2019": -0.04009959512499617,
+        "2020": -0.19918863705552436,
+        "2021": -0.275799784753059,
+        "2022": -0.18407997195984327,
+        "2023": -0.21006885234653627
+      },
+      "benchmark_return": 1.7035775127768296,
+      "final_equity": 9211.637809285687,
+      "sessions": 2012,
+      "sessions_with_carry": 2,
+      "slot_share_outside_dated_index": 0.470616779466224,
+      "trades": 32058
+    },
+    "study_broker": {
+      "annual_returns": {
+        "2016": -0.12030895062841229,
+        "2017": -0.14490571059267643,
+        "2018": -0.18945275058745215,
+        "2019": -0.09422543397955463,
+        "2020": -0.01832043645591619,
+        "2021": -0.098059862554291,
+        "2022": -0.10972792002671583,
+        "2023": -0.10199747570715467
+      },
+      "benchmark_return": 1.7035775127768296,
+      "final_equity": 9773.056756946247,
+      "sessions": 2012,
+      "sessions_with_carry": 0,
+      "slot_share_outside_dated_index": 0.44036245175066385,
+      "trades": 30103
+    },
+    "subsequent_academic": {
+      "annual_returns": {
+        "2024": -0.4002437751488569,
+        "2025": -0.4509880834786363,
+        "2026": -0.33569459660227763
+      },
+      "benchmark_return": 0.5825130912804439,
+      "final_equity": 5468.451049614299,
+      "sessions": 730,
+      "sessions_with_carry": 0,
+      "slot_share_outside_dated_index": 0.5976570528190724,
+      "trades": 11777
+    },
+    "subsequent_broker": {
+      "annual_returns": {
+        "2024": -0.12499093816295126,
+        "2025": -0.13125958004423455,
+        "2026": -0.0496944782218508
+      },
+      "benchmark_return": 0.5825130912804439,
+      "final_equity": 18059.50492466135,
+      "sessions": 730,
+      "sessions_with_carry": 0,
+      "slot_share_outside_dated_index": 0.5674738083674461,
+      "trades": 11589
+    }
+  },
+  "opening_dates": 2742,
+  "paired_directory_minus_constituent": {
+    "2016_through_2018": {
+      "academic": {
+        "mean_wider_minus_native_daily_bp": 1.782095302840403,
+        "paired_mean_daily_difference_95ci_bp": [
+          -2.273943168423597,
+          5.609426923495049
+        ],
+        "sessions": 754
+      },
+      "broker": {
+        "mean_wider_minus_native_daily_bp": -0.5024316922685494,
+        "paired_mean_daily_difference_95ci_bp": [
+          -1.6881084872124912,
+          0.6971669685521021
+        ],
+        "sessions": 754
+      }
+    },
+    "2024_through_2026_11_27": {
+      "academic": {
+        "mean_wider_minus_native_daily_bp": -5.346539410242576,
+        "paired_mean_daily_difference_95ci_bp": [
+          -9.508949714119133,
+          -0.9467864183805248
+        ],
+        "sessions": 730
+      },
+      "broker": {
+        "mean_wider_minus_native_daily_bp": 0.9386519604466331,
+        "paired_mean_daily_difference_95ci_bp": [
+          -1.558913301709407,
+          3.4510904721231603
+        ],
+        "sessions": 730
+      }
+    }
+  },
+  "path_bars": 54691190,
+  "path_pages_verified": 7065,
+  "requested_open_symbol_sessions": 2866401,
+  "result_sha256": "4000e48b26bbf470a792ac78095a433be20ec8d8ce7a781badc6c2b5feb7f118"
+}

@@ -1,0 +1,241 @@
+{
+  "benchmark_sha256": "e7cfbb3fd299866feffa8e98f849392d7b95fa603f8f3c920fa8bd6ea9275fde",
+  "files": {
+    "data\\breadth\\results\\daily.parquet": "176e40f54abdceaa0814af27ec4c2269669c245a46353bfde3a37bdaaf78c35c",
+    "data\\breadth\\results\\paths.json": "fb06751156f8572eca7900fe337e53da4de5dadacfb495a0b26baec0f5d6bbda",
+    "data\\breadth\\results\\trades.parquet": "8ced7fc2eca4bd65670d86e73a8c835887d247aa0929c60d7a030f043bd42983"
+  },
+  "models": {
+    "holdout_academic": {
+      "ambiguous_trades": 5153,
+      "annual_vol": 0.08778142291743912,
+      "beta": -0.03019743028215521,
+      "borrow": 0.0,
+      "break_even_additional_bp_side": -4.943408745837509,
+      "break_even_all_in_bp_side": -3.9997106734747767,
+      "cagr_252": -0.40825001104434966,
+      "calmar": -0.5210548791468155,
+      "carry_session_count": 0,
+      "drawdown_sessions": 729,
+      "expectancy": -1.6584485820145798,
+      "fees": 3728.5780000000004,
+      "first": "2024-01-02",
+      "gross_exposure_time_mean": 0.2676805760848567,
+      "last": "2026-11-27",
+      "long_pnl": -8819.49690142857,
+      "long_trades": 5946,
+      "max_drawdown": -0.7835067425389539,
+      "mc_drawdown_5_50_95": [
+        -0.8333908805436029,
+        -0.7853950794381184,
+        -0.7180297358574923
+      ],
+      "mc_loss_frequency": 1.0,
+      "mc_terminal_return_5_50_95": [
+        -0.8315679588579593,
+        -0.7829181079382367,
+        -0.7146236464020752
+      ],
+      "mean_daily_95ci": [
+        -0.002498996447657214,
+        -0.001631689459170889
+      ],
+      "mean_loss": -6.098751359740011,
+      "mean_win": 35.40398341269841,
+      "off_index_slot_share": 0.5976570528190724,
+      "partially_filled_entries": 0,
+      "peak_gross": 2.1776588366452025,
+      "pnl": -19531.548950385702,
+      "positive_day_profit_top5_share": 0.09242033146128018,
+      "positive_symbol_profit_top5_share": 0.13453208731862232,
+      "profit_factor": 0.6954883696221296,
+      "sessions": 730,
+      "sharpe": -5.927080322529567,
+      "short_pnl": -10712.052048957135,
+      "sortino": -7.066488074246923,
+      "spread_slippage": 0.0,
+      "total_return": -0.7812619580154279,
+      "trades": 11777,
+      "turnover": 39510285.21934753,
+      "win_rate": 0.1069881973337862
+    },
+    "holdout_broker": {
+      "ambiguous_trades": 0,
+      "annual_vol": 0.06087996192817642,
+      "beta": 0.058232493554343526,
+      "borrow": 0.0,
+      "break_even_additional_bp_side": -3.048641057861386,
+      "break_even_all_in_bp_side": 2.1081912079882543,
+      "cagr_252": -0.10619003699319762,
+      "calmar": -0.3725692319517779,
+      "carry_session_count": 0,
+      "drawdown_sessions": 725,
+      "expectancy": -0.59888645054264,
+      "fees": 357.0410193105931,
+      "first": "2024-01-02",
+      "gross_exposure_time_mean": 0.11477216693067513,
+      "last": "2026-11-27",
+      "long_pnl": -6940.495075338656,
+      "long_trades": 11589,
+      "max_drawdown": -0.2850209515071871,
+      "mc_drawdown_5_50_95": [
+        -0.3988045311359474,
+        -0.29665409079794813,
+        -0.18152661104085463
+      ],
+      "mc_loss_frequency": 1.0,
+      "mc_terminal_return_5_50_95": [
+        -0.38683728953941354,
+        -0.2770029584226204,
+        -0.14178746800843214
+      ],
+      "mean_daily_95ci": [
+        -0.0007100110323149451,
+        -0.00015451665031496133
+      ],
+      "mean_loss": -4.766007078570442,
+      "mean_win": 29.076151967129768,
+      "off_index_slot_share": 0.5674738083674461,
+      "partially_filled_entries": 609,
+      "peak_gross": 0.8169247440329426,
+      "pnl": -6940.4950753386565,
+      "positive_day_profit_top5_share": 0.11669426547482727,
+      "positive_symbol_profit_top5_share": 0.1555109939850583,
+      "profit_factor": 0.8566965728596959,
+      "sessions": 730,
+      "sharpe": -1.8133380634642655,
+      "short_pnl": 0.0,
+      "sortino": -3.109432257129392,
+      "spread_slippage": 11382.933699321646,
+      "total_return": -0.2776198030135454,
+      "trades": 11589,
+      "turnover": 22765864.99890347,
+      "win_rate": 0.12313400638536544
+    },
+    "study_academic": {
+      "ambiguous_trades": 10811,
+      "annual_vol": 0.10384653947835874,
+      "beta": -0.025739147098169032,
+      "borrow": 0.0,
+      "break_even_additional_bp_side": -0.7743113148574786,
+      "break_even_all_in_bp_side": 0.12092636996520087,
+      "cagr_252": -0.11754645649365891,
+      "calmar": -0.1716265089733251,
+      "carry_session_count": 2,
+      "drawdown_sessions": 1388,
+      "expectancy": -0.4924936736762847,
+      "fees": 18254.075,
+      "first": "2016-01-04",
+      "gross_exposure_time_mean": 0.4001173741605157,
+      "last": "2023-12-29",
+      "long_pnl": -6458.987627142913,
+      "long_trades": 16134,
+      "max_drawdown": -0.6848968565335584,
+      "mc_drawdown_5_50_95": [
+        -0.7813155370146488,
+        -0.6603472880181502,
+        -0.4658654837222699
+      ],
+      "mc_loss_frequency": 0.9985,
+      "mc_terminal_return_5_50_95": [
+        -0.7686310674804655,
+        -0.6324583070966301,
+        -0.39116323488522947
+      ],
+      "mean_daily_95ci": [
+        -0.0007506101025176335,
+        -0.00016973767049903131
+      ],
+      "mean_loss": -9.758675932137448,
+      "mean_win": 58.75038099630996,
+      "off_index_slot_share": 0.47207253224364704,
+      "partially_filled_entries": 0,
+      "peak_gross": 2.964391344205848,
+      "pnl": -15788.362190714335,
+      "positive_day_profit_top5_share": 0.056849472277314614,
+      "positive_symbol_profit_top5_share": 0.09554628914388977,
+      "profit_factor": 0.941639147737655,
+      "sessions": 2012,
+      "sharpe": -1.1523836911682857,
+      "short_pnl": -9329.37456357142,
+      "sortino": -1.922210379802278,
+      "spread_slippage": 0.0,
+      "total_return": -0.6315344876285731,
+      "trades": 32058,
+      "turnover": 203901995.0731364,
+      "win_rate": 0.13525485058331774
+    },
+    "study_broker": {
+      "ambiguous_trades": 0,
+      "annual_vol": 0.05641005266868351,
+      "beta": 0.07401299363182752,
+      "borrow": 0.0,
+      "break_even_additional_bp_side": -3.2278472546855417,
+      "break_even_all_in_bp_side": 1.9269297869641535,
+      "cagr_252": -0.11098327304016553,
+      "calmar": -0.18086270417878533,
+      "carry_session_count": 0,
+      "drawdown_sessions": 1939,
+      "expectancy": -0.5058280982976358,
+      "fees": 730.1379858647115,
+      "first": "2016-01-04",
+      "gross_exposure_time_mean": 0.12163614047798432,
+      "last": "2023-12-29",
+      "long_pnl": -15226.943243053729,
+      "long_trades": 30103,
+      "max_drawdown": -0.6136327196040208,
+      "mc_drawdown_5_50_95": [
+        -0.7066473893636512,
+        -0.6195378263420248,
+        -0.5070218739136018
+      ],
+      "mc_loss_frequency": 1.0,
+      "mc_terminal_return_5_50_95": [
+        -0.701313651638174,
+        -0.6093200297306918,
+        -0.48852214299785723
+      ],
+      "mean_daily_95ci": [
+        -0.0006184156691647681,
+        -0.0003015897259383726
+      ],
+      "mean_loss": -3.1224666548192945,
+      "mean_win": 17.75446694363591,
+      "off_index_slot_share": 0.44208710887240277,
+      "partially_filled_entries": 1379,
+      "peak_gross": 0.9387819852598372,
+      "pnl": -15226.943243053727,
+      "positive_day_profit_top5_share": 0.07209827193583321,
+      "positive_symbol_profit_top5_share": 0.10842458009341562,
+      "profit_factor": 0.8147901582539679,
+      "sessions": 2012,
+      "sharpe": -2.0569370868832686,
+      "short_pnl": 0.0,
+      "sortino": -3.646810117192128,
+      "spread_slippage": 23586.84210972627,
+      "total_return": -0.6090777297221484,
+      "trades": 30103,
+      "turnover": 47173679.67443411,
+      "win_rate": 0.12533634521476264
+    }
+  },
+  "residuals": {
+    "holdout": {
+      "academic": [],
+      "broker": []
+    },
+    "study": {
+      "academic": [],
+      "broker": []
+    }
+  },
+  "signal_manifest": "663f9e9d2e65997c789c0f7909ed62c0424fe0612a75c2649cb4d5f617e20d44",
+  "source_code": {
+    "breadth.py": "97f6c1025819deae74d5294890c3459dd953db667fff14bc8796b9c7ea993ed5",
+    "broad_replay.py": "907c2cfb88835f59cd08fa8e5c88299c39c9989bc98635c7f820d8357ba88db6",
+    "directories.py": "cc38b737bac0510950a7093c6eeb14ddaa5c340bd16af2a1c1cb01f21a1ef77a",
+    "engine.py": "6af2e3c50c4465358dcbf0e8e0d7c34aa5baef4e947b22ea42c3a49eedc487c1",
+    "replay.py": "5b0fa66f0fa9275bdcb64e25ebecd527aa7b60220c7e8772bb573f1f86293e1d",
+    "strategy.py": "9a00a59b2b8e4b79b1d7e33dc94c0b70112689ed5358d0535cc8c7bc454de602"
+  }
+}

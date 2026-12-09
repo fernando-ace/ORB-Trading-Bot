@@ -1,0 +1,274 @@
+{
+  "code_sha256": "9ae10eb9542f46445f8cf6ec89d52af94f260db0502d1a8bc4a9ac8c3db40f90",
+  "directory_sha256": "5d0d917800c08fe48fe38f6eed009aa1dd48545fd18a4eb43ecb7c323154cbdd",
+  "documented_listings": {
+    "PINS": {
+      "check_date": "2019-12-31",
+      "finra_off_exchange_volume": 2326218.0,
+      "first_trade": "2019-04-18",
+      "in_sample_directory": false,
+      "issuer_filing": "https://www.sec.gov/Archives/edgar/data/1506293/000150629322000016/pins-20211231.htm"
+    },
+    "ROKU": {
+      "check_date": "2017-12-29",
+      "finra_off_exchange_volume": 2148717.0,
+      "first_trade": "2017-09-28",
+      "in_sample_directory": false,
+      "issuer_filing": "https://www.sec.gov/Archives/edgar/data/1428439/000156459018004134/roku-10k_20171231.htm"
+    },
+    "SNAP": {
+      "check_date": "2017-12-29",
+      "finra_off_exchange_volume": 4822546.0,
+      "first_trade": "2017-03-02",
+      "in_sample_directory": false,
+      "issuer_filing": "https://www.sec.gov/Archives/edgar/data/1564408/000156459018002721/snap-10k_20171231.htm"
+    },
+    "SPOT": {
+      "check_date": "2018-12-31",
+      "finra_off_exchange_volume": 716208.0,
+      "first_trade": "2018-04-03",
+      "in_sample_directory": false,
+      "issuer_filing": "https://www.sec.gov/Archives/edgar/data/1639920/000156459019002688/ck0001639920-20f_20181231.htm"
+    }
+  },
+  "samples": [
+    {
+      "date": "2016-01-04",
+      "finra_million_share_symbols": null,
+      "finra_million_share_symbols_outside_directory": null,
+      "finra_observed_symbols": null,
+      "http": 403,
+      "roster_symbols": 4390,
+      "roster_symbols_observed_on_finra": null,
+      "url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20160104.txt"
+    },
+    {
+      "date": "2016-12-30",
+      "finra_million_share_symbols": null,
+      "finra_million_share_symbols_outside_directory": null,
+      "finra_observed_symbols": null,
+      "http": 403,
+      "roster_symbols": 4390,
+      "roster_symbols_observed_on_finra": null,
+      "url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20161230.txt"
+    },
+    {
+      "date": "2017-01-03",
+      "finra_million_share_symbols": null,
+      "finra_million_share_symbols_outside_directory": null,
+      "finra_observed_symbols": null,
+      "http": 403,
+      "roster_symbols": 4390,
+      "roster_symbols_observed_on_finra": null,
+      "url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20170103.txt"
+    },
+    {
+      "date": "2017-12-29",
+      "finra_million_share_symbols": 324,
+      "finra_million_share_symbols_outside_directory": 150,
+      "finra_observed_symbols": 7814,
+      "http": 200,
+      "roster_symbols": 4390,
+      "roster_symbols_observed_on_finra": 3379,
+      "source_sha256": "29e6dcf9035e2541200b8f14ea3c939969bb11f9f8bebbd890a4d178e5508c60",
+      "url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20171229.txt"
+    },
+    {
+      "date": "2018-01-02",
+      "finra_million_share_symbols": null,
+      "finra_million_share_symbols_outside_directory": null,
+      "finra_observed_symbols": null,
+      "http": 403,
+      "roster_symbols": 4390,
+      "roster_symbols_observed_on_finra": null,
+      "url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20180102.txt"
+    },
+    {
+      "date": "2018-12-31",
+      "finra_million_share_symbols": 494,
+      "finra_million_share_symbols_outside_directory": 262,
+      "finra_observed_symbols": 7985,
+      "http": 200,
+      "roster_symbols": 4380,
+      "roster_symbols_observed_on_finra": 3797,
+      "source_sha256": "9465fa91a6c90cf5a16ae2ad9713ed22aba77256e266c7b08a20ac950b1e2051",
+      "url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20181231.txt"
+    },
+    {
+      "date": "2019-01-02",
+      "finra_million_share_symbols": 447,
+      "finra_million_share_symbols_outside_directory": 215,
+      "finra_observed_symbols": 7862,
+      "http": 200,
+      "roster_symbols": 4380,
+      "roster_symbols_observed_on_finra": 3747,
+      "source_sha256": "ff7cd00f23dcf1177b8aa93f157906120628ce17ba4137482ed0dd9d9d5ec258",
+      "url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20190102.txt"
+    },
+    {
+      "date": "2019-12-31",
+      "finra_million_share_symbols": 351,
+      "finra_million_share_symbols_outside_directory": 163,
+      "finra_observed_symbols": 8172,
+      "http": 200,
+      "roster_symbols": 4380,
+      "roster_symbols_observed_on_finra": 3520,
+      "source_sha256": "a4e9ab28973d2d708274bfb0920ec8dc799f79543d7a0ed66b3b0d249c1edcf3",
+      "url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20191231.txt"
+    },
+    {
+      "date": "2020-01-02",
+      "finra_million_share_symbols": 519,
+      "finra_million_share_symbols_outside_directory": 248,
+      "finra_observed_symbols": 8172,
+      "http": 200,
+      "roster_symbols": 4380,
+      "roster_symbols_observed_on_finra": 3489,
+      "source_sha256": "042d15b1313b4bc362e9c9df528c518506bee06057bc7df02d07a58f9985706d",
+      "url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20200102.txt"
+    },
+    {
+      "date": "2020-12-31",
+      "finra_million_share_symbols": 565,
+      "finra_million_share_symbols_outside_directory": 298,
+      "finra_observed_symbols": 9082,
+      "http": 200,
+      "roster_symbols": 4380,
+      "roster_symbols_observed_on_finra": 3313,
+      "source_sha256": "b2c2b933863d7dfc5512fceddb89335fa580f018e9b7438e3091ff5216034c60",
+      "url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20201231.txt"
+    },
+    {
+      "date": "2021-01-04",
+      "finra_million_share_symbols": 848,
+      "finra_million_share_symbols_outside_directory": 447,
+      "finra_observed_symbols": 9151,
+      "http": 200,
+      "roster_symbols": 4380,
+      "roster_symbols_observed_on_finra": 3305,
+      "source_sha256": "1a4a62a66cfe7be7f89b1a5e5ab6c97a5fb0a66c4dc6394030cef24940f151e6",
+      "url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20210104.txt"
+    },
+    {
+      "date": "2021-12-31",
+      "finra_million_share_symbols": 510,
+      "finra_million_share_symbols_outside_directory": 194,
+      "finra_observed_symbols": 10261,
+      "http": 200,
+      "roster_symbols": 5333,
+      "roster_symbols_observed_on_finra": 5067,
+      "source_sha256": "1301ee86a8d8219319aa21379eadb493402c9bbaa76216b09ac3581b2e534e1c",
+      "url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20211231.txt"
+    },
+    {
+      "date": "2022-01-03",
+      "finra_million_share_symbols": 700,
+      "finra_million_share_symbols_outside_directory": 263,
+      "finra_observed_symbols": 10351,
+      "http": 200,
+      "roster_symbols": 5392,
+      "roster_symbols_observed_on_finra": 5183,
+      "source_sha256": "9e92e0b867c4f96c0f98a558a3dabe116787226c7520633afdfe4a2bf2be4f05",
+      "url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20220103.txt"
+    },
+    {
+      "date": "2022-12-30",
+      "finra_million_share_symbols": 600,
+      "finra_million_share_symbols_outside_directory": 255,
+      "finra_observed_symbols": 10009,
+      "http": 200,
+      "roster_symbols": 5426,
+      "roster_symbols_observed_on_finra": 4999,
+      "source_sha256": "b41b8673b9b42db05759216baa66c4d509ec0919bc75de14c288f2e899e4504b",
+      "url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20221230.txt"
+    },
+    {
+      "date": "2023-01-03",
+      "finra_million_share_symbols": 712,
+      "finra_million_share_symbols_outside_directory": 282,
+      "finra_observed_symbols": 9987,
+      "http": 200,
+      "roster_symbols": 5337,
+      "roster_symbols_observed_on_finra": 5055,
+      "source_sha256": "2368819d5b02d864aef0306cb993d19389bb2eda8f608ad3ce739772eadfe1cc",
+      "url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20230103.txt"
+    },
+    {
+      "date": "2023-12-29",
+      "finra_million_share_symbols": 583,
+      "finra_million_share_symbols_outside_directory": 224,
+      "finra_observed_symbols": 9900,
+      "http": 200,
+      "roster_symbols": 5014,
+      "roster_symbols_observed_on_finra": 4788,
+      "source_sha256": "8ad8485dfd01a175fed72773e61420136ed9cc969291c599a3592722cbf9fef3",
+      "url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20231229.txt"
+    },
+    {
+      "date": "2024-01-02",
+      "finra_million_share_symbols": 728,
+      "finra_million_share_symbols_outside_directory": 286,
+      "finra_observed_symbols": 9926,
+      "http": 200,
+      "roster_symbols": 4976,
+      "roster_symbols_observed_on_finra": 4820,
+      "source_sha256": "daedc039b09918acf0e0efb3f2950c3691cf138eb1bc5a16b027e7ae8764401d",
+      "url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20240102.txt"
+    },
+    {
+      "date": "2024-12-31",
+      "finra_million_share_symbols": 836,
+      "finra_million_share_symbols_outside_directory": 316,
+      "finra_observed_symbols": 10321,
+      "http": 200,
+      "roster_symbols": 4803,
+      "roster_symbols_observed_on_finra": 4679,
+      "source_sha256": "cd8383fd24c4f41ed1e9153330b25089e67d9e9019923acf2cadf147ee19151a",
+      "url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20241231.txt"
+    },
+    {
+      "date": "2025-01-02",
+      "finra_million_share_symbols": 916,
+      "finra_million_share_symbols_outside_directory": 341,
+      "finra_observed_symbols": 10347,
+      "http": 200,
+      "roster_symbols": 4785,
+      "roster_symbols_observed_on_finra": 4705,
+      "source_sha256": "bad2450eaf6eb2241438b671a6681bd7248feda6fa86fdaa281189856d889cef",
+      "url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20250102.txt"
+    },
+    {
+      "date": "2025-12-31",
+      "finra_million_share_symbols": 848,
+      "finra_million_share_symbols_outside_directory": 325,
+      "finra_observed_symbols": 11324,
+      "http": 200,
+      "roster_symbols": 4849,
+      "roster_symbols_observed_on_finra": 4710,
+      "source_sha256": "73f10afbaed70945f5248a0f9aecc0a5dfcc01e4b9fd63c8ffdfd72a0cd0121f",
+      "url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20251231.txt"
+    },
+    {
+      "date": "2026-01-02",
+      "finra_million_share_symbols": 1071,
+      "finra_million_share_symbols_outside_directory": 425,
+      "finra_observed_symbols": 11322,
+      "http": 200,
+      "roster_symbols": 4834,
+      "roster_symbols_observed_on_finra": 4743,
+      "source_sha256": "fcb4c0bafb4595820589b0e5d59b9bec7ca0658103d8a27d917c796e56f5a048",
+      "url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20260102.txt"
+    },
+    {
+      "date": "2026-11-27",
+      "finra_million_share_symbols": 784,
+      "finra_million_share_symbols_outside_directory": 313,
+      "finra_observed_symbols": 12522,
+      "http": 200,
+      "roster_symbols": 4913,
+      "roster_symbols_observed_on_finra": 4824,
+      "source_sha256": "aedd5567d2cd72e884874229a9729259af6e59078d5c9125bad1e25ea22d9f59",
+      "url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261127.txt"
+    }
+  ]
+}

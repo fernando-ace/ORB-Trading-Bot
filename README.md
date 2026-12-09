@@ -30,21 +30,23 @@ When setting up a fresh checkout, fill the two empty fields in the ignored .env 
 
 Open the generated HTML directly in a local browser. It embeds Plotly and the chart data. The report also reads the checked-in independent ledgers. Use the same data cache and environment for exact numerical reproduction. The study has 32 configurations and the holdout admits only the two frozen profiles. To run a custom study-period scenario, pass a validated JSON configuration to `orb.replay --config` with a new output directory. The primary acquisition and replay can overlap with `--follow`. Downloads resume at the last committed page. A shared request clock paces separate processes using the same workspace.
 
-The existing 2016–2017 report can be rebuilt while the full acquisition is running. The date must be backed by a contiguous set of completed, verified checkpoints.
+The completed full study and frozen holdout report can be rebuilt from the verified local caches:
 
 ```powershell
-.venv/Scripts/python -m orb.report --study-through 2017-12-29 --html reports/orb.html --metrics evidence/checkpoint_metrics.json
+.venv/Scripts/python -m orb.report --study data/study --selected-holdout evidence/selected_holdout.json --html reports/orb.html --metrics evidence/metrics.json
 ```
 
 The read-only acquisition CLI also accepts `minute`, `daily`, `quotes`, `trades` and `actions`. Supply symbols, inclusive ISO date/time bounds and an explicit feed for stock data. For example, the [audit](docs/AUDIT.md) gives the historical quote and trade commands used to reconcile GS, D and OXY.
 
 To get the same frozen holdout selection with fewer data requests, run `python -m orb.selected_panel`. It acquires five-minute histories for all dated constituents and full minute paths for the selected names. A seven-session study diagnostic reconciled both models to full-panel replay. The two-stage route uses the last observed regular-session price to value any overnight residual. [Parity result](evidence/selected_parity.json)
 
-The existing report includes the completed 730-session native holdout and the 2016–2018 study checkpoint. Rebuild and verify it from the preserved data cache as follows.
+The report includes the completed 2016–2023 native study, the 730-session frozen holdout, its two-session post-freeze extension, and the wider-universe comparison. Rebuild and verify it from the preserved data cache as follows.
 
 ```powershell
 .venv/Scripts/python evidence/verify_holdout.py
-.venv/Scripts/python -m orb.report --study-through 2018-12-31 --selected-holdout evidence/selected_holdout.json --html reports/orb.html --metrics evidence/expanded_checkpoint.json
+.venv/Scripts/python -m orb.holdout_attribution
+.venv/Scripts/python -m orb.forward_update
+.venv/Scripts/python -m orb.report --study data/study --selected-holdout evidence/selected_holdout.json --html reports/orb.html --metrics evidence/metrics.json
 ```
 
 Run `python -m orb.alias_replay` after the 2016–2017 raw SIP cache is complete to sensitivity-test nine issuer-verified historical tickers. The run stores its derived data in a separate directory and records the source manifests. [Identity sensitivity](docs/DATA_QUALITY.md)
@@ -57,9 +59,12 @@ Run `python -m orb.alias_replay` after the 2016–2017 raw SIP cache is complete
 .venv/Scripts/python -m orb.directories
 .venv/Scripts/python -m orb.breadth all
 .venv/Scripts/python -m orb.broad_replay
+.venv/Scripts/python evidence/verify_breadth.py
 ```
 
 The independent replay uses a 10.93 GB pinned public archive. The wider study uses prior-month listings, daily SIP bars, all required opening windows and full paths for selected equities. The [wider-universe protocol](docs/BREADTH_PROTOCOL.md) records when its scope was chosen. The exchange directory history requires Git. Allow hours for a full first acquisition under the account's API allowance.
+
+To settle a completed prefix of wider-universe opening data, run `python -m orb.breadth_checkpoint --through 2018-12-31`. The checkpoint uses the same path cache as the full run, so finish one path downloader before starting another.
 
 ## Verify
 

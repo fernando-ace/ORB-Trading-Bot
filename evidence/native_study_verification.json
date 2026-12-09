@@ -1,0 +1,293 @@
+{
+  "daily_rows": 64384,
+  "data_coverage": {
+    "2016": {
+      "bars": 46707000,
+      "complete_open_5": 96097,
+      "expected_dense": 49675860,
+      "names": 127356,
+      "observed_names": 123705
+    },
+    "2017": {
+      "bars": 46035562,
+      "complete_open_5": 93579,
+      "expected_dense": 49443420,
+      "names": 126995,
+      "observed_names": 124355
+    },
+    "2018": {
+      "bars": 47057129,
+      "complete_open_5": 97835,
+      "expected_dense": 49322100,
+      "names": 126917,
+      "observed_names": 126208
+    },
+    "2019": {
+      "bars": 47228586,
+      "complete_open_5": 94994,
+      "expected_dense": 49456440,
+      "names": 127260,
+      "observed_names": 127229
+    },
+    "2020": {
+      "bars": 47552638,
+      "complete_open_5": 104049,
+      "expected_dense": 49745640,
+      "names": 127767,
+      "observed_names": 127754
+    },
+    "2021": {
+      "bars": 45916923,
+      "complete_open_5": 97583,
+      "expected_dense": 49638600,
+      "names": 127260,
+      "observed_names": 127250
+    },
+    "2022": {
+      "bars": 46082883,
+      "complete_open_5": 97664,
+      "expected_dense": 49317600,
+      "names": 126437,
+      "observed_names": 126359
+    },
+    "2023": {
+      "bars": 45332874,
+      "complete_open_5": 93143,
+      "expected_dense": 48958560,
+      "names": 125750,
+      "observed_names": 125738
+    }
+  },
+  "dataset": "cc1e3e7b07b3cbc1501180022c2a4be6d1cab55582d9c384aef03867ae28489d",
+  "ledger_root": "addfed3060933471fc02bab71232e2f1a5f1ca7c190edb3f7816d4f139367a21",
+  "models": {
+    "academic": {
+      "pending_at_cutoff": 0,
+      "session_rows": 2012,
+      "sessions_with_carry": 1,
+      "terminal_equity": 10196.231694285667,
+      "trade_count": 30679
+    },
+    "adv_floor_2000000": {
+      "pending_at_cutoff": 0,
+      "session_rows": 2012,
+      "sessions_with_carry": 1,
+      "terminal_equity": 10354.775719285646,
+      "trade_count": 30571
+    },
+    "assumed_borrow": {
+      "pending_at_cutoff": 0,
+      "session_rows": 2012,
+      "sessions_with_carry": 0,
+      "terminal_equity": 6570.638740971867,
+      "trade_count": 29999
+    },
+    "broker": {
+      "pending_at_cutoff": 0,
+      "session_rows": 2012,
+      "sessions_with_carry": 0,
+      "terminal_equity": 8743.851170498998,
+      "trade_count": 26175
+    },
+    "cash_10000": {
+      "pending_at_cutoff": 0,
+      "session_rows": 2012,
+      "sessions_with_carry": 1,
+      "terminal_equity": 4191.033957857139,
+      "trade_count": 30546
+    },
+    "cash_100000": {
+      "pending_at_cutoff": 0,
+      "session_rows": 2012,
+      "sessions_with_carry": 1,
+      "terminal_equity": 40648.460605714274,
+      "trade_count": 30704
+    },
+    "deadline_30": {
+      "pending_at_cutoff": 0,
+      "session_rows": 2012,
+      "sessions_with_carry": 1,
+      "terminal_equity": 10797.395743571466,
+      "trade_count": 26031
+    },
+    "deadline_90": {
+      "pending_at_cutoff": 0,
+      "session_rows": 2012,
+      "sessions_with_carry": 1,
+      "terminal_equity": 9666.96465928572,
+      "trade_count": 28639
+    },
+    "delayed": {
+      "pending_at_cutoff": 0,
+      "session_rows": 2012,
+      "sessions_with_carry": 0,
+      "terminal_equity": 44573.71008000016,
+      "trade_count": 30697
+    },
+    "favorable_path": {
+      "pending_at_cutoff": 0,
+      "session_rows": 2012,
+      "sessions_with_carry": 1,
+      "terminal_equity": 469854.07781071425,
+      "trade_count": 30704
+    },
+    "leverage_1": {
+      "pending_at_cutoff": 0,
+      "session_rows": 2012,
+      "sessions_with_carry": 1,
+      "terminal_equity": 18549.505650714396,
+      "trade_count": 30534
+    },
+    "leverage_2": {
+      "pending_at_cutoff": 0,
+      "session_rows": 2012,
+      "sessions_with_carry": 1,
+      "terminal_equity": 13646.416650714305,
+      "trade_count": 30630
+    },
+    "long_only": {
+      "pending_at_cutoff": 0,
+      "session_rows": 2012,
+      "sessions_with_carry": 0,
+      "terminal_equity": 16201.609981428495,
+      "trade_count": 26577
+    },
+    "momentum": {
+      "pending_at_cutoff": 0,
+      "session_rows": 2012,
+      "sessions_with_carry": 1,
+      "terminal_equity": 151476.03527142853,
+      "trade_count": 37177
+    },
+    "picks_10": {
+      "pending_at_cutoff": 0,
+      "session_rows": 2012,
+      "sessions_with_carry": 1,
+      "terminal_equity": 5631.035628571457,
+      "trade_count": 15833
+    },
+    "picks_5": {
+      "pending_at_cutoff": 0,
+      "session_rows": 2012,
+      "sessions_with_carry": 0,
+      "terminal_equity": 2056.070330714266,
+      "trade_count": 7934
+    },
+    "positions_10": {
+      "pending_at_cutoff": 0,
+      "session_rows": 2012,
+      "sessions_with_carry": 1,
+      "terminal_equity": 3678.2903228570663,
+      "trade_count": 30186
+    },
+    "positions_5": {
+      "pending_at_cutoff": 0,
+      "session_rows": 2012,
+      "sessions_with_carry": 0,
+      "terminal_equity": 539.6393142856285,
+      "trade_count": 23522
+    },
+    "randomized": {
+      "pending_at_cutoff": 0,
+      "session_rows": 2012,
+      "sessions_with_carry": 0,
+      "terminal_equity": 22644.514670714172,
+      "trade_count": 31526
+    },
+    "range_stop": {
+      "pending_at_cutoff": 0,
+      "session_rows": 2012,
+      "sessions_with_carry": 1,
+      "terminal_equity": 57069.25890000006,
+      "trade_count": 30619
+    },
+    "rvol_floor_0": {
+      "pending_at_cutoff": 0,
+      "session_rows": 2012,
+      "sessions_with_carry": 1,
+      "terminal_equity": 8482.547302857118,
+      "trade_count": 32970
+    },
+    "rvol_floor_1.5": {
+      "pending_at_cutoff": 0,
+      "session_rows": 2012,
+      "sessions_with_carry": 1,
+      "terminal_equity": 7996.790767857144,
+      "trade_count": 21506
+    },
+    "rvol_floor_2": {
+      "pending_at_cutoff": 0,
+      "session_rows": 2012,
+      "sessions_with_carry": 1,
+      "terminal_equity": 2744.853573571388,
+      "trade_count": 12560
+    },
+    "slippage_bp_10": {
+      "pending_at_cutoff": 0,
+      "session_rows": 2012,
+      "sessions_with_carry": 0,
+      "terminal_equity": 122.58811958327608,
+      "trade_count": 12333
+    },
+    "slippage_bp_2": {
+      "pending_at_cutoff": 0,
+      "session_rows": 2012,
+      "sessions_with_carry": 1,
+      "terminal_equity": 1017.2442919716556,
+      "trade_count": 29591
+    },
+    "slippage_bp_5": {
+      "pending_at_cutoff": 0,
+      "session_rows": 2012,
+      "sessions_with_carry": 0,
+      "terminal_equity": 217.19242234415245,
+      "trade_count": 21444
+    },
+    "unfiltered": {
+      "pending_at_cutoff": 0,
+      "session_rows": 2012,
+      "sessions_with_carry": 1,
+      "terminal_equity": 16753.018944285646,
+      "trade_count": 489922
+    },
+    "universe_100": {
+      "pending_at_cutoff": 0,
+      "session_rows": 2012,
+      "sessions_with_carry": 1,
+      "terminal_equity": 15831.743439285929,
+      "trade_count": 25555
+    },
+    "universe_50": {
+      "pending_at_cutoff": 0,
+      "session_rows": 2012,
+      "sessions_with_carry": 0,
+      "terminal_equity": 26804.220178571555,
+      "trade_count": 16871
+    },
+    "window_10": {
+      "pending_at_cutoff": 0,
+      "session_rows": 2012,
+      "sessions_with_carry": 0,
+      "terminal_equity": 21245.510311428614,
+      "trade_count": 29762
+    },
+    "window_15": {
+      "pending_at_cutoff": 0,
+      "session_rows": 2012,
+      "sessions_with_carry": 0,
+      "terminal_equity": 27095.85838214296,
+      "trade_count": 29066
+    },
+    "window_30": {
+      "pending_at_cutoff": 0,
+      "session_rows": 2012,
+      "sessions_with_carry": 0,
+      "terminal_equity": 36720.39730857136,
+      "trade_count": 27191
+    }
+  },
+  "protocol": "ad6e6760e96525c20acb65564d2f9570273d0dfe0d43d1c09a4a23212ca4df42",
+  "sessions": 2012,
+  "source": "b4ea73f1db29fbbecd68756cdd028ec5936ea56644c229524dfa510a7f96a3b7",
+  "trade_rows": 1308054
+}

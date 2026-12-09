@@ -1,0 +1,163 @@
+{
+  "benchmark_sha256": "e7cfbb3fd299866feffa8e98f849392d7b95fa603f8f3c920fa8bd6ea9275fde",
+  "checkpoint": {
+    "annual_returns": {
+      "academic": {
+        "2016": 0.08993011719999822,
+        "2017": -0.03521448516484349,
+        "2018": -0.02340266772754307
+      },
+      "broker": {
+        "2016": -0.12030895062841229,
+        "2017": -0.14490571059267643,
+        "2018": -0.18945275058745215
+      }
+    },
+    "benchmark_total_return": 0.3108735240556928,
+    "cutoff": "2018-12-31",
+    "directory_receipt_sha256": "5d0d917800c08fe48fe38f6eed009aa1dd48545fd18a4eb43ecb7c323154cbdd",
+    "historical_alias_sha256": "2836b376111dc4f5bedaafac55c44cea9e5f60c41b5f104846532c5b25752b6f",
+    "slots": {
+      "academic": {
+        "off_index_share": 0.33744627755441564,
+        "off_index_verified_aliases": 4868,
+        "slots": 14426
+      },
+      "broker": {
+        "off_index_share": 0.3173385518590998,
+        "off_index_verified_aliases": 4054,
+        "slots": 12775
+      }
+    },
+    "universe_size_max": 4390,
+    "universe_size_min": 4380
+  },
+  "files": {
+    "data\\breadth\\checkpoints\\2018-12-31\\results\\daily.parquet": "f5f9ae948fd671ce4474e218539daba5d2aec9e3326b7362d13018c46341c6c3",
+    "data\\breadth\\checkpoints\\2018-12-31\\results\\paths.json": "bd6fdaae1976ad2bb00764dae4e2cc094072dd9275589825fe1da83d89a560f3",
+    "data\\breadth\\checkpoints\\2018-12-31\\results\\trades.parquet": "b0d629ab6b7b637ebc62180da5a4f64e33e57f7db5a1544d3d26be0e0e65d0d9"
+  },
+  "models": {
+    "study_academic": {
+      "ambiguous_trades": 3545,
+      "annual_vol": 0.10343905150515449,
+      "beta": -0.03659468026498968,
+      "borrow": 0.0,
+      "break_even_additional_bp_side": 0.06328799533777574,
+      "break_even_all_in_bp_side": 0.9144202539502405,
+      "cagr_252": 0.008924174566008691,
+      "calmar": 0.0732781111629556,
+      "carry_session_count": 0,
+      "drawdown_sessions": 273,
+      "expectancy": 0.057465320697218776,
+      "fees": 9057.517,
+      "first": "2016-01-04",
+      "gross_exposure_time_mean": 0.4896885722107007,
+      "last": "2018-12-31",
+      "long_pnl": 1272.5453914285322,
+      "long_trades": 6027,
+      "max_drawdown": -0.1217849972437628,
+      "mc_drawdown_5_50_95": [
+        -0.3058105910991087,
+        -0.16957575535075275,
+        -0.0955183110535536
+      ],
+      "mc_loss_frequency": 0.441,
+      "mc_terminal_return_5_50_95": [
+        -0.23110621418986266,
+        0.024125742235896697,
+        0.3909800187705342
+      ],
+      "mean_daily_95ci": [
+        -0.0004100931236741764,
+        0.0005237739826007388
+      ],
+      "mean_loss": -12.126234461373546,
+      "mean_win": 70.65229391304348,
+      "off_index_slot_share": 0.34139747677803967,
+      "partially_filled_entries": 0,
+      "peak_gross": 2.964391344205848,
+      "pnl": 673.4935585714029,
+      "positive_day_profit_top5_share": 0.10611736558081926,
+      "positive_symbol_profit_top5_share": 0.14211880293257845,
+      "profit_factor": 1.0055567989878038,
+      "sessions": 754,
+      "sharpe": 0.13704530214379268,
+      "short_pnl": -599.051832857129,
+      "sortino": 0.2556506775702748,
+      "spread_slippage": 0.0,
+      "total_return": 0.026939742342854123,
+      "trades": 11720,
+      "turnover": 106417268.38982429,
+      "win_rate": 0.14718430034129693
+    },
+    "study_broker": {
+      "ambiguous_trades": 0,
+      "annual_vol": 0.04098885400442891,
+      "beta": 0.0656700891923805,
+      "borrow": 0.0,
+      "break_even_additional_bp_side": -4.2445595473253075,
+      "break_even_all_in_bp_side": 0.9079638067390317,
+      "cagr_252": -0.15241320316323193,
+      "calmar": -0.38353036822580355,
+      "carry_session_count": 0,
+      "drawdown_sessions": 681,
+      "expectancy": -0.9289107163262713,
+      "fees": 350.6160205198107,
+      "first": "2016-01-04",
+      "gross_exposure_time_mean": 0.11915942789226391,
+      "last": "2018-12-31",
+      "long_pnl": -9757.278164291154,
+      "long_trades": 10504,
+      "max_drawdown": -0.3973953975751371,
+      "mc_drawdown_5_50_95": [
+        -0.46111894995319275,
+        -0.39582781020346947,
+        -0.32188018788371164
+      ],
+      "mc_loss_frequency": 1.0,
+      "mc_terminal_return_5_50_95": [
+        -0.4589563314882669,
+        -0.39101948846616796,
+        -0.31266131352800075
+      ],
+      "mean_daily_95ci": [
+        -0.0008352401608107718,
+        -0.00046616406844300466
+      ],
+      "mean_loss": -3.6656323405166282,
+      "mean_win": 19.18534058515548,
+      "off_index_slot_share": 0.32227005870841485,
+      "partially_filled_entries": 671,
+      "peak_gross": 0.9387819852598372,
+      "pnl": -9757.278164291154,
+      "positive_day_profit_top5_share": 0.20419785508768273,
+      "positive_symbol_profit_top5_share": 0.24715843466608,
+      "profit_factor": 0.7121104548023738,
+      "sessions": 754,
+      "sharpe": -4.012633387910711,
+      "short_pnl": 0.0,
+      "sortino": -6.178562237417714,
+      "spread_slippage": 11493.864673664946,
+      "total_return": -0.39029112657164566,
+      "trades": 10504,
+      "turnover": 22987728.303728625,
+      "win_rate": 0.11976389946686976
+    }
+  },
+  "residuals": {
+    "study": {
+      "academic": [],
+      "broker": []
+    }
+  },
+  "signal_manifest": "342fd96aaf26b6597aa7708132bedc5a6906d0d2511c955a556c4c2333499d24",
+  "source_code": {
+    "breadth.py": "97f6c1025819deae74d5294890c3459dd953db667fff14bc8796b9c7ea993ed5",
+    "broad_replay.py": "907c2cfb88835f59cd08fa8e5c88299c39c9989bc98635c7f820d8357ba88db6",
+    "directories.py": "cc38b737bac0510950a7093c6eeb14ddaa5c340bd16af2a1c1cb01f21a1ef77a",
+    "engine.py": "6af2e3c50c4465358dcbf0e8e0d7c34aa5baef4e947b22ea42c3a49eedc487c1",
+    "replay.py": "5b0fa66f0fa9275bdcb64e25ebecd527aa7b60220c7e8772bb573f1f86293e1d",
+    "strategy.py": "9a00a59b2b8e4b79b1d7e33dc94c0b70112689ed5358d0535cc8c7bc454de602"
+  }
+}

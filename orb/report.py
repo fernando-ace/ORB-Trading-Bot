@@ -76,7 +76,7 @@ def read_run(path: Path, through: str | None = None) -> tuple:
                 raise ValueError(f"Ledger digest mismatch {f}")
             if pq.ParquetFile(f).metadata.num_columns:
                 paths.append(str(f))
-    with duckdb.connect() as conn:
+    with duckdb.connect(config={"threads": 4, "memory_limit": "1GB"}) as conn:
         daily = conn.read_parquet(files["daily"], union_by_name=True).df()
         trades = conn.read_parquet(files["trades"], union_by_name=True).df()
     return daily.sort_values(["model", "date"]), trades, protocol, result
@@ -384,6 +384,40 @@ def build(
                 "regimes": {},
             },
         )
+        attribution_path = Path("evidence/holdout_attribution.json")
+        if attribution_path.exists():
+            diagnostic = json.loads(attribution_path.read_text())
+            if diagnostic["holdout_sha256"] != digest(selected_holdout):
+                raise ValueError(
+                    "Holdout attribution does not match the selected receipt"
+                )
+            regime_fig = go.Figure()
+            cost_fig = go.Figure()
+            for name, values in diagnostic["lagged_spy_regimes"].items():
+                regime_fig.add_bar(
+                    name=name,
+                    x=list(values),
+                    y=[item["mean_daily_bp"] for item in values.values()],
+                    text=[f"{item['sessions']} sessions" for item in values.values()],
+                    marker_color=COLORS[name],
+                )
+                gross = diagnostic["trade_groups"][name]["all"]
+                cost_fig.add_bar(
+                    name=name,
+                    x=["Before modeled costs", "Net of modeled costs"],
+                    y=[gross["net_before_modeled_costs"], gross["net"]],
+                    marker_color=COLORS[name],
+                )
+            charts.extend(
+                [
+                    fig_html(
+                        regime_fig,
+                        "Holdout return by lagged SPY regime",
+                        "Mean daily bp",
+                    ),
+                    fig_html(cost_fig, "Fixed-fill holdout P&L and cost drag", "USD"),
+                ]
+            )
         table = pd.DataFrame(receipt["models"]).T[
             [
                 "total_return",
@@ -413,6 +447,42 @@ def build(
                 frame.loc[frame.model == "academic", "spy"]
             ),
         }
+        if attribution_path.exists():
+            analyses["Selected Holdout"]["attribution_sha256"] = digest(
+                attribution_path
+            )
+        forward_path = Path("evidence/forward_through_2026-12-01.json")
+        if forward_path.exists():
+            forward = json.loads(forward_path.read_text())
+            if forward["original_holdout"] != digest(selected_holdout):
+                raise ValueError("Forward extension belongs to a different holdout")
+            for name, sha in forward["files"].items():
+                if digest(Path(name)) != sha:
+                    raise ValueError("Forward update ledger digest mismatch")
+            summary = pd.DataFrame(
+                {
+                    profile: {
+                        "Sessions": entry["combined"]["sessions"],
+                        "Net return (%)": 100 * entry["combined"]["total_return"],
+                        "Sharpe": entry["combined"]["sharpe"],
+                    }
+                    for profile, entry in forward["models"].items()
+                }
+            ).T
+            summary.loc["SPY"] = [
+                summary["Sessions"].max(),
+                100 * forward["benchmark_total_return_through_latest"],
+                np.nan,
+            ]
+            sections.append(
+                "<h2>Post-freeze extension through December 1, 2026</h2>"
+                "<p>The two new sessions carry forward the November 27 ending equity and fixed strategy parameters.</p>"
+                + summary.to_html(float_format=lambda v: f"{v:,.2f}", border=0)
+            )
+            analyses["Forward Extension"] = {
+                "receipt_sha256": digest(forward_path),
+                "last": forward["latest_complete_session"],
+            }
     independent = json.loads(Path("evidence/independent_summary.json").read_text())
     for name, sha in independent["files"].items():
         if digest(Path("evidence") / name) != sha:
@@ -465,7 +535,20 @@ def build(
         sections.append(
             "<h2>Exchange-directory cohort</h2><p>Additional universe chosen after the independent "
             "archive results were available. Early rosters can miss new listings. Capital resets "
-            "in January 2024.</p><div class='charts'>" + "".join(charts) + "</div>"
+            "in January 2024.</p><div class='charts'>"
+            + "".join(charts)
+            + "</div>"
+            + pd.DataFrame(breadth["models"])
+            .T[
+                [
+                    "sessions",
+                    "total_return",
+                    "sharpe",
+                    "max_drawdown",
+                    "off_index_slot_share",
+                ]
+            ]
+            .to_html(float_format=lambda v: f"{v:,.4f}", border=0)
         )
         analyses["Breadth"] = {
             "receipt_sha256": digest(breadth_receipt),
